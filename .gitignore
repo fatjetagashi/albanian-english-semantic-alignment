@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+# Large datasets and generated artifacts will be added later.
+data/raw/
+models/
+results/
+

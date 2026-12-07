@@ -2,20 +2,20 @@
 
 ## Data Preparation
 
-- [ ] Download pretrained fastText embeddings for Albanian and English.
-- [ ] Add a bilingual Albanian-English training dictionary.
-- [ ] Separate the bilingual dictionary into training and test sets.
-- [ ] Document the source, size, and format of each dataset.
+- [x] Download frequency-limited pretrained fastText embeddings for Albanian and English.
+- [x] Add the official MUSE Albanian-English bilingual dictionary.
+- [x] Preserve and validate the official training and test splits.
+- [x] Document the source, size, and format of each dataset.
 
 ## Preprocessing
 
-- [ ] Normalize words to lowercase and Unicode NFC format.
-- [ ] Remove dictionary entries missing from the embedding vocabularies.
-- [ ] Normalize embedding vectors before alignment.
+- [x] Normalize words with Unicode NFC and case folding.
+- [x] Filter dictionary entries missing from the embedding vocabularies and report coverage.
+- [x] Normalize embedding vectors before alignment.
 
 ## Semantic Alignment
 
-- [ ] Load real Albanian and English fastText vectors.
+- [x] Load and validate real Albanian and English fastText vectors.
 - [ ] Learn an orthogonal mapping from Albanian to English embeddings.
 - [ ] Retrieve the closest English words using cosine similarity.
 

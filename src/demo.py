@@ -5,7 +5,7 @@ from pathlib import Path
 
 import numpy as np
 
-from alignment import align_vectors, learn_orthogonal_mapping, nearest_neighbor
+from .alignment import align_vectors, learn_orthogonal_mapping, nearest_neighbor
 
 
 DICTIONARY_PATH = Path(__file__).parents[1] / "data" / "sample_seed_dictionary.csv"

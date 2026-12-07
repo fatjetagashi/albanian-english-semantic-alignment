@@ -1,9 +1,14 @@
 __pycache__/
 *.py[cod]
 .venv/
+.pytest_cache/
 
-# Large datasets and generated artifacts will be added later.
+# Large datasets and generated model artifacts stay local.
 data/raw/
+data/processed/
 models/
-results/
+*.part
+
+# Keep final CSV/JSON/PNG results versioned; ignore only temporary runs.
+results/generated/
 

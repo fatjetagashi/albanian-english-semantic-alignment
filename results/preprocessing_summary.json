@@ -1,0 +1,27 @@
+{
+  "generated_on": "2026-12-08",
+  "vocabulary_rows_requested": 100000,
+  "embedding_dimension": 300,
+  "albanian_vocabulary": 99863,
+  "english_vocabulary": 99982,
+  "train": {
+    "original_pairs": 6944,
+    "retained_pairs": 6838,
+    "pair_coverage": 0.9847350230414746,
+    "original_queries": 4998,
+    "retained_queries": 4937
+  },
+  "test": {
+    "original_pairs": 1931,
+    "retained_pairs": 1890,
+    "pair_coverage": 0.9787674779906784,
+    "original_queries": 1500,
+    "retained_queries": 1468
+  },
+  "training_matrix_shape": [
+    6838,
+    300
+  ],
+  "exact_pair_overlap": 0,
+  "source_query_overlap": 0
+}

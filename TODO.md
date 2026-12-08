@@ -28,7 +28,7 @@
 
 ## Quality and Documentation
 
-- [ ] Add automated tests for preprocessing and alignment.
+- [x] Add automated tests for preprocessing and alignment.
 - [ ] Add installation and execution instructions.
 - [ ] Document the final methodology and results.
 

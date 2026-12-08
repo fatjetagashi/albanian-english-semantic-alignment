@@ -131,7 +131,7 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument("--data-dir", type=Path, default=DEFAULT_DATA_DIR)
     parser.add_argument("--include-embeddings", action="store_true")
-    parser.add_argument("--max-vocab", type=int, default=50_000)
+    parser.add_argument("--max-vocab", type=int, default=100_000)
     parser.add_argument("--force", action="store_true")
     return parser.parse_args()
 

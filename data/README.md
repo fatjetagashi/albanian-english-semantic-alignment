@@ -16,9 +16,9 @@ The project uses two complementary resources:
 
 The official fastText vectors are 300-dimensional and frequency ordered. To
 avoid downloading and loading the complete 6.6 GB English file, the preparation
-script streams only the first 50,000 vectors from each language. The resulting
-local subset remains real pretrained data and uses the same vocabulary limit for
-both languages.
+script streams only the first 100,000 vectors from each language. This keeps the
+most frequent real pretrained vectors and applies the same limit to both
+languages.
 
 The MUSE filenames describe source-vocabulary frequency bands, not literal row
 counts. After UTF-8 parsing and exact-pair deduplication, the current official
@@ -33,10 +33,10 @@ Download the small bilingual dictionaries:
 python -m scripts.download_data
 ```
 
-Download the dictionaries and stream 50,000 vectors per language:
+Download the dictionaries and stream 100,000 vectors per language:
 
 ```powershell
-python -m scripts.download_data --include-embeddings --max-vocab 50000
+python -m scripts.download_data --include-embeddings
 ```
 
 Downloaded resources are stored under `data/raw/` and are excluded from Git.
@@ -48,7 +48,8 @@ successful download.
 Run:
 
 ```powershell
-python -m scripts.inspect_data --vocab-size 50000
+python -m scripts.inspect_data
+python -m scripts.prepare_data
 ```
 
 The pipeline applies the following deterministic decisions:
@@ -60,35 +61,52 @@ The pipeline applies the following deterministic decisions:
   the MUSE dictionaries contain one token per language;
 - float32 embedding storage to reduce memory use;
 - exact train/test overlap detection;
+- source-query train/test overlap detection;
 - explicit OOV counts for source-only, target-only, and both-missing pairs;
-- coverage reported as retained pairs divided by original pairs.
+- pair and query coverage reporting;
+- L2 normalization of training vectors before alignment;
+- grouping of all valid English translations for each Albanian test word.
 
-The generated summary is written to `data/processed/data_summary.json`. This
-summary is local until final experiment results are reviewed and copied into the
-versioned `results/` directory.
+Generated matrices, filtered pairs, grouped test answers, and summaries are
+written to `data/processed/`. This directory remains local because the files are
+deterministically reproducible from the official sources. Reviewed summaries
+are copied into the versioned `results/` directory.
 
-## Validated 50,000-row subset
+## Vocabulary-size decision
 
-The pipeline was executed on 7 December 2026 with `--max-vocab 50000` and
-produced the following validated statistics:
+Both 50,000 and 100,000 rows per language were measured before selecting the
+final default. The 100,000-row configuration improves test-pair coverage from
+93.47% to 97.88% and test-query coverage from 94.73% to 97.87%. Only 32 of the
+1,500 test queries are then out of vocabulary. Downloading the complete English
+file would require about 6.6 GB for at most a further 2.13 percentage-point gain
+in query coverage, so the complete dataset is not justified for this laptop-scale
+experiment.
+
+## Validated 100,000-row subset
+
+The preprocessing pipeline was executed on 8 December 2026 with the default
+100,000-row configuration and produced the following statistics:
 
 | Measure | Value |
 |---|---:|
 | Embedding dimension | 300 |
-| Albanian vocabulary after normalization | 49,952 |
-| English vocabulary after normalization | 49,994 |
-| Local Albanian subset size | 130,684,237 bytes |
-| Local English subset size | 130,950,956 bytes |
+| Albanian vocabulary after normalization | 99,863 |
+| English vocabulary after normalization | 99,982 |
+| Local Albanian subset size | 262,007,573 bytes |
+| Local English subset size | 261,485,723 bytes |
 | Original unique training pairs | 6,944 |
-| Retained training pairs | 6,675 |
-| Training coverage | 96.13% |
+| Retained training pairs | 6,838 |
+| Training pair coverage | 98.47% |
+| Retained training queries | 4,937 / 4,998 (98.78%) |
 | Original unique test pairs | 1,931 |
-| Retained test pairs | 1,805 |
-| Test coverage | 93.47% |
+| Retained test pairs | 1,890 |
+| Test pair coverage | 97.88% |
+| Retained test queries | 1,468 / 1,500 (97.87%) |
 | Exact train/test pair overlap | 0 |
+| Train/test source-query overlap | 0 |
 
 All removed dictionary pairs were caused by English target words falling
-outside the 50,000-row subset. The machine-readable validated summary is stored
+outside the 100,000-row subset. The machine-readable validated summary is stored
 in `results/data_preparation_summary.json`.
 
 ## Licensing and citation

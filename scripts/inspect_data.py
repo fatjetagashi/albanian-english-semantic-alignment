@@ -12,6 +12,7 @@ from src.dictionary_loader import (
     load_muse_dictionary,
 )
 from src.embedding_loader import load_fasttext_vectors
+from src.preprocessing import group_gold_translations
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -20,7 +21,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", type=Path, default=PROJECT_ROOT / "data" / "raw")
-    parser.add_argument("--vocab-size", type=int, default=50_000)
+    parser.add_argument("--vocab-size", type=int, default=100_000)
     parser.add_argument(
         "--output",
         type=Path,
@@ -56,6 +57,10 @@ def main() -> None:
         sq_embeddings.word_to_index,
         en_embeddings.word_to_index,
     )
+    original_train_queries = {pair.source for pair in train_pairs}
+    original_test_queries = {pair.source for pair in test_pairs}
+    retained_train_queries = {pair.source for pair in train.pairs}
+    retained_test_queries = group_gold_translations(test.pairs)
     summary = {
         "embedding_dimension": sq_embeddings.dimension,
         "albanian_vocabulary": len(sq_embeddings),
@@ -67,6 +72,9 @@ def main() -> None:
             "missing_source": train.missing_source,
             "missing_target": train.missing_target,
             "missing_both": train.missing_both,
+            "original_queries": len(original_train_queries),
+            "retained_queries": len(retained_train_queries),
+            "query_coverage": len(retained_train_queries) / len(original_train_queries),
         },
         "test": {
             "total": test.total_pairs,
@@ -75,6 +83,9 @@ def main() -> None:
             "missing_source": test.missing_source,
             "missing_target": test.missing_target,
             "missing_both": test.missing_both,
+            "original_queries": len(original_test_queries),
+            "retained_queries": len(retained_test_queries),
+            "query_coverage": len(retained_test_queries) / len(original_test_queries),
         },
         "exact_train_test_overlap": len(overlap),
     }

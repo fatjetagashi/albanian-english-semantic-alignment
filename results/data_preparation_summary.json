@@ -1,34 +1,41 @@
 {
-  "generated_on": "2026-12-07",
+  "generated_on": "2026-12-08",
   "configuration": {
-    "requested_rows_per_language": 50000,
+    "requested_rows_per_language": 100000,
     "normalization": "Unicode NFC plus case folding",
     "embedding_dtype": "float32"
   },
   "embedding_dimension": 300,
-  "albanian_vocabulary": 49952,
-  "english_vocabulary": 49994,
+  "albanian_vocabulary": 99863,
+  "english_vocabulary": 99982,
   "local_files": {
-    "wiki.sq.50000.vec_bytes": 130684237,
-    "wiki.en.50000.vec_bytes": 130950956,
+    "wiki.sq.100000.vec_bytes": 262007573,
+    "wiki.en.100000.vec_bytes": 261485723,
     "sq-en.0-5000.txt_bytes": 106946,
     "sq-en.5000-6500.txt_bytes": 31420
   },
   "train": {
     "total_unique_pairs": 6944,
-    "retained_pairs": 6675,
-    "coverage": 0.9612615207373272,
+    "retained_pairs": 6838,
+    "coverage": 0.9847350230414746,
     "missing_source": 0,
-    "missing_target": 269,
-    "missing_both": 0
+    "missing_target": 106,
+    "missing_both": 0,
+    "total_queries": 4998,
+    "retained_queries": 4937,
+    "query_coverage": 0.9877951180472189
   },
   "test": {
     "total_unique_pairs": 1931,
-    "retained_pairs": 1805,
-    "coverage": 0.9347488348006214,
+    "retained_pairs": 1890,
+    "coverage": 0.9787674779906784,
     "missing_source": 0,
-    "missing_target": 126,
-    "missing_both": 0
+    "missing_target": 41,
+    "missing_both": 0,
+    "total_queries": 1500,
+    "retained_queries": 1468,
+    "query_coverage": 0.9786666666666667
   },
-  "exact_train_test_overlap": 0
+  "exact_train_test_overlap": 0,
+  "source_query_overlap": 0
 }

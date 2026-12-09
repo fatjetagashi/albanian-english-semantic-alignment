@@ -1,0 +1,25 @@
+{
+  "generated_on": "2026-12-09",
+  "method": "supervised orthogonal Procrustes with cosine retrieval",
+  "configuration": {
+    "requested_rows_per_language": 100000,
+    "embedding_dimension": 300,
+    "training_pairs": 6838,
+    "test_queries": 1468,
+    "english_candidates": 99982,
+    "retrieval": "exact cosine search over the complete retained English vocabulary"
+  },
+  "metrics": {
+    "precision_at_1": 0.3814713896457766,
+    "precision_at_5": 0.5994550408719346,
+    "mean_reciprocal_rank": 0.48255727082397076
+  },
+  "validation": {
+    "evaluated_predictions": 1468,
+    "mapping_shape": [
+      300,
+      300
+    ],
+    "orthogonality_error_frobenius": 0.00000905
+  }
+}

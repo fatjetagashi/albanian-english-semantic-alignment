@@ -16,15 +16,15 @@
 ## Semantic Alignment
 
 - [x] Load and validate real Albanian and English fastText vectors.
-- [ ] Learn an orthogonal mapping from Albanian to English embeddings.
-- [ ] Retrieve the closest English words using cosine similarity.
+- [x] Learn an orthogonal mapping from Albanian to English embeddings.
+- [x] Retrieve the closest English words using cosine similarity.
 
 ## Evaluation
 
-- [ ] Measure Precision@1 and Precision@5.
-- [ ] Measure Mean Reciprocal Rank (MRR).
+- [x] Measure Precision@1 and Precision@5.
+- [x] Measure Mean Reciprocal Rank (MRR).
 - [ ] Compare results for different training dictionary sizes.
-- [ ] Save experiment results in a reproducible format.
+- [x] Save experiment results in a reproducible format.
 
 ## Quality and Documentation
 

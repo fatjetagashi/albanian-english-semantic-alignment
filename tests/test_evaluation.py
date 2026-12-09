@@ -1,0 +1,44 @@
+import numpy as np
+import pytest
+
+from src.evaluation import evaluate_translation_retrieval
+
+
+def test_retrieval_metrics_use_the_best_valid_translation_rank() -> None:
+    evaluation = evaluate_translation_retrieval(
+        query_words=("shtëpi", "libër"),
+        aligned_query_vectors=np.array([[1.0, 0.0], [0.0, 1.0]]),
+        candidate_words=("building", "house", "book"),
+        candidate_vectors=np.array([[1.0, 0.0], [0.9, 0.1], [0.0, 1.0]]),
+        gold_translations={"shtëpi": ("house",), "libër": ("book",)},
+        batch_size=1,
+    )
+
+    assert evaluation.query_count == 2
+    assert evaluation.precision_at_1 == pytest.approx(0.5)
+    assert evaluation.precision_at_5 == pytest.approx(1.0)
+    assert evaluation.mean_reciprocal_rank == pytest.approx(0.75)
+    assert evaluation.predictions[0].best_gold_rank == 2
+
+
+def test_retrieval_accepts_multiple_gold_translations() -> None:
+    evaluation = evaluate_translation_retrieval(
+        query_words=("bankë",),
+        aligned_query_vectors=np.array([[1.0, 0.0]]),
+        candidate_words=("bench", "bank"),
+        candidate_vectors=np.array([[1.0, 0.0], [0.0, 1.0]]),
+        gold_translations={"bankë": ("bank", "bench")},
+    )
+
+    assert evaluation.precision_at_1 == pytest.approx(1.0)
+
+
+def test_retrieval_rejects_gold_outside_candidate_vocabulary() -> None:
+    with pytest.raises(ValueError, match="not in the candidate vocabulary"):
+        evaluate_translation_retrieval(
+            query_words=("shtëpi",),
+            aligned_query_vectors=np.array([[1.0, 0.0]]),
+            candidate_words=("book",),
+            candidate_vectors=np.array([[0.0, 1.0]]),
+            gold_translations={"shtëpi": ("house",)},
+        )

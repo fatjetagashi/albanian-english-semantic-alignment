@@ -15,6 +15,12 @@ def test_normalize_rows_produces_unit_vectors() -> None:
     np.testing.assert_allclose(np.linalg.norm(normalized, axis=1), 1.0)
 
 
+def test_normalize_rows_preserves_float32_for_large_embedding_tables() -> None:
+    normalized = normalize_rows(np.array([[3.0, 4.0]], dtype=np.float32))
+
+    assert normalized.dtype == np.float32
+
+
 def test_normalize_rows_rejects_zero_vector() -> None:
     with pytest.raises(ValueError, match="zero vectors"):
         normalize_rows(np.array([[0.0, 0.0]]))

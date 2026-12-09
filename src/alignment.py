@@ -7,7 +7,9 @@ import numpy as np
 
 def normalize_rows(vectors: np.ndarray) -> np.ndarray:
     """Return a copy of a matrix with every row normalized to unit length."""
-    matrix = np.asarray(vectors, dtype=float)
+    matrix = np.asarray(vectors)
+    if not np.issubdtype(matrix.dtype, np.floating):
+        matrix = matrix.astype(float)
 
     if matrix.ndim != 2 or matrix.shape[0] == 0:
         raise ValueError("vectors must be a non-empty two-dimensional matrix")

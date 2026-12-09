@@ -23,12 +23,12 @@
 
 - [x] Measure Precision@1 and Precision@5.
 - [x] Measure Mean Reciprocal Rank (MRR).
-- [ ] Compare results for different training dictionary sizes.
+- [x] Compare results for different training dictionary sizes.
 - [x] Save experiment results in a reproducible format.
 
 ## Quality and Documentation
 
 - [x] Add automated tests for preprocessing and alignment.
-- [ ] Add installation and execution instructions.
-- [ ] Document the final methodology and results.
+- [x] Add installation and execution instructions.
+- [x] Document the final methodology and results.
 

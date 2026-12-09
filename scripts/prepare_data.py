@@ -18,7 +18,6 @@ from src.dictionary_loader import (
 from src.embedding_loader import load_fasttext_vectors
 from src.preprocessing import build_training_matrices, group_gold_translations
 
-
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 

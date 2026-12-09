@@ -7,7 +7,6 @@ import shutil
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_DATA_DIR = PROJECT_ROOT / "data" / "raw"
 USER_AGENT = "sq-en-semantic-alignment/1.0 (academic NLP project)"

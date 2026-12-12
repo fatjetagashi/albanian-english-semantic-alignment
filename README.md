@@ -35,6 +35,13 @@ Precision@5 means that at least one valid translation occurs among the first
 five candidates. Full results and their interpretation are in
 [docs/results.md](docs/results.md).
 
+## Final report
+
+The reviewed submission report is available in both final and editable form:
+
+- [IEEE-style report (PDF)](docs/report/Cross_Lingual_Embeddings_Albanian_English_IEEE.pdf)
+- [Editable Word source (DOCX)](docs/report/Cross_Lingual_Embeddings_Albanian_English_IEEE.docx)
+
 ## Dataset
 
 The project uses official frequency-ordered fastText Wikipedia vectors and the

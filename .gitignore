@@ -2,6 +2,7 @@ __pycache__/
 *.py[cod]
 .venv/
 .pytest_cache/
+.runtime/
 
 # Large datasets and generated model artifacts stay local.
 data/raw/

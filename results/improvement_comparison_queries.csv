@@ -1,0 +1,1469 @@
+source,gold,baseline_rank,embeddings_only_rank,selected_rank,baseline_top5,selected_top5
+#la,#la,423,423,1,comarca | baixa | baixo | freguesia | álava,#la | comarca | baixa | baixo | freguesia
+abc,abc,8,8,1,rte | mti | dtv | sd | nta,abc | rte | mti | dtv | sd
+abdurrahman,abdurrahman,69,69,1,mustafa | agha | adil | mimar | iraj,abdurrahman | mustafa | agha | adil | mimar
+abraham,abraham,1,1,1,abraham | hosea | zephaniah | zebulon | jehu,abraham | hosea | zephaniah | zebulon | jehu
+absolut,absolute | tyrants,1,1,1,absolute | undisputed | nominal | ascendant | absolutist,absolute | absolut | undisputed | nominal | ascendant
+acid,acid,1,1,1,acid | sulphate | thc | soapy | acidic,acid | sulphate | thc | soapy | acidic
+acidi,acid,1,1,1,acid | nitric | ammonium | capsaicin | arsenate,acid | nitric | ammonium | capsaicin | arsenate
+adams,adams,1344,1344,1,ainsley | spaulding | longworth | billingsley | merrick,adams | ainsley | spaulding | longworth | billingsley
+adhurimi,adoration | worshipping,2,2,2,worship | adoration | worshipper | veneration | worshipping,worship | adoration | worshipper | veneration | worshipping
+adhuruar,adored | advert | worshiped | worshipped,1,1,1,worshipped | worshiped | worshipper | defiled | adored,worshipped | worshiped | worshipper | defiled | adored
+adm,adm,325,325,1,location_map | range_map | locator | _label | kitikmeot,adm | location_map | range_map | locator | _label
+administrim,administration | management,1,1,1,administration | administrating | administrative | administrated | management,administration | administrating | administrative | administrated | management
+adresë,address,1,1,1,address | subnet | adress | login | caller,address | subnet | adress | login | caller
+aeroport,airport,1,1,1,airport | airliner | airliners | heathrow | airports,airport | airliner | airliners | heathrow | airports
+afrikane,african,1,1,1,african | africa | oceanian | africana | somalian,african | africa | oceanian | africana | somalian
+aga,aga,42,42,1,nin | ura | kaya | toki | bara,aga | nin | ura | kaya | toki
+agjent,agent,1,1,1,agent | interrogator | interpol | investigator | informant,agent | interrogator | interpol | investigator | informant
+ain,ain,1,1,1,ain | cher | mers | gex | salé,ain | cher | mers | gex | salé
+aires,aires,249,249,1,indias | unidos | pelotas | cartagena | las,aires | indias | unidos | pelotas | cartagena
+ajax,ajax,1,1,1,ajax | vvv | twente | heerenveen | feyenoord,ajax | vvv | twente | heerenveen | feyenoord
+aka,aka,663,663,1,d | av | assa | gogo | asta,aka | d | av | assa | gogo
+aksident,accident,1,1,1,accident | crash | mishap | explosion | fatality,accident | crash | mishap | explosion | fatality
+aksion,action,34,34,34,expendables | vendetta | greenlight | edl | strikeforce,expendables | vendetta | greenlight | edl | strikeforce
+akte,acts,3,3,3,enactments | felonies | acts | offenses | offences,enactments | felonies | acts | offenses | offences
+aktet,acts,16,16,16,directives | enactments | ordinances | oaths | prohibitions,directives | enactments | ordinances | oaths | prohibitions
+akull,ice,1,1,1,ice | muddy | icy | geysers | puddles,ice | muddy | icy | geysers | puddles
+akuza,charges | counts | prosecution,3,3,3,indictments | indictment | charges | allegations | allegation,indictments | indictment | charges | allegations | allegation
+akuzat,accusations | charges,4,4,4,indictments | denials | allegations | charges | accusations,indictments | denials | allegations | charges | accusations
+alain,alain,172,172,1,rosier | sarrazin | garin | olivier | michon,alain | rosier | sarrazin | garin | olivier
+alb,alb,2,2,1,eol | alb | të | erebia | varden,alb | eol | të | erebia | varden
+alban,alban,1,1,1,alban | albani | albanese | agron | timi,alban | albani | albanese | agron | timi
+albanese,albanese,8,8,1,oggi | degli | atti | speciale | ricerche,albanese | oggi | degli | atti | speciale
+aleancë,alliance,1,1,1,alliance | alliances | ally | coalition | allying,alliance | alliances | ally | coalition | allying
+aleancës,alliance,1,1,1,alliance | alliances | coalition | entente | seiu,alliance | alliances | coalition | entente | seiu
+aleate,allied | ally,2,2,2,allies | allied | belligerents | entente | confederacy,allies | allied | belligerents | entente | confederacy
+aleksander,aleksander | alexander,1,1,1,alexander | aleksander | volkov | konstantin | alexandr,aleksander | alexander | volkov | konstantin | alexandr
+aleksandrisë,alexandria,1,1,1,alexandria | laodicea | seleucia | athanasius | eusebius,alexandria | laodicea | seleucia | athanasius | eusebius
+alessandro,alessandro,1,1,1,alessandro | raimondi | piero | macario | placido,alessandro | raimondi | piero | macario | placido
+alex,alex,10,10,1,darius | dobrev | costin | midas | electra,alex | darius | dobrev | costin | midas
+alfredo,alfredo,4,4,1,presidente | arturo | elías | alfredo | julián,alfredo | presidente | arturo | elías | julián
+alicante,alicante,3,3,1,comarca | valència | alicante | llobregat | ronda,alicante | comarca | valència | llobregat | ronda
+alice,alice,49,49,1,diffie | tgs | lorelei | hudgens | lisa,alice | diffie | tgs | lorelei | hudgens
+allah,allah,1,1,1,allah | surah | qur | balaam | allahu,allah | surah | qur | balaam | allahu
+alpine,alpine,1,1,1,alpine | terrains | subalpine | karst | climbing,alpine | terrains | subalpine | karst | climbing
+altlink,altlink,6,6,1,ustring | uri | alt | /sandbox | >>,altlink | ustring | uri | alt | /sandbox
+ambasadori,ambassador,1,1,1,ambassador | embassy | envoy | plenipotentiary | ambassadorial,ambassador | embassy | envoy | plenipotentiary | ambassadorial
+ambientit,ambience | ambient,31,31,31,environment | conditioning | conditioned | sensitive | ecm,environment | conditioning | conditioned | sensitive | ecm
+amerikanët,americans,1,1,1,americans | mexicans | southerners | canadians | cubans,americans | mexicans | southerners | canadians | cubans
+amsterdam,amsterdam,4,4,1,hallen | rotterdam | utrecht | amsterdam | groningen,amsterdam | hallen | rotterdam | utrecht | groningen
+analitike,analytical,2,2,2,analytic | analytical | multidimensional | intuitionistic | probabilistic,analytic | analytical | multidimensional | intuitionistic | probabilistic
+analizë,analysis,1,1,1,analysis | analytical | analytically | analyze | analysing,analysis | analytical | analytically | analyze | analysing
+analog,analog | analogue,15,15,1,multichannel | converter | integrator | comparator | recorder,analog | multichannel | converter | integrator | comparator
+andreas,andreas,1,1,1,andreas | christo | christina | peter | isaak,andreas | christo | christina | peter | isaak
+android,android,3,3,1,symantec | bionic | android | kaos | xen,android | symantec | bionic | kaos | xen
+andy,andy,1153,1153,1,rhino | rudy | tyger | icicle | dwayne,andy | rhino | rudy | tyger | icicle
+ansambli,ensemble,1,1,1,ensemble | troupe | agora | galas | concerts,ensemble | troupe | agora | galas | concerts
+anëtari,recruiter,198,198,198,member | boss | speaker | headman | chairperson,member | boss | speaker | headman | chairperson
+aplikohet,applied | applies,2,2,2,apply | applies | applying | prescribes | applied,apply | applies | applying | prescribes | applied
+arabët,arabs,1,1,1,arabs | arabians | syrians | berbers | bedouins,arabs | arabians | syrians | berbers | bedouins
+ardhja,arrival,1,1,1,arrival | impending | departure | imminent | demise,arrival | impending | departure | imminent | demise
+argjentinë,argentina | argentine,1,1,1,argentina | chile | uruguay | bolivia | panamerican,argentina | chile | uruguay | bolivia | panamerican
+arif,arif,355,355,1,kobi | basha | hamdi | karam | shaban,arif | kobi | basha | hamdi | karam
+ariu,bear,383,383,383,jerboa | antelopes | saiga | mink | deer,jerboa | antelopes | saiga | mink | deer
+arkeologët,archaeologists | archeologists,1,1,1,archeologists | archaeologists | excavations | archeological | archaeologically,archeologists | archaeologists | excavations | archeological | archaeologically
+arkitekti,architect,1,1,1,architect | architects | faia | architectural | builder,architect | architects | faia | architectural | builder
+arkivat,archives,1,1,1,archives | collections | documents | archival | memorabilia,archives | collections | documents | archival | memorabilia
+arkivi,archive,107,107,107,archives | archival | nypl | repository | herbarium,archives | archival | nypl | repository | herbarium
+armenia,armenia,1,1,1,armenia | persia | syria | azerbaijan | turkmenistan,armenia | persia | syria | azerbaijan | turkmenistan
+armike,enemy,1,1,1,enemy | beachhead | machineguns | volleys | massed,enemy | beachhead | machineguns | volleys | massed
+arrestohet,arrested,3,3,3,arrest | apprehended | arrested | apprehend | hanged,arrest | apprehended | arrested | apprehend | hanged
+arrestuar,arrested,1,1,1,arrested | hanged | apprehended | arraigned | interrogated,arrested | hanged | apprehended | arraigned | interrogated
+arrinë,reaches,1,1,1,reaches | reach | reaching | attains | exceeds,reaches | reach | reaching | attains | exceeds
+arritje,accomplishment | achievement | achievements,1,1,1,achievement | accomplishment | achievements | achiever | achieved,achievement | accomplishment | achievements | achiever | achieved
+arsyen,reason,2,2,2,reasons | reason | qualms | reasoning | motivation,reasons | reason | qualms | reasoning | motivation
+artificial,artificial,1,1,1,artificial | artificially | manmade | rspb | saline,artificial | artificially | manmade | rspb | saline
+artiste,artist,3,3,3,diva | artiste | artist | artists | artistes,artiste | diva | artist | artists | artistes
+ascii,ascii,2,2,1,byte | ascii | printable | ansi | encodings,ascii | byte | printable | ansi | encodings
+ashanti,ashanti,3016,3016,1,ipu | kote | kaba | ura | chedi,ashanti | ipu | kote | kaba | ura
+askujt,anyone,23,23,23,hereby | whomever | whoever | nobody | err,hereby | whomever | whoever | nobody | err
+asllan,aslan,52,52,52,husein | emin | agha | marjan | abedin,husein | emin | agha | marjan | abedin
+asllani,aslan,438,438,438,gani | shala | rati | dede | faruk,gani | shala | rati | dede | faruk
+aspekti,aspect,1,1,1,aspect | orientation | facet | situational | transformative,aspect | orientation | facet | situational | transformative
+atlantique,atlantique,2,2,1,finistère | atlantique | gironde | charente | adour,atlantique | finistère | gironde | charente | adour
+atmosferike,atmospheric,3,3,3,atmospheres | atmosphere | atmospheric | stratospheric | convective,atmospheres | atmosphere | atmospheric | stratospheric | convective
+atom,atom,1,1,1,atom | electronegativity | helium | graviton | diatomic,atom | electronegativity | helium | graviton | diatomic
+atomet,atoms,3,3,3,anions | cations | atoms | protons | nucleons,anions | cations | atoms | protons | nucleons
+australian,australian,1,1,1,australian | australasian | zealand | australia | australasia,australian | australasian | zealand | australia | australasia
+automatike,automatic,1,1,1,automatic | manually | semiautomatic | automate | automating,automatic | manually | semiautomatic | automate | automating
+autonominë,autonomy,1,1,1,autonomy | autonomous | sovereignty | junta | suzerainty,autonomy | autonomous | sovereignty | junta | suzerainty
+autorizuar,authorised | authorized,1,1,1,authorized | unauthorized | authorised | authorize | authorise,authorized | unauthorized | authorised | authorize | authorise
+aviacionit,aviation,1,1,1,aviation | firefighting | aeronautics | aeronautic | aeronautical,aviation | firefighting | aeronautics | aeronautic | aeronautical
+avull,steam,1,1,1,steam | boiler | steamboat | turbine | steamboats,steam | boiler | steamboat | turbine | steamboats
+bacău,bacău,55,55,1,hunedoara | bihor | harghita | teleorman | dolj,bacău | hunedoara | bihor | harghita | teleorman
+badami,badami,5,5,1,vijayanagara | hoysala | vijayanagar | chalukya | badami,badami | vijayanagara | hoysala | vijayanagar | chalukya
+bagëti,cattle | livestock,11,11,11,firewood | herders | hogs | cowherd | herdsman,firewood | herders | hogs | cowherd | herdsman
+balte,clay,220,220,220,cisterns | pots | urns | planks | bricks,cisterns | pots | urns | planks | bricks
+ban,ban,15250,15250,2,karn | mcb | kam | kc | loh,karn | ban | mcb | kam | kc
+banim,residency | residing,60,60,60,residence | townhouse | dormitory | resident | apartment,residence | townhouse | dormitory | resident | apartment
+banja,banja | bathroom,85,85,1,baths | hammam | toilets | cisterns | latrines,banja | baths | hammam | toilets | cisterns
+bankat,banking | banks,2,2,2,bank | banks | banking | atms | citibank,bank | banks | banking | atms | citibank
+banon,resides,1,1,1,resides | settles | reside | inhabits | chuy,resides | settles | reside | inhabits | chuy
+barbara,barbara,156,156,1,pappa | brawley | uso | salvo | koolhaas,barbara | pappa | brawley | uso | salvo
+barbare,barbarian | barbaric,16,16,16,latins | barbarous | pillage | goths | slavs,latins | barbarous | pillage | goths | slavs
+barcelonë,barcelona,1,1,1,barcelona | madrid | valencia | ciutat | mallorca,barcelona | madrid | valencia | ciutat | mallorca
+bardh,white,1,1,1,white | beli | red | chequered | fekete,white | beli | red | chequered | fekete
+bashkon,piles | unites,1,1,1,unites | unifies | unite | shared | bridged,unites | unifies | unite | shared | bridged
+bashkëpunoi,cooperated,1,1,1,cooperated | collaborated | collaborating | collaborator | collaborates,cooperated | collaborated | collaborating | collaborator | collaborates
+bashkëshortja,spouse | wife,1,1,1,spouse | wife | mistress | husband | stepmother,spouse | wife | mistress | husband | stepmother
+basketbollit,basketball,1,1,1,basketball | volleyball | softball | racquetball | gridiron,basketball | volleyball | softball | racquetball | gridiron
+batalioni,battalion,5,5,5,brigade | platoon | brigada | platoons | battalion,brigade | platoon | brigada | platoons | battalion
+bay,bay,33,33,1,krabi | phuket | hayling | banjul | songkhla,bay | krabi | phuket | hayling | banjul
+bekim,blessing,68,68,68,marian | eli | netzer | oded | dawid,marian | eli | netzer | oded | dawid
+bekuar,blessed,1,1,1,blessed | sanctified | prayed | bless | venerated,blessed | sanctified | prayed | bless | venerated
+bend,band,1,1,2,band | whitesnake | hawkwind | skiffle | portishead,bend | band | whitesnake | hawkwind | skiffle
+besimet,beliefs,1,1,1,beliefs | faiths | devotions | religions | sects,beliefs | faiths | devotions | religions | sects
+besimeve,faiths,1,1,1,faiths | religions | beliefs | syncretic | polytheistic,faiths | religions | beliefs | syncretic | polytheistic
+besimtare,believing,4920,4920,4920,pray | believer | faith | sanctification | grace,pray | believer | faith | sanctification | grace
+besueshëm,reliable,5,5,5,trustworthy | authoritative | credible | impartial | reliable,trustworthy | authoritative | credible | impartial | reliable
+besë,trust | trusted,597,597,597,vow | pledge | cherish | oaths | čorba,vow | pledge | cherish | oaths | čorba
+billy,billy,3,3,1,jody | barnaby | billy | coombes | cosby,billy | jody | barnaby | coombes | cosby
+bime,plant,6,6,6,orchids | plants | brassicaceae | mosses | cultivars,orchids | plants | brassicaceae | mosses | cultivars
+biografi,biography,3,3,3,biographic | biographical | biography | memoirs | memoir,biographic | biographical | biography | memoirs | memoir
+biologjik,biological,1,1,1,biological | biologic | microbiological | toxicological | physiological,biological | biologic | microbiological | toxicological | physiological
+biseda,chat | conversation | conversations,1,1,1,conversations | conversation | chatting | chatroom | meetings,conversations | conversation | chatting | chatroom | meetings
+bisht,ponytail | tail,3,3,3,belly | beak | tail | flippers | fangs,belly | beak | tail | flippers | fangs
+bizantit,byzantium,2,2,2,byzantine | byzantium | nikephoros | procopius | justinian,byzantine | byzantium | nikephoros | procopius | justinian
+bllok,block,1,1,1,block | pin | blocks | kis | manhole,block | pin | blocks | kis | manhole
+bllokuar,blocked | trapped,1,1,1,blocked | vandalized | tripped | trolled | vandalised,blocked | vandalized | tripped | trolled | vandalised
+bora,bora | snow,1,1,1,snow | wisp | calla | wake | bronte,bora | snow | wisp | calla | wake
+bordi,board,2,2,2,uea | board | iac | apac | agm,uea | board | iac | apac | agm
+borussia,borussia,2,2,1,bayern | borussia | cska | juventus | wolfsburg,borussia | bayern | cska | juventus | wolfsburg
+borë,snow | snowing,4,4,4,windy | frigid | snowed | snow | rain,windy | frigid | snowed | snow | rain
+bosh,blank | empty,1,1,1,empty | vanish | spoiler | insert | blockquote,empty | vanish | bosh | spoiler | insert
+bosnjë,bosnia,1,1,1,bosnia | banja | herzegovina | zvornik | foča,bosnia | banja | herzegovina | zvornik | foča
+bouches,bouches,41,41,1,savoie | allier | atlantique | vienne | pyrénées,bouches | savoie | allier | atlantique | vienne
+braktis,abandon | abandoning | abandons,5,5,5,abandoned | deserted | ruin | ruined | abandon,abandoned | deserted | ruin | ruined | abandon
+brandt,brandt,21,21,1,stürmer | prager | blomberg | spd | kreuzberg,brandt | stürmer | prager | blomberg | spd
+braziliane,brazil | brazilian,1,1,1,brazilian | paraguayan | brazilians | portuguese | peruvian,brazilian | paraguayan | brazilians | portuguese | peruvian
+bregdet,seaside | shoreline,7,7,7,coastal | beaches | coastlines | coastline | coasts,coastal | beaches | coastlines | coastline | coasts
+bregdeti,coast | coastline | seaside,1,1,1,coastline | coastal | coast | seacoast | coasts,coastline | coastal | coast | seacoast | coasts
+breza,generations,1,1,1,generations | generation | lifetimes | lineage | bask,generations | generation | lifetimes | lineage | bask
+brezat,generations,1,1,1,generations | generation | forefathers | ancestors | kin,generations | generation | forefathers | ancestors | kin
+brezave,generations,1,1,1,generations | generation | gemmill | posterity | griot,generations | generation | gemmill | posterity | griot
+brinjë,rib | ribs,28,28,28,tubercles | quadrate | cusps | indentations | denticles,tubercles | quadrate | cusps | indentations | denticles
+bronzi,bronze,1,1,1,bronze | statuette | statuettes | pewter | bracelets,bronze | statuette | statuettes | pewter | bracelets
+bruce,bruce,89,89,1,sinden | barry | yates | bickford | kinnear,bruce | sinden | barry | yates | bickford
+bruneit,brunei,10,10,10,somaliland | hejaz | oman | sultanate | terengganu,somaliland | hejaz | oman | sultanate | terengganu
+bruto,gross,483,483,483,hdi | gdp | r$ | capita | ghg,hdi | gdp | r$ | capita | ghg
+brënda,inside,8,8,8,bench | backroom | matty | sinfield | zito,bench | backroom | matty | sinfield | zito
+budapest,budapest,1,1,1,budapest | vienna | bratislava | debrecen | miskolc,budapest | vienna | bratislava | debrecen | miskolc
+budist,buddhist,1,1,1,buddhist | xuanzang | vihara | tantric | bodhidharma,buddhist | xuanzang | vihara | tantric | bodhidharma
+buenos,buenos,39,39,1,alegre | funchal | lisbon | pelotas | niterói,buenos | alegre | funchal | lisbon | pelotas
+buganda,buganda,137,137,1,pinya | bunyoro | asura | rakshasa | kediri,buganda | pinya | bunyoro | asura | rakshasa
+buke,bread,43,43,43,washing | chopping | neem | coffee | oatmeal,washing | chopping | neem | coffee | oatmeal
+bukureshtit,bucharest,2,2,2,iași | bucharest | vilnius | sibiu | iaşi,iași | bucharest | vilnius | sibiu | iaşi
+bundesliga,bundesliga,1,1,1,bundesliga | nationalliga | eintracht | bayern | hoffenheim,bundesliga | nationalliga | eintracht | bayern | hoffenheim
+bërthamë,core,29,29,29,nucleus | nuclei | fission | fissile | filament,nucleus | nuclei | fission | fissile | filament
+call,call,5028,5028,1,pep | stack | uris | amp | pon,call | pep | stack | uris | amp
+campo,campo,2,2,1,granja | campo | maestra | valle | villalba,campo | granja | maestra | valle | villalba
+canada,canada,1,1,1,canada | ontario | hola | espanola | victoria,canada | ontario | hola | espanola | victoria
+capital,capital,13,13,1,unicredit | axa | guaranty | sdc | metropole,capital | unicredit | axa | guaranty | sdc
+carol,carol,18,18,1,savoy | gordy | dolph | bourbon | furst,carol | savoy | gordy | dolph | bourbon
+cellpadding,cellpadding,2,2,1,liststyle | cellpadding | sortbottom | cellspacing | belowstyle,cellpadding | liststyle | sortbottom | cellspacing | belowstyle
+cellspacing,cellspacing,7,7,1,liststyle | addclass | assertequals | left}} | belowstyle,cellspacing | liststyle | addclass | assertequals | left}}
+cfare,what,4,4,4,blah | nope | here | what | just,blah | nope | here | what | just
+che,che,3,3,1,chi | cha | che | yuh | cau,che | chi | cha | yuh | cau
+château,château,40,40,1,châteauroux | loire | auvergne | bourg | allier,château | châteauroux | loire | auvergne | bourg
+ciklin,cycle | menstruation,2,2,2,cycles | cycle | sec | saros | sats,cycles | cycle | sec | saros | sats
+cikël,cycle,2,2,2,trivium | cycle | continua | lacuna | canticle,trivium | cycle | continua | lacuna | canticle
+cilësia,quality,1,1,1,quality | roughness | toughness | productivity | suitability,quality | roughness | toughness | productivity | suitability
+cilësitë,qualities,1,1,1,qualities | attributes | friendliness | virtues | strengths,qualities | attributes | friendliness | virtues | strengths
+cilësore,quality,240,240,240,innovative | marketable | individualized | complimentary | impactful,innovative | marketable | individualized | complimentary | impactful
+cituar,cited | quoted,1,1,1,quoted | cited | misquoted | footnoted | referenced,quoted | cited | misquoted | footnoted | referenced
+clark,clark,11,11,1,mallory | barringer | probert | barret | raines,clark | mallory | barringer | probert | barret
+col,col,1138,1138,1,nflnew | rec | ú | buf | angello,col | nflnew | rec | ú | buf
+cola,cola,15,15,1,lipton | pepsi | palmolive | domestica | bacardi,cola | lipton | pepsi | palmolive | domestica
+comté,comté,8,8,1,roussillon | franche | pyrénées | cantal | languedoc,comté | roussillon | franche | pyrénées | cantal
+corporation,corporation,172,172,1,inc | veritas | ltd | pty | alliant,corporation | inc | veritas | ltd | pty
+cover,cover,35,35,1,single | superfly | peniston | geils | ridin,cover | single | superfly | peniston | geils
+cpu,cpu,2,2,1,input/output | cpu | scheduler | ssd | mbr,cpu | input/output | scheduler | ssd | mbr
+côtes,côtes,110,110,1,franche | pyrénées | aquitaine | cantal | bigorre,côtes | franche | pyrénées | aquitaine | cantal
+dabi,dhabi,116,116,116,ahli | saipa | saveh | riffa | nassr,ahli | saipa | saveh | riffa | nassr
+dakota,dakota,44,44,1,calhoun | alamance | snohomish | buncombe | piscataquis,dakota | calhoun | alamance | snohomish | buncombe
+dal,dal,362,362,1,voi | quel | pel | sal | noi,dal | voi | quel | pel | sal
+dalai,dalai,39,39,1,ngawang | anga | dadu | golkar | lampung,dalai | ngawang | anga | dadu | golkar
+dale,dale,19551,19551,1,mack | diggs | smiley | eko | watters,dale | mack | diggs | smiley | eko
+dalja,emergence | exit | exiting,1,1,1,exit | deactivation | sof | homefront | preview,exit | deactivation | sof | homefront | preview
+daljen,appearance,2763,2763,2763,exit | accessing | edsa | drawdown | suspending,exit | accessing | edsa | drawdown | suspending
+dallime,differences,1,1,1,differences | distinctions | commonalities | difference | commonality,differences | distinctions | commonalities | difference | commonality
+dallimet,differences,1,1,1,differences | distinctions | commonalities | difference | emphases,differences | distinctions | commonalities | difference | emphases
+dallojnë,differentiate,11,11,11,distinguish | differ | distinguishes | distinguishable | dissimilar,distinguish | differ | distinguishes | distinguishable | dissimilar
+dallueshme,identifiable,8,8,8,distinguishable | distinguishing | distinct | indistinguishable | differentiated,distinguishable | distinguishing | distinct | indistinguishable | differentiated
+danez,danish,4,4,4,swedish | swede | norwegian | danish | fredrik,swedish | swede | norwegian | danish | fredrik
+danimarkë,denmark,1,1,1,denmark | sweden | norway | svendborg | frederikshavn,denmark | sweden | norway | svendborg | frederikshavn
+dante,dante,6,6,1,poeta | boccaccio | enigma | lanza | alighieri,dante | poeta | boccaccio | enigma | lanza
+dardha,pears,538,538,538,kalo | peach | vining | ripe | solan,kalo | peach | vining | ripe | solan
+daro,daro,4,4,1,taxila | knossos | harappan | daro | hesperia,daro | taxila | knossos | harappan | hesperia
+datat,dates,2,2,2,date | dates | calendars | airdates | birthdays,date | dates | calendars | airdates | birthdays
+dave,dave,49,49,1,todd | cris | butch | steffan | johnathan,dave | todd | cris | butch | steffan
+davis,davis,500,500,1,harvey | kaye | dent | pryor | miller,davis | harvey | kaye | dent | pryor
+dead,dead,20570,20570,1,anaconda | bam | killswitch | deadman | midnite,dead | anaconda | bam | killswitch | deadman
+debate,debates,1,1,2,debates | controversy | controversial | controversies | backlash,debate | debates | controversy | controversial | controversies
+dec,dec,258,258,1,cur | ui | mod | anim | ext,dec | cur | ui | mod | anim
+deklaratë,declaration | statement,2,2,2,declarations | declaration | statement | declaratory | memo,declarations | declaration | statement | declaratory | memo
+dekret,decree,1,1,1,decree | decrees | issued | proclamation | oaths,decree | decrees | issued | proclamation | oaths
+delegat,delegate,1,1,1,delegate | delegates | delegation | representatives | deputation,delegate | delegates | delegation | representatives | deputation
+delegatët,delegates,1,1,1,delegates | delegations | deputation | delegation | caucuses,delegates | delegations | deputation | delegation | caucuses
+delle,delle,2,2,1,dalle | delle | fiori | della | latte,delle | dalle | fiori | della | latte
+demografia,demographics,5,5,5,demography | geography | cartography | ecology | demographics,demography | geography | cartography | ecology | demographics
+demokraci,democracy,1,1,1,democracy | democracies | populism | democratic | democratization,democracy | democracies | populism | democratic | democratization
+demokracia,democracy,1,1,1,democracy | populism | democratisation | liberalism | democratization,democracy | populism | democratisation | liberalism | democratization
+denjë,worthy,4,4,4,unselfish | illustrious | humble | worthy | posterity,unselfish | illustrious | humble | worthy | posterity
+derguar,sending | sent | shipped,1,1,1,sent | slandered | forwarded | enquired | whither,sent | slandered | forwarded | enquired | whither
+dervishi,dervish,33,33,33,gashi | kadri | jani | basha | dede,gashi | kadri | jani | basha | dede
+derë,door,11,11,11,turnstile | wheelhouse | bricked | doorway | musi,turnstile | wheelhouse | bricked | doorway | musi
+derën,door,3,3,3,puffing | drawer | door | doors | drawers,puffing | drawer | door | doors | drawers
+detyrohet,owes,414,414,414,quits | commits | threatens | blames | blackmails,quits | commits | threatens | blames | blackmails
+detyrueshëm,compulsory | mandatory,1,1,1,mandatory | obligatory | compulsory | probationary | requirement,mandatory | obligatory | compulsory | probationary | requirement
+deutsche,deutsche,4,4,1,prosieben | schweizerische | süddeutsche | deutsche | partei,deutsche | prosieben | schweizerische | süddeutsche | partei
+deutschland,deutschland,3,3,1,partei | fernsehen | deutschland | schweiz | einheit,deutschland | partei | fernsehen | schweiz | einheit
+deva,deva,66,66,1,konda | tapi | doda | nagari | sasi,deva | konda | tapi | doda | nagari
+dhelpra,fox,1570,1570,1570,foxes | boars | garou | deltora | eidolon,foxes | boars | garou | deltora | eidolon
+dhjetori,december,12,12,12,fortieth | january | january–february | march | sixtieth,fortieth | january | january–february | march | sixtieth
+dhurata,gift | gifts | presents,1,1,1,gifts | gift | charity | alms | blessings,gifts | gift | charity | alms | blessings
+dhuratë,gift,1,1,1,gift | gifts | donation | donate | priceless,gift | gifts | donation | donate | priceless
+dhënien,awarding,641,641,641,brokering | disclosure | offering | confidentiality | bargaining,brokering | disclosure | offering | confidentiality | bargaining
+diferenca,difference,82,82,82,inconsistency | differentials | /f | irregularity | inflection,inconsistency | differentials | /f | irregularity | inflection
+digambar,digambar,23,23,1,mandir | mathura | dham | bhawan | kovil,digambar | mandir | mathura | dham | bhawan
+dija,knew,4333,4333,4333,praxis | libertas | kultura | sanat | nihil,praxis | libertas | kultura | sanat | nihil
+dijetar,scholar,1,1,1,scholar | orator | encyclopedist | debater | theologian,scholar | orator | encyclopedist | debater | theologian
+dijetarët,scholars,1,1,1,scholars | orators | jurists | logicians | theologians,scholars | orators | jurists | logicians | theologians
+dijetarëve,erudite,400,400,400,jurists | scholars | orators | farabi | sheikhs,jurists | scholars | orators | farabi | sheikhs
+dikujt,someone,8,8,8,someones | elses | his/her | him/her | forgetful,someones | elses | his/her | him/her | forgetful
+dimri,winter,1,1,1,winter | wintertime | winters | summers | rainy,winter | wintertime | winters | summers | rainy
+dinamik,dynamic,1,1,1,dynamic | gutsy | anticipatory | schematic | static,dynamic | gutsy | anticipatory | schematic | static
+dine,dine,172,172,1,bish | nasi | dini | bini | cari,dine | bish | nasi | dini | bini
+dino,dino,71,71,1,mino | totò | domani | graziano | nardi,dino | mino | totò | domani | graziano
+diplomatik,diplomatic,1,1,1,diplomatic | consular | diplomatique | attache | diplomacy,diplomatic | consular | diplomatique | attache | diplomacy
+diplomë,degree,10,10,10,diploma | diplomas | bachelor | graduation | certificate,diploma | diplomas | bachelor | graduation | certificate
+disiplina,discipline | disciplines,1,1,1,disciplines | discipline | ergonomics | socionics | terminology,disciplines | discipline | ergonomics | socionics | terminology
+disiplinë,discipline,1,1,1,discipline | methodical | disciplines | disciplinary | ergonomics,discipline | methodical | disciplines | disciplinary | ergonomics
+disku,disc | disk,1,1,1,disc | disk | cmx | therion | groove,disc | disk | cmx | therion | groove
+diskutime,discussion | discussions,1,1,1,discussions | dicussion | discussion | debates | debate,discussions | dicussion | discussion | debates | debate
+diskutimi,discussion,2,2,2,dicussion | discussion | discussions | hatting | meetup,dicussion | discussion | discussions | hatting | meetup
+diskutuar,discuss | discussed,1,1,1,discussed | debated | resolved | addressed | org/wiki/wikipedia_talk,discussed | debated | resolved | addressed | org/wiki/wikipedia_talk
+ditari,blog | diary | journal,1,1,1,diary | notebook | scrapbook | logbook | courier,diary | notebook | scrapbook | logbook | courier
+dituri,knowledge,3,3,3,intellect | wisdom | knowledge | erudition | eloquence,intellect | wisdom | knowledge | erudition | eloquence
+dizajni,design,1,1,1,design | layout | rietveld | rit | designing,design | layout | rietveld | rit | designing
+djalli,devil | satan,2,2,2,ogre | satan | ape | lucifer | beelzebub,ogre | satan | ape | lucifer | beelzebub
+doda,doda,1,1,1,doda | shala | mahala | budi | draga,doda | shala | mahala | budi | draga
+doganore,customs,33,33,33,cftc | arbitrage | invoice | ifrs | fiduciary,cftc | arbitrage | invoice | ifrs | fiduciary
+dogjën,burned | torched,1,1,1,burned | torched | looted | pillaged | desecrated,burned | torched | looted | pillaged | desecrated
+doi,doi,5,5,1,supp | /j | #t | proc | doi,doi | supp | /j | #t | proc
+dokumentuar,documented,1,1,1,documented | documents | document | documenting | authenticated,documented | documents | document | documenting | authenticated
+dollar,dollar,1,1,1,dollar | dollars | usd | us$ | baht,dollar | dollars | usd | us$ | baht
+domain,domain,82,82,1,uri | ies | foobar | fcb | url,domain | uri | ies | foobar | fcb
+dominon,dominating,4,4,4,dominates | dominate | dominant | dominating | dominated,dominates | dominate | dominant | dominating | dominated
+dominuar,dominated,1,1,1,dominated | dominant | predominated | dominating | reinvented,dominated | dominant | predominated | dominating | reinvented
+donald,donald,22,22,1,gifford | brinkley | jock | milligan | horsley,donald | gifford | brinkley | jock | milligan
+dortmund,dortmund,6,6,1,bayern | wolfsburg | schalke | wuppertaler | leverkusen,dortmund | bayern | wolfsburg | schalke | wuppertaler
+dorëzuar,delivered | surrender | surrendered,17,17,17,complied | satisfied | handed | submitted | reneged,complied | satisfied | handed | submitted | reneged
+douglas,douglas,462,462,1,brassey | knox | toombs | kirby | cranston,douglas | brassey | knox | toombs | kirby
+dramatik,dramatic,1,1,1,dramatic | drama | tragicomedy | comedic | melodramatic,dramatic | drama | tragicomedy | comedic | melodramatic
+dramaturg,playwright,2,2,2,dramatist | playwright | absurdist | satirist | tragicomedy,dramatist | playwright | absurdist | satirist | tragicomedy
+drejtorisë,directorate,1,1,1,directorate | director | directorates | superintendent | commissariat,directorate | director | directorates | superintendent | commissariat
+drejtuesi,speaker,93,93,93,executive | ceo | boss | head | staffer,executive | ceo | boss | head | staffer
+drogës,drug,1,1,1,drug | drugs | marijuana | illicit | cocaine,drug | drugs | marijuana | illicit | cocaine
+due,due,76264,76264,422,un | knuckles | sais | mondo | sia,un | knuckles | sais | mondo | sia
+dukesha,duchess,1,1,1,duchess | battenberg | archduchess | duchesses | princess,duchess | battenberg | archduchess | duchesses | princess
+dukë,duke,28,28,28,ccw | hrm | argo | drogo | ironhide,ccw | hrm | argo | drogo | ironhide
+durch,durch,97,97,1,vor | ein | einem | menschen | dem,durch | vor | ein | einem | menschen
+dyqan,shop | store,1,1,1,shop | store | drugstore | grocery | laundromat,shop | store | drugstore | grocery | laundromat
+dytësore,fringe | secondary,12,12,12,ancillary | underused | opposite | torv | billing,ancillary | underused | opposite | torv | billing
+dyzet,forty,7,7,7,thousand | sixty | eighty | twenty | fifty,thousand | sixty | eighty | twenty | fifty
+dëbuar,banished | evicted | expelled,14,14,14,pillaged | terrorized | extorted | rioted | confiscated,pillaged | terrorized | extorted | rioted | confiscated
+dëgjon,hears | listens,2,2,2,hear | hears | listens | listen | shouts,hear | hears | listens | listen | shouts
+dëmtim,damage | injury,1,1,1,injury | damage | cruciate | ligament | injuries,injury | damage | cruciate | ligament | injuries
+dëmtimi,damage | injury,1,1,1,injury | damage | injuries | concussion | soreness,injury | damage | injuries | concussion | soreness
+dëshiruar,desired,1,1,1,desired | satisfied | wish | unsatisfied | wishing,desired | satisfied | wish | unsatisfied | wishing
+dështuar,failed,2,2,2,dented | failed | averted | jeopardized | thwarted,dented | failed | averted | jeopardized | thwarted
+dôme,dôme,46,46,1,cantal | pyrénées | charentes | alpes | lozère,dôme | cantal | pyrénées | charentes | alpes
+ecur,walked,15,15,15,lean | swung | waded | uphill | walk,lean | swung | waded | uphill | walk
+eddie,eddie,236,236,1,goo | geezer | smokin | eubanks | hasselhoff,eddie | goo | geezer | smokin | eubanks
+edukative,educational,3,3,3,educative | pedagogical | educational | pedagogic | educationally,educative | pedagogical | educational | pedagogic | educationally
+efendi,efendi,4,4,1,wali | bektashi | ahmet | efendi | hali,efendi | wali | bektashi | ahmet | hali
+egjiptian,egyptian,1,1,1,egyptian | mesopotamian | egyptians | theban | ptolemaic,egyptian | mesopotamian | egyptians | theban | ptolemaic
+egjiptiane,egyptian,1,1,1,egyptian | mesopotamian | phoenician | egyptians | theban,egyptian | mesopotamian | phoenician | egyptians | theban
+ekspedita,expedition | expeditions,1,1,1,expeditions | expedition | circumnavigated | circumnavigation | circumnavigate,expeditions | expedition | circumnavigated | circumnavigation | circumnavigate
+eksperiencë,experience,1,1,1,experience | hone | backroom | notoriety | mentoring,experience | hone | backroom | notoriety | mentoring
+eksperimentale,experimental,1,1,1,experimental | experiments | experimentation | experimenters | experiment,experimental | experiments | experimentation | experimenters | experiment
+ekstreme,extreme,1,1,1,extreme | extremes | moderate | therapeutic | skeptics,extreme | extremes | moderate | therapeutic | skeptics
+ekuador,ecuador,48,48,48,uruguay | uruguayans | paraguayans | bolivian | paraguay,uruguay | uruguayans | paraguayans | bolivian | paraguay
+ekuatoriale,equatorial,1,1,1,equatorial | equator | °s | latitudes | equatoria,equatorial | equator | °s | latitudes | equatoria
+ekzekutive,executive,2,2,2,supervisory | executive | delegated | subordinate | departmental,supervisory | executive | delegated | subordinate | departmental
+ekzekutuar,execute | executed,1,1,1,executed | hacked | programmed | execute | execution,executed | hacked | programmed | execute | execution
+ekzistonin,existed,1,1,1,existed | exist | coexisted | there | arose,existed | exist | coexisted | there | arose
+elementë,components | elements | items,1,1,1,elements | element | elementals | items | elemental,elements | element | elementals | items | elemental
+elementët,items,7,7,7,elements | element | elementals | components | stabilizers,elements | element | elementals | components | stabilizers
+email,email,2,2,1,mail | email | mailbox | webmail | login,email | mail | mailbox | webmail | login
+emigrantëve,migrants,2,2,2,migrant | migrants | diaspora | immigrants | latinos,migrant | migrants | diaspora | immigrants | latinos
+emigruar,emigrated | immigrated,2,2,2,migrated | emigrated | immigrated | resettled | emigrate,migrated | emigrated | immigrated | resettled | emigrate
+emirati,emirati,1376,1376,1,emirate | futa | astara | sokoto | pahang,emirati | emirate | futa | astara | sokoto
+emisioni,show,173,173,173,nrk | presenter | rfi | sctv | télé,nrk | presenter | rfi | sctv | télé
+emocionale,emotional,1,1,1,emotional | interpersonal | gestural | affective | emotion,emotional | interpersonal | gestural | affective | emotion
+empordà,empordà,2,2,1,llobregat | empordà | baix | comarca | girona,empordà | llobregat | baix | comarca | girona
+enrique,enrique,21,21,1,alarcón | monge | luis | alvaro | reynaldo,enrique | alarcón | monge | luis | alvaro
+env,env,14,14,1,tostring | wikibase | ustring | fmt | ecnumber,env | tostring | wikibase | ustring | fmt
+enët,dishes,1863,1863,1863,bladders | intestines | stools | mouths | stomachs,bladders | intestines | stools | mouths | stomachs
+erik,eric | erik,43,43,1,conny | quist | thule | wolter | leif,erik | conny | quist | thule | wolter
+ernesto,ernesto,161,161,1,conte | risso | emilio | federico | morio,ernesto | conte | risso | emilio | federico
+erërat,breezes | winds,1,1,1,breezes | gales | sunsets | latitudes | tides,breezes | gales | sunsets | latitudes | tides
+estetike,aesthetic,2,2,2,esthetic | aesthetic | aesthetics | naturalness | materiality,esthetic | aesthetic | aesthetics | naturalness | materiality
+euphorbia,euphorbia,5,5,1,arthonia | gentiana | primula | campanula | euphorbia,euphorbia | arthonia | gentiana | primula | campanula
+fabrikë,factory | plant,1,1,1,factory | factories | manufactory | foundry | glassworks,factory | factories | manufactory | foundry | glassworks
+facto,facto,1,1,1,facto | jure | tela | sovereign | cpb,facto | jure | tela | sovereign | cpb
+fajtor,guilty,3,3,3,wrongful | rapist | guilty | culpable | remorseful,wrongful | rapist | guilty | culpable | remorseful
+faktet,facts,1,1,1,facts | reasonings | truths | testimonies | snopes,facts | reasonings | truths | testimonies | snopes
+faktori,factor,1,1,1,factor | factors | determinant | determinants | lag,factor | factors | determinant | determinants | lag
+fakultet,faculty,1,1,1,faculty | faculties | polytechnics | puc | diploma,faculty | faculties | polytechnics | puc | diploma
+faleminderit,thanks,6,6,6,thank | thankyou | congratulations | zootalk | heh,thank | thankyou | congratulations | zootalk | heh
+falur,forgiven | pardoned,16,16,16,prayed | humbled | pray | ful | salat,prayed | humbled | pray | ful | salat
+familjar,family,1,1,1,family | familial | familia | families | bereaved,family | familial | familia | families | bereaved
+fanellën,flannel,840,840,840,shirt | armband | maradona | jerseys | kaká,shirt | armband | maradona | jerseys | kaká
+fantastike,amazing | awesome | fantastic,2,2,2,surreal | fantastic | memorable | fantastical | thrilling,surreal | fantastic | memorable | fantastical | thrilling
+fara,cumin | seed | seeds,12,12,13,chickpea | husks | canna | ambrosia | licorice,chickpea | fara | husks | canna | ambrosia
+faraoni,fir | pharaoh,5,5,5,amun | ramesses | ptah | amenhotep | pharaoh,amun | ramesses | ptah | amenhotep | pharaoh
+faraonit,pharaoh,11,11,11,ramesses | amun | ptah | amenhotep | amenemhat,ramesses | amun | ptah | amenhotep | amenemhat
+faruk,faruk,91,91,1,sanda | sasa | marjan | heba | javor,faruk | sanda | sasa | marjan | heba
+fatkeqësisht,unfortunately,4,4,4,sadly | fortunately | thankfully | unfortunately | freaked,sadly | fortunately | thankfully | unfortunately | freaked
+federico,federico,2,2,1,arnoldo | federico | claudio | filiberto | leopoldo,federico | arnoldo | claudio | filiberto | leopoldo
+femije,child | children | kids,2,2,2,annabella | child | oriana | cecelia | gloriana,annabella | child | oriana | cecelia | gloriana
+femijet,children,4,4,4,yeshivas | mothers | parents | children | orphans,yeshivas | mothers | parents | children | orphans
+ferri,hell,240,240,241,supermen | utopia | baggins | golgotha | odo,ferri | supermen | utopia | baggins | golgotha
+festat,holidays,1,1,1,holidays | festivities | weddings | festivals | parades,holidays | festivities | weddings | festivals | parades
+festohet,celebrated,2,2,2,celebrates | celebrated | celebrate | celebration | feast_day,celebrates | celebrated | celebrate | celebration | feast_day
+fetarë,religious,3,3,3,clerics | secularists | religious | irreligious | clergymen,clerics | secularists | religious | irreligious | clergymen
+feve,religions,1,1,1,religions | faiths | abrahamic | creeds | bahai,religions | faiths | abrahamic | creeds | bahai
+fikse,fixed,5,5,5,tsp | irr | fec | nextel | fixed,tsp | irr | fec | nextel | fixed
+fiksuar,fixed | obsessed,412,412,412,affixed | lowered | clipped | sketched | encoded,affixed | lowered | clipped | sketched | encoded
+fildishtë,ivory,1,1,1,ivory | terrapin | tangara | tusk | lank,ivory | terrapin | tangara | tusk | lank
+filologjisë,philology,1,1,1,philology | philological | docent | musicology | zoology,philology | philological | docent | musicology | zoology
+finalist,finalist,76,76,1,final | masterchef | semifinal | cev | super,finalist | final | masterchef | semifinal | cev
+financuar,financed | funded,1,1,1,financed | funded | subsidised | invested | spearheaded,financed | funded | subsidised | invested | spearheaded
+firenze,firenze,1,1,1,firenze | giustiniani | nuova | borghese | caserta,firenze | giustiniani | nuova | borghese | caserta
+fisnikët,nobles,1,1,1,nobles | noblemen | patricians | magnates | aristocrats,nobles | noblemen | patricians | magnates | aristocrats
+fitim,profit,6,6,6,profits | windfall | earnings | dividend | payoff,profits | windfall | earnings | dividend | payoff
+fitoj,win,1,1,1,win | won | gain | winning | wins,win | won | gain | winning | wins
+fixhi,fiji,5,5,5,miskito | tamba | arawak | fijian | fiji,miskito | tamba | arawak | fijian | fiji
+fizikisht,physically,1,1,1,physically | instantaneously | mentally | emotionally | cleanly,physically | instantaneously | mentally | emotionally | cleanly
+fjalim,speech,1,1,1,speech | eulogy | speeches | oration | salute,speech | eulogy | speeches | oration | salute
+fjalorin,dictionary | vocabulary,1,1,1,dictionary | dictionaries | lexicon | thesaurus | lexicography,dictionary | dictionaries | lexicon | thesaurus | lexicography
+flash,flash,498,498,1,plex | jukebox | handle | slap | bleep,flash | plex | jukebox | handle | slap
+flasim,talk,124,124,124,¡ouch | behave | tmf | fais | vse,¡ouch | behave | tmf | fais | vse
+flokët,hair | haircut,11,11,11,nipples | whiskers | lips | bellies | breasts,nipples | whiskers | lips | bellies | breasts
+flota,fleet,5,5,5,seaborne | dardanelles | ironclad | corsairs | fleet,seaborne | dardanelles | ironclad | corsairs | fleet
+foli,spoke,1,1,1,spoke | joked | tore | quipped | cheek,spoke | joked | tore | quipped | cheek
+folës,speaker,514,514,514,speaking | eskimo | kru | tigrinya | saliba,speaking | eskimo | kru | tigrinya | saliba
+fondi,fund,2,2,2,ncb | fund | gulbenkian | endowment | unep,ncb | fund | gulbenkian | endowment | unep
+forcuar,strengthen | strengthened,1,1,1,strengthened | strengthen | exploited | tightened | weakened,strengthened | strengthen | exploited | tightened | weakened
+formacion,formation | lineup,9,9,9,phalanx | vaqueros | tfc | lvf | fw,phalanx | vaqueros | tfc | lvf | fw
+formal,formal,9,9,1,formalised | utd | sfa | ipt | transformational,formal | formalised | utd | sfa | ipt
+formale,formal,7,7,7,form | transformational | coercive | modus | formalised,form | transformational | coercive | modus | formalised
+formalisht,formally,1,1,1,formally | technically | officially | formalised | formal,formally | technically | officially | formalised | formal
+formati,format,1,1,1,format | printable | avs | unformatted | itc,format | printable | avs | unformatted | itc
+fortifikuar,fortified,1,1,1,fortified | fortifications | oppidum | garrisoned | impregnable,fortified | fortifications | oppidum | garrisoned | impregnable
+forumi,forum,1,1,1,forum | unu | cei | refoundation | hrc,forum | unu | cei | refoundation | hrc
+fotograf,photographer,1,1,1,photographer | photo | photograph | photography | photographing,photographer | photo | photograph | photography | photographing
+fotografia,photography,1,1,1,photography | photographs | photo | photographing | photos,photography | photographs | photo | photographing | photos
+fqinjë,neighbors | neighbours,1,1,1,neighbors | neighbours | neighboring | eachother | periphery,neighbors | neighbours | neighboring | eachother | periphery
+fqinjët,neighbors | neighbours,1,1,1,neighbors | neighbours | periphery | gangs | strangers,neighbors | neighbours | periphery | gangs | strangers
+franc,franc,16,16,1,phillipe | briand | frenchman | abbé | bazin,franc | phillipe | briand | frenchman | abbé
+franche,franche,6,6,1,aquitaine | allier | gironde | roussillon | loire,franche | aquitaine | allier | gironde | roussillon
+françeskan,franciscan,1,1,1,franciscan | friars | friar | salesian | abbé,franciscan | friars | friar | salesian | abbé
+fred,fred,31,31,1,sigel | maximillian | hipp | beck | heinie,fred | sigel | maximillian | hipp | beck
+frederik,frederic | frederick | frederik,17,17,1,klemens | bülow | valdemar | elector | erasmus,frederik | klemens | bülow | valdemar | elector
+fribourg,fribourg,1,1,1,fribourg | neuchâtel | bern | yverdon | aargau,fribourg | neuchâtel | bern | yverdon | aargau
+froni,throne,1,1,1,throne | pippin | usurper | carloman | dethroned,throne | pippin | usurper | carloman | dethroned
+fronti,front,1,1,1,front | armee | cer | korps | echelon,front | armee | cer | korps | echelon
+fryma,breath,21,21,21,invigorating | fervor | permeates | fervour | patriotism,invigorating | fervor | permeates | fervour | patriotism
+fshatarëve,peasants,1,1,1,peasants | peasantry | peasant | villagers | sharecroppers,peasants | peasantry | peasant | villagers | sharecroppers
+ftp,ftp,5,5,1,smtp | rsvp | referrer | tcp | ftp,ftp | smtp | rsvp | referrer | tcp
+fushatën,campaign,1,1,1,campaign | campaigns | campaigning | campaigned | campaigners,campaign | campaigns | campaigning | campaigned | campaigners
+futbollisti,footballer,1,1,1,footballer | player | football | sportsperson | futsal,footballer | player | football | sportsperson | futsal
+fytyrën,face,34,34,34,breasts | buttocks | lovingly | lips | genitals,breasts | buttocks | lovingly | lips | genitals
+fytyrës,facial,2,2,2,buttocks | facial | pubic | vulva | genitals,buttocks | facial | pubic | vulva | genitals
+fürstenberg,fürstenberg,163,163,1,leiningen | simmern | sondershausen | blankenburg | hohenlohe,fürstenberg | leiningen | simmern | sondershausen | blankenburg
+gabimet,errors | faults | mistakes | wrongs,1,1,1,errors | mistakes | error | blunders | missteps,errors | mistakes | error | blunders | missteps
+gama,gamma,199,199,199,stingray | hf | excite | afm | starlight,gama | stingray | hf | excite | afm
+gamë,range,8,8,8,variety | ranging | assortment | plethora | diverse,variety | ranging | assortment | plethora | diverse
+gani,gani,1,1,1,gani | sani | kani | beri | basha,gani | sani | kani | beri | basha
+garave,pennant,1619,1619,1619,racing | usac | hillclimb | fia | sportscar,racing | usac | hillclimb | fia | sportscar
+gary,gary,674,674,1,mcconville | gidley | ranulph | hornaday | mears,gary | mcconville | gidley | ranulph | hornaday
+gazetare,journalist | reporter,1,1,1,journalist | reporter | correspondent | columnist | photojournalist,journalist | reporter | correspondent | columnist | photojournalist
+gezuar,cheers | happy,3349,3349,3349,"ere | there, | timi | nga | mene","ere | there, | timi | nga | mene"
+gif,gif,3,3,1,png | org/wiki/file | gif | eg | org/wiki/image,gif | png | org/wiki/file | eg | org/wiki/image
+giorgio,giorgio,12,12,1,duccio | piero | domenico | santis | giulio,giorgio | duccio | piero | domenico | santis
+giotto,giotto,1,1,1,giotto | duccio | brunelleschi | michelangelo | carracci,giotto | duccio | brunelleschi | michelangelo | carracci
+gironde,gironde,34,34,1,pyrénées | alpes | lozère | roussillon | hérault,gironde | pyrénées | alpes | lozère | roussillon
+gjalpë,butter,16,16,16,teaspoon | fillet | mashed | pickled | minced,teaspoon | fillet | mashed | pickled | minced
+gjendur,located,4,4,4,found | malai | misidentified | located | immortalised,found | malai | misidentified | located | immortalised
+gjenerata,generation | generations,1,1,1,generation | generations | awa | roku | maestros,generation | generations | awa | roku | maestros
+gjenetik,genetic,1,1,1,genetic | chromosomal | genetically | genetics | genomic,genetic | chromosomal | genetically | genetics | genomic
+gjenetike,genetic,1,1,1,genetic | chromosomal | genomic | genetically | dna,genetic | chromosomal | genomic | genetically | dna
+gjenevë,geneva,1,1,1,geneva | lausanne | basle | brussels | nyon,geneva | lausanne | basle | brussels | nyon
+gjetjet,findings,13,13,13,clues | excavations | uncovered | unearthed | excavation,clues | excavations | uncovered | unearthed | excavation
+gji,breast | breastfeeding | gulf,291,291,291,cay | auk | phuket | tay | barnegat,cay | auk | phuket | tay | barnegat
+gjithmone,always,1,1,1,always | forever | sempre | everybody | everyone,always | forever | sempre | everybody | everyone
+gjuhësor,lingual | linguistic,1,1,1,linguistic | sociolinguistic | sociolinguistics | multilingualism | trilingual,linguistic | sociolinguistic | sociolinguistics | multilingualism | trilingual
+gjumi,asleep | sleep | sleepover,2,2,2,awake | sleep | waking | asleep | couch,awake | sleep | waking | asleep | couch
+gjumë,nap | sleep,1,1,1,sleep | asleep | sweating | sobbing | shivering,sleep | asleep | sweating | sobbing | shivering
+gjykimi,judgement | judgment,1,1,1,judgment | judgement | judgments | overturning | adjudication,judgment | judgement | judgments | overturning | adjudication
+gjyqi,trial,2,2,2,courtroom | trial | retrial | verdict | judge,courtroom | trial | retrial | verdict | judge
+gjyqësore,judicial,1,1,1,judicial | prosecutorial | pretrial | judiciary | tribunals,judicial | prosecutorial | pretrial | judiciary | tribunals
+godet,hits,592,592,592,explode | midair | deflects | blasts | grabs,explode | midair | deflects | blasts | grabs
+goja,mouth,2,2,2,fingertips | mouth | sucking | mouths | testicles,fingertips | mouth | sucking | mouths | testicles
+gordon,gordon,36,36,1,goodwin | denholm | eldon | bateman | spong,gordon | goodwin | denholm | eldon | bateman
+grada,degrees | rank,1,1,1,rank | letran | mater | wrangler | degrees,rank | letran | mater | wrangler | degrees
+granada,granada,15,15,1,badajoz | córdoba | numancia | valladolid | albacete,granada | badajoz | córdoba | numancia | valladolid
+grant,grant,166,166,1,westerman | rucker | shepard | nott | harrison,grant | westerman | rucker | shepard | nott
+graubünden,graubünden,1,1,1,graubünden | glarus | oberland | olten | schwyz,graubünden | glarus | oberland | olten | schwyz
+grimca,particle | particles | supercharged,2,2,2,neutrons | particles | nucleons | photons | protons,neutrons | particles | nucleons | photons | protons
+gsub,gsub,2,2,1,ustring | gsub | tonumber | elseif | tostring,gsub | ustring | tonumber | elseif | tostring
+guetta,guetta,2,2,1,lavigne | guetta | celine | avril | tiësto,guetta | lavigne | celine | avril | tiësto
+guru,guru,1,1,1,guru | swaminarayan | gurus | sadhu | samarth,guru | swaminarayan | gurus | sadhu | samarth
+guxim,courage | guts,4,4,4,courageous | courageously | tact | courage | fearlessly,courageous | courageously | tact | courage | fearlessly
+hapësinor,spatial,8,8,8,nasa | spacelab | spaceflight | jaxa | iss,nasa | spacelab | spaceflight | jaxa | iss
+harmoni,harmony,2,2,2,harmonious | harmony | harmoniously | watley | amity,harmonious | harmony | harmoniously | watley | amity
+harold,harold,372,372,1,harling | gibbins | laughton | hobson | clough,harold | harling | gibbins | laughton | hobson
+harris,harris,556,556,1,garfield | smithers | holmes | carter | harry,harris | garfield | smithers | holmes | carter
+hartë,map,1,1,1,map | maps | landsat | mapquest | atlases,map | maps | landsat | mapquest | atlases
+hartën,map,1,1,1,map | landsat | maps | mapquest | clickable,map | landsat | maps | mapquest | clickable
+hashim,hashim,1,1,1,hashim | dsp | abdullahi | saiful | sabri,hashim | dsp | abdullahi | saiful | sabri
+haxhiu,hadji,783,783,783,berisha | emre | abdurrahman | kadri | stafa,berisha | emre | abdurrahman | kadri | stafa
+hebraike,hebrew | jewish,3,3,3,aramaic | septuagint | hebrew | syriac | masoretic,aramaic | septuagint | hebrew | syriac | masoretic
+hektarë,acre | acres | hectares,1,1,1,hectares | hectare | cropland | acres | farmland,hectares | hectare | cropland | acres | farmland
+hekur,iron,1,1,1,iron | ferrous | manganese | corroded | arsenic,iron | ferrous | manganese | corroded | arsenic
+helena,helen | helena,16,16,1,aspasia | eurydice | athena | katerina | minotaur,helena | aspasia | eurydice | athena | katerina
+heq,lifts | removes,25,25,25,pulls | snaps | shoves | grabs | rid,pulls | snaps | shoves | grabs | rid
+heqjen,removal,31,31,31,imposition | abolishment | abolishing | moratorium | suspending,imposition | abolishment | abolishing | moratorium | suspending
+hermann,hermann,7,7,1,harnack | heinz | eckart | baumeister | metzler,hermann | harnack | heinz | eckart | baumeister
+hernández,hernández,29,29,1,casillas | pizarro | camacho | lisandro | angulo,hernández | casillas | pizarro | camacho | lisandro
+heshtje,silence | stillness,1,1,1,silence | nauseam | astonishment | tirade | shame,silence | nauseam | astonishment | tirade | shame
+hidhur,bitter,22,22,22,shaken | bitterness | puffed | spoiled | smothered,shaken | bitterness | puffed | spoiled | smothered
+himni,anthem,1,1,1,anthem | salute | anthems | hymn | chant,anthem | salute | anthems | hymn | chant
+hip,eep | hip,2,2,1,banger | hip | rockers | techno | bhangra,hip | banger | rockers | techno | bhangra
+hipoteza,hypothesis,2,2,2,hypotheses | hypothesis | hypothetical | hypothesised | derivation,hypotheses | hypothesis | hypothetical | hypothesised | derivation
+hiqet,lifted | removed,37,37,37,hardens | remove | itchy | wraps | bails,hardens | remove | itchy | wraps | bails
+hir,sake,308,308,309,sinner | sennen | lovin | nishan | nona,hir | sinner | sennen | lovin | nishan
+historitë,stories,19,19,19,histories | history | genealogies | personages | legends,histories | history | genealogies | personages | legends
+hit,hit,71,71,1,gimme | moi | goodbye | roxette | bolero,hit | gimme | moi | goodbye | roxette
+hitler,hitler,1,1,1,hitler | führer | göring | ribbentrop | nazi,hitler | führer | göring | ribbentrop | nazi
+hitlerit,hitler,1,1,1,hitler | ribbentrop | göring | himmler | nazi,hitler | ribbentrop | göring | himmler | nazi
+hlist,hlist,569,569,1,datetime | adj | length_mi | je | func,hlist | datetime | adj | length_mi | je
+holandeze,dutch,1,1,1,dutch | belgian | flemish | danish | indonesian,dutch | belgian | flemish | danish | indonesian
+hollësi,detail | details,1,1,1,detail | detailed | particulars | sketchy | carcharoth,detail | detailed | particulars | sketchy | carcharoth
+hondurasi,honduras,6,6,6,panama | nicaragua | cuba | chiriquí | hispaniola,panama | nicaragua | cuba | chiriquí | hispaniola
+hop,hoop | hop,1,1,1,hop | mandopop | hip | pop | cantopop,hop | mandopop | hip | pop | cantopop
+horizontal,horizontal,1,1,1,horizontal | vertical | diagonal | left/right | rectangle,horizontal | vertical | diagonal | left/right | rectangle
+huajt,foreigners,1,1,1,foreigners | strangers | foreign | foreigner | outsiders,foreigners | strangers | foreign | foreigner | outsiders
+huazuar,borrowed | lent,1,1,1,borrowed | loaned | loan | derived | grafted,borrowed | loaned | loan | derived | grafted
+hugo,hugo,2,2,1,jove | hugo | casanova | charly | goya,hugo | jove | casanova | charly | goya
+humane,humane,1,1,1,humane | humanitas | humanistic | human | humanism,humane | humanitas | humanistic | human | humanism
+humanitare,humanitarian,1,1,1,humanitarian | volunteerism | civic | advocacy | lgbtq,humanitarian | volunteerism | civic | advocacy | lgbtq
+humb,lose,2,2,2,loses | lose | lost | recovers | regains,loses | lose | lost | recovers | regains
+humbet,loses,1,1,1,loses | overcomes | disappears | lose | forfeits,loses | overcomes | disappears | lose | forfeits
+ian,ian | lan,726,726,1,adrian | fba | kreider | whiting | rory,ian | adrian | fba | kreider | whiting
+ikona,icon | icons,1,1,1,icons | icon | iconostasis | window | altarpieces,icons | icon | iconostasis | window | altarpieces
+ikën,escapes | gone | leaving,745,745,745,runaways | droves | darlings | cannibals | vagrants,runaways | droves | darlings | cannibals | vagrants
+ilia,ilia | ilya,110,110,1,dio | theodosia | savino | valter | pontus,ilia | dio | theodosia | savino | valter
+ille,ille,129,129,1,haut | plaine | montagne | basse | savoie,ille | haut | plaine | montagne | basse
+ilustruar,illustrated,1,1,1,illustrated | illustrate | illustrating | illustrations | captioned,illustrated | illustrate | illustrating | illustrations | captioned
+imazhet,images,1,1,1,images | imagery | pictures | avatars | visualizations,images | imagery | pictures | avatars | visualizations
+imazhi,image,1,1,1,image | avatar | sedona | yoni | picture,image | avatar | sedona | yoni | picture
+individi,individual,1,1,1,individual | volition | person | altruistic | vicarious,individual | volition | person | altruistic | vicarious
+individët,individuals,1,1,1,individuals | individual | persons | disabilities | singaporeans,individuals | individual | persons | disabilities | singaporeans
+indre,indre,27,27,1,alpes | charente | hérault | morbihan | auvergne,indre | alpes | charente | hérault | morbihan
+informacionet,govt | information,1,1,1,information | info | informations | details | infos,information | info | informations | details | infos
+instaluar,installed,1,1,1,installed | install | installing | reinstalled | concentrator,installed | install | installing | reinstalled | concentrator
+institut,institute,2,2,2,institut | institute | institution | institutet | collegium,institut | institute | institution | institutet | collegium
+instrumente,instruments,1,1,1,instruments | instrument | stringed | instrumentation | accordions,instruments | instrument | stringed | instrumentation | accordions
+instrumentet,instruments,1,1,1,instruments | instrumentation | instrument | stringed | mandolins,instruments | instrumentation | instrument | stringed | mandolins
+integrim,integration,1,1,1,integration | reintegration | rpp | unity | pdk,integration | reintegration | rpp | unity | pdk
+inteligjencës,intelligence,1,1,1,intelligence | intelligent | cyber | intelligences | nsa,intelligence | intelligent | cyber | intelligences | nsa
+intensiteti,intensity,1,1,1,intensity | dissipation | attenuation | magnitude | instantaneous,intensity | dissipation | attenuation | magnitude | instantaneous
+internacional,international,5,5,5,internacional | internationale | juvenil | nacional | international,internacional | internationale | juvenil | nacional | international
+interpretim,interpretation,1,1,1,interpretation | reinterpretation | stanislavski | recasting | interpretations,interpretation | reinterpretation | stanislavski | recasting | interpretations
+interpretimi,interpretation | interpreting | performance,1,1,1,interpretation | recasting | reinterpretation | elaboration | elaborating,interpretation | recasting | reinterpretation | elaboration | elaborating
+intervista,interview | interviews,1,1,1,interviews | interview | reportage | interviewee | interviewing,interviews | interview | reportage | interviewee | interviewing
+investimet,investments,1,1,1,investments | infrastructure | investment | infrastructural | financing,investments | infrastructure | investment | infrastructural | financing
+investimeve,investments,2,2,2,investment | investments | reinvestment | fdi | financing,investment | investments | reinvestment | fdi | financing
+inxhinieria,engineering,1,1,1,engineering | mechatronics | engineer | technologist | engineers,engineering | mechatronics | engineer | technologist | engineers
+iowa,iowa,176,176,1,russellville | macon | kokomo | petoskey | clarksville,iowa | russellville | macon | kokomo | petoskey
+ipairs,ipairs,11,11,1,concat | num | datetime | is_set | length_mi,ipairs | concat | num | datetime | is_set
+irakut,iraqi,4,4,4,tikrit | iraq | kirkuk | iraqi | samarra,tikrit | iraq | kirkuk | iraqi | samarra
+irani,iran,1,1,2,iran | iranian | tajikistan | libya | afghanistan,irani | iran | iranian | tajikistan | libya
+irlandez,irish | irishman,1,1,1,irish | bahamian | scottish | welsh | barbadian,irish | bahamian | scottish | welsh | barbadian
+ishe,were,21773,21773,21773,hunk | shag | grog | iko | hte,hunk | shag | grog | iko | hte
+ishim,were,1202,1202,1202,ours | —were | aye | lovin | folks,ours | —were | aye | lovin | folks
+islanda,iceland,3,3,3,aruba | svalbard | iceland | netherlands | greenland,aruba | svalbard | iceland | netherlands | greenland
+islandë,iceland,15,15,15,upernavik | greenland | willemstad | lolland | heliports,upernavik | greenland | willemstad | lolland | heliports
+italiana,italiana,1,1,1,italiana | italiane | italiani | piccola | italia,italiana | italiane | italiani | piccola | italia
+italianët,italians,1,1,1,italians | sicilians | blackshirts | mafiosi | argentines,italians | sicilians | blackshirts | mafiosi | argentines
+italo,italo,1,1,1,italo | italian | gianna | mafioso | russo,italo | italian | gianna | mafioso | russo
+izrael,israel,1,1,1,israel | israeli | lehi | eilat | hadad,israel | israeli | lehi | eilat | hadad
+janari,january,25,25,25,kotka | dsa | sampo | sakari | silja,kotka | dsa | sampo | sakari | silja
+janinë,ioannina,1,1,1,ioannina | patras | kavala | adrianople | peloponnese,ioannina | patras | kavala | adrianople | peloponnese
+japonisht,japanese,1,1,1,japanese | katakana | kiseki | seki | tamagotchi,japanese | katakana | kiseki | seki | tamagotchi
+jave,week,1,1,1,week | friday | weekend | hsv | weeks,week | friday | weekend | hsv | weeks
+javier,javier,127,127,1,pasqual | bedoya | alcaraz | xavi | marcial,javier | pasqual | bedoya | alcaraz | xavi
+jehona,echo,712,712,712,jubilation | echoes | fado | kaleidoscope | pride,jubilation | echoes | fado | kaleidoscope | pride
+jehonë,echo | echoes,1,1,1,echoes | backlash | resurgence | nostalgia | resonated,echoes | backlash | resurgence | nostalgia | resonated
+jem,be | boyz,421,421,422,"me, | thee | jad | you, | gotta","jem | me, | thee | jad | you,"
+jennifer,jennifer,174,174,1,buddytv | ibdb | kidman | kym | deanna,jennifer | buddytv | ibdb | kidman | kym
+jersey,jersey,2,2,1,hampshire | jersey | lymington | chatham | stonington,jersey | hampshire | lymington | chatham | stonington
+jerusalem,jerusalem,1,1,1,jerusalem | nineveh | babylon | caesarea | damascus,jerusalem | nineveh | babylon | caesarea | damascus
+jeshile,green,1,1,1,green | ruffled | purple | colored | trimmings,green | ruffled | purple | colored | trimmings
+joachim,joachim,362,362,1,engelbert | graf | phoebus | stéphane | leeb,joachim | engelbert | graf | phoebus | stéphane
+johnny,johnny,37,37,1,shorty | smalls | markie | sammy | lenny,johnny | shorty | smalls | markie | sammy
+jonathan,jonathan,190,190,1,ryall | morrison | graeme | hendry | howarth,jonathan | ryall | morrison | graeme | hendry
+jone,our,301,301,302,tonite | womack | iko | flavin | grp,jone | tonite | womack | iko | flavin
+jong,jong | yong,5,5,1,cheol | chung | kwang | byun | jong,jong | cheol | chung | kwang | byun
+josef,josef | jozef,6,6,1,benno | holz | fritz | goldberger | kaspar,josef | benno | holz | fritz | goldberger
+josif,josip,23,23,23,iosif | lazar | atanas | kuzma | vasil,iosif | lazar | atanas | kuzma | vasil
+josip,josip,17,17,1,todor | velimir | tomislav | svetozar | ljubomir,josip | todor | velimir | tomislav | svetozar
+jul,jul | julius | yul,170,170,1,mateusz | szymon | paweł | wacław | andrzej,jul | mateusz | szymon | paweł | wacław
+junior,junior,2,2,1,juniors | junior | rfk | ncl | ail,junior | juniors | rfk | ncl | ail
+justin,justin,138,138,1,olly | colm | mcentee | langan | aylward,justin | olly | colm | mcentee | langan
+jusufi,joseph,17922,17922,17922,jusuf | mulla | hasan | imam | saari,jusuf | mulla | hasan | imam | saari
+kabinetit,cabinet,1,1,1,cabinet | chp | tem | psc | unp,cabinet | chp | tem | psc | unp
+kai,kai,1,1,1,kai | ryu | shinzo | budo | sho,kai | ryu | shinzo | budo | sho
+kalorës,knight | knights,1,1,1,knights | horsemen | cavalrymen | dragoons | knightly,knights | horsemen | cavalrymen | dragoons | knightly
+kampet,camps,1,1,1,camps | majdanek | internees | belsen | mauthausen,camps | majdanek | internees | belsen | mauthausen
+kampione,champion,4,4,4,championship | champions | campionato | champion | supercup,championship | champions | campionato | champion | supercup
+kanadez,canadian,1,1,1,canadian | caymanian | barbadian | zealander | kenyan,canadian | caymanian | barbadian | zealander | kenyan
+kanale,canals | channels,1,1,1,channels | channelled | weirs | levees | channel,channels | channelled | weirs | levees | channel
+kanalet,canals | channels,1,1,1,channels | levees | channelled | weirs | sewer,channels | levees | channelled | weirs | sewer
+kancelari,chancellor,35,35,35,papen | merkel | adenauer | stresemann | bundesrat,papen | merkel | adenauer | stresemann | bundesrat
+kanceri,cancer,2,2,2,disease | cancer | leukemia | infection | diabetes,disease | cancer | leukemia | infection | diabetes
+kansas,kansas,1,1,1,kansas | oklahoma | amarillo | elbert | eufaula,kansas | oklahoma | amarillo | elbert | eufaula
+kara,kara,2,2,1,liman | kara | ataman | grom | teke,kara | liman | ataman | grom | teke
+karaktere,characters,1,1,1,characters | character | selectable | stereotypical | stereotyped,characters | character | selectable | stereotypical | stereotyped
+kardinali,cardinal,1,1,1,cardinal | mgr | monsignor | monseigneur | adami,cardinal | mgr | monsignor | monseigneur | adami
+kariera,career | careers,1,1,1,career | careers | stints | foray | stint,career | careers | stints | foray | stint
+karli,carley | carly,33458,33458,33458,carloman | austrasia | neustria | berengar | sigismund,carloman | austrasia | neustria | berengar | sigismund
+karnataka,karnataka,39,39,1,hampi | vijayanagara | vijayanagar | hoysala | chola,karnataka | hampi | vijayanagara | vijayanagar | hoysala
+karton,cardboard,312,312,312,card | sticker | toner | philips | cassio,card | sticker | toner | philips | cassio
+katedralja,cathedral,7,7,7,misericordia | chapel | friary | belltower | convento,misericordia | chapel | friary | belltower | convento
+kavajë,kavajë,3,3,1,durrës | shkodër | kavajë | tiranë | krujë,kavajë | durrës | shkodër | tiranë | krujë
+kelly,kelly,502,502,1,rosemary | cicely | deborah | mckelvey | dianne,kelly | rosemary | cicely | deborah | mckelvey
+ken,ken,1156,1156,1,weiland | wolk | bont | meyers | shue,ken | weiland | wolk | bont | meyers
+kentucky,kentucky,13,13,1,mississippi | calhoun | louisiana | georgia | tazewell,kentucky | mississippi | calhoun | louisiana | georgia
+kepi,cape,62,62,62,beach | burra | skerry | mullet | porth,beach | burra | skerry | mullet | porth
+keqja,wickedness,19,19,19,truth | doer | selfishness | goodness | delusion,truth | doer | selfishness | goodness | delusion
+kevin,kevin,33,33,1,bryan | rossington | kenny | alan | bob,kevin | bryan | rossington | kenny | alan
+kimisë,chemistry,1,1,1,chemistry | chemical | biochemistry | bacteriology | geochemistry,chemistry | chemical | biochemistry | bacteriology | geochemistry
+klerit,clergy,2,2,2,clerical | clergy | popish | churchmen | clergymen,clerical | clergy | popish | churchmen | clergymen
+klientit,client,1,1,1,client | customer | server | authentication | sender,client | customer | server | authentication | sender
+klinike,clinical,2,2,2,psychiatric | clinical | neuropsychiatric | geriatric | gynecological,psychiatric | clinical | neuropsychiatric | geriatric | gynecological
+kod,code,1,1,1,code | codes | cipher | cdl | typed,code | codes | cipher | cdl | typed
+kodet,codes,1,1,1,codes | code | identifiers | equivalents | tables,codes | code | identifiers | equivalents | tables
+kodrën,hill,4,4,4,hilltop | hillock | hilltops | hill | ravine,hilltop | hillock | hilltops | hill | ravine
+koke,headache,424,424,424,groin | knee | bruise | ankle | calf,groin | knee | bruise | ankle | calf
+kokrra,berry | grain | grains,122,122,122,sori | stalk | stalks | unripe | cocoons,sori | stalk | stalks | unripe | cocoons
+kolegji,college,34,34,34,collegium | touro | fraternity | coeducational | hamline,collegium | touro | fraternity | coeducational | hamline
+kolonat,columns,1,1,1,columns | mouldings | columned | pediments | moldings,columns | mouldings | columned | pediments | moldings
+kolonitë,colonies,1,1,1,colonies | colony | colonists | colonizing | colonise,colonies | colony | colonists | colonizing | colonise
+kolonë,column,2,2,2,colony | column | seringapatam | colonist | colonies,colony | column | seringapatam | colonist | colonies
+kombësia,nationality,9,9,9,nationalities | ethnicity | ethnic | homeland | mongolians,nationalities | ethnicity | ethnic | homeland | mongolians
+komente,comments | feedback,2606,2606,2606,commentary | cartoons | tidbits | digressions | diatribes,commentary | cartoons | tidbits | digressions | diatribes
+komisar,commissioner,46,46,46,commissar | kommando | brigadeführer | kaminski | pil,commissar | kommando | brigadeführer | kaminski | pil
+kompjuterët,computers,1,1,1,computers | computer | microcomputers | minicomputers | mainframes,computers | computer | microcomputers | minicomputers | mainframes
+komplet,complete | completely,39,39,39,tts | mess | messes | ecs | complex,tts | mess | messes | ecs | complex
+komunistëve,communists,1,1,1,communists | communist | cpusa | trotskyists | comintern,communists | communist | cpusa | trotskyists | comintern
+konflikte,conflict | conflicts,1,1,1,conflicts | squabbles | strife | rivalries | tensions,conflicts | squabbles | strife | rivalries | tensions
+konfliktet,conflicts,1,1,1,conflicts | squabbles | strife | rivalries | tensions,conflicts | squabbles | strife | rivalries | tensions
+kong,kong,9,9,1,wushu | taipei | pyo | zhongshan | hong,kong | wushu | taipei | pyo | zhongshan
+kongo,congo,24,24,24,nam | kwa | zaire | gabon | shaba,kongo | nam | kwa | zaire | gabon
+konkretisht,concretely | specifically,981,981,981,ura | kri | regards | kaja | ona,ura | kri | regards | kaja | ona
+konsideratë,consideration,1,1,1,consideration | proportionate | exponent | consider | standpoint,consideration | proportionate | exponent | consider | standpoint
+konsiderojnë,consider,1,1,1,consider | ascribe | contend | considered | regarded,consider | ascribe | contend | considered | regarded
+konsulli,consul,1,1,1,consul | envoy | telegraphed | envoys | romilly,consul | envoy | telegraphed | envoys | romilly
+kontekst,context,1,1,1,context | discourse | signifier | paradigm | transformative,context | discourse | signifier | paradigm | transformative
+kontekstin,context,1,1,1,context | terms | relevance | discourse | terminology,context | terms | relevance | discourse | terminology
+kontinentin,continent,3,3,3,continents | continental | continent | eurasia | landmass,continents | continental | continent | eurasia | landmass
+kontinentit,continent,3,3,3,continental | continents | continent | eurasia | pangaea,continental | continents | continent | eurasia | pangaea
+kontrast,contrast,6,6,6,undertone | subtle | contrasting | blurs | contrasts,undertone | subtle | contrasting | blurs | contrasts
+kontrata,contract | contracts,1,1,1,contract | contracts | lease | invoice | undisclosed,contract | contracts | lease | invoice | undisclosed
+kontributet,contributions,1,1,1,contributions | contribution | contributers | contributors | contributed,contributions | contribution | contributers | contributors | contributed
+kontrollon,controls,3,3,3,controlling | control | controls | controlled | notifies,controlling | control | controls | controlled | notifies
+kopshti,garden | kindergarten | nursery,1,1,1,garden | gardens | zoo | gardener | sunnyside,garden | gardens | zoo | gardener | sunnyside
+kori,choir | choirs | chorus,1,1,2,choir | chorus | choirs | drumming | choral,kori | choir | chorus | choirs | drumming
+kornizë,frame | framework,4,4,4,embedded | imbedded | transparent | framework | dado,embedded | imbedded | transparent | framework | dado
+korriku,july,148,148,148,oki | sunshine | year | january–february | july–september,oki | sunshine | year | january–february | july–september
+kozmike,cosmic,2,2,2,meteor | cosmic | interplanetary | fireball | deimos,meteor | cosmic | interplanetary | fireball | deimos
+krenar,proud,1,1,1,proud | proudly | pride | humbled | honest,proud | proudly | pride | humbled | honest
+krijim,creation,1,1,1,creation | artifice | vala | credo | mashup,creation | artifice | vala | credo | mashup
+krijimet,creations,1,1,1,creations | imitations | passions | sketches | masques,creations | imitations | passions | sketches | masques
+krijuesit,creators,1,1,1,creators | creator | creatives | creations | originators,creators | creator | creatives | creations | originators
+krimet,crimes,1,1,1,crimes | disappearances | abuses | allegations | indictments,crimes | disappearances | abuses | allegations | indictments
+kriminale,criminal,1,1,1,criminal | crime | cybercrime | terrorist | vigilante,criminal | crime | cybercrime | terrorist | vigilante
+krishterimi,christianity,2,2,2,monasticism | christianity | christendom | arianism | christianization,monasticism | christianity | christendom | arianism | christianization
+krishtin,christ,3,3,3,crucified | resurrection | christ | antichrist | pentecost,crucified | resurrection | christ | antichrist | pentecost
+krishtlindjeve,collectibles,24908,24908,24908,christmas | bonfire | easter | eve | feast,christmas | bonfire | easter | eve | feast
+kristaq,hudson,41618,41618,41618,kristo | olen | niko | riza | valter,kristo | olen | niko | riza | valter
+kristiane,christian,1,1,1,christian | traditionalist | judeo | traditionalism | fundamentalist,christian | traditionalist | judeo | traditionalism | fundamentalist
+kriteret,criteria,2,2,2,prerequisites | criteria | qualifications | classifiers | allocations,prerequisites | criteria | qualifications | classifiers | allocations
+kritikët,critics,1,1,1,critics | criticism | purists | reviewers | criticisms,critics | criticism | purists | reviewers | criticisms
+kroni,kron,7372,7372,7372,gord | patera | semen | mite | frankopan,gord | patera | semen | mite | frankopan
+kronike,chronic,148,148,148,abnormal | traumatic | postmortem | hallucinations | mortem,abnormal | traumatic | postmortem | hallucinations | mortem
+kryengritjet,uprisings,1,1,1,uprisings | rebellions | revolts | rebellion | insurrections,uprisings | rebellions | revolts | rebellion | insurrections
+kryepeshkopi,archbishop,3,3,3,bishop | bishopric | archbishop | coadjutor | archbishopric,bishop | bishopric | archbishop | coadjutor | archbishopric
+kryetarin,speaker,9,9,9,chairpersons | chairperson | chairmanship | chairwoman | _leader,chairpersons | chairperson | chairmanship | chairwoman | _leader
+kryetarët,chairmen | mayors | speakers,3,3,3,chairpersons | councilors | chairmen | councilmen | legislators,chairpersons | councilors | chairmen | councilmen | legislators
+kryhen,committed | conducted,25,25,25,perform | rop | undertake | performs | halts,perform | rop | undertake | performs | halts
+kryq,cross,4,4,4,crucifix | elbow | golgotha | cross | helmet,crucifix | elbow | golgotha | cross | helmet
+kryqi,cross,2,2,2,archangel | cross | golgotha | crucifix | cherubim,archangel | cross | golgotha | crucifix | cherubim
+ktheu,turned,1,1,1,turned | returned | knelt | reemerged | exited,turned | returned | knelt | reemerged | exited
+kthim,refund | return,1,1,1,return | comeback | hopeful | recovery | belated,return | comeback | hopeful | recovery | belated
+kualifikueset,qualifiers,1,1,1,qualifiers | qualifying | qualification | qualifier | qualified,qualifiers | qualifying | qualification | qualifier | qualified
+kuba,cuba,1,1,2,cuba | americo | bissau | peron | bravo,kuba | cuba | americo | bissau | peron
+kultivimin,cultivation,3,3,3,cultivating | cultivates | cultivation | cultivate | winemaking,cultivating | cultivates | cultivation | cultivate | winemaking
+kumanova,kumanovo,18,18,18,strumica | valjevo | prilep | bitola | loznica,strumica | valjevo | prilep | bitola | loznica
+kundërshtar,opponent,1,1,1,opponent | adversary | opponents | opportunist | underhand,opponent | adversary | opponents | opportunist | underhand
+kupë,chalice | cup,1,1,1,cup | cups | saff | cecafa | qualifiers,cup | cups | saff | cecafa | qualifiers
+kurora,crown | wreaths,7,7,7,coronet | crowns | chrysanthemum | wreath | battenberg,coronet | crowns | chrysanthemum | wreath | battenberg
+kurorë,crown | crowning | wreath,3,3,3,crowns | coronet | crown | mantle | crowned,crowns | coronet | crown | mantle | crowned
+kurr,never,2,2,2,rut | never | gash | oo | sledge,rut | never | gash | oo | sledge
+kurs,course,685,685,685,exam | nmb | preparatory | examination | kes,exam | nmb | preparatory | examination | kes
+kuvajti,kuwait,4,4,4,kuwaiti | saudi | thani | kuwait | omani,kuwaiti | saudi | thani | kuwait | omani
+kyçe,key,1,1,1,key | salient | leading | contextually | weakest,key | salient | leading | contextually | weakest
+këndi,angle | corner,5,5,5,semitone | hypotenuse | tritone | chord | angle,semitone | hypotenuse | tritone | chord | angle
+këndoi,sang,1,1,1,sang | sing | melody | ode | sinéad,sang | sing | melody | ode | sinéad
+këndon,sings,1,1,1,sings | sing | melody | chanter | sang,sings | sing | melody | chanter | sang
+këndore,angular,2,2,2,symmetrically | angular | symmetric | curvilinear | trapezoidal,symmetrically | angular | symmetric | curvilinear | trapezoidal
+këngëtari,singer,1,1,1,singer | singer/songwriter | vocalist | songwriter | performer,singer | singer/songwriter | vocalist | songwriter | performer
+këngëtarë,singers,1,1,1,singers | vocalists | songwriters | musicians | singer,singers | vocalists | songwriters | musicians | singer
+kërkohej,required,398,398,398,demanded | requisition | requested | forthwith | authorise,demanded | requisition | requested | forthwith | authorise
+këshill,council,1,1,1,council | councillors | councilors | councils | appoint,council | councillors | councilors | councils | appoint
+këshilla,advice | tips,1,1,1,advice | advices | counselors | counsellors | referrals,advice | advices | counselors | counsellors | referrals
+kështjellat,fortresses,2,2,2,castles | fortresses | castle | fortifications | citadels,castles | fortresses | castle | fortifications | citadels
+lagja,hood | neighborhood,1,1,1,neighborhood | neighbourhood | neighborhoods | neighbourhoods | dere,neighborhood | neighbourhood | neighborhoods | neighbourhoods | dere
+lagjet,neighborhoods | neighbourhoods | quarters | slums,1,1,1,neighborhoods | neighbourhoods | neighborhood | neighbourhood | townhouses,neighborhoods | neighbourhoods | neighborhood | neighbourhood | townhouses
+lajm,news,2,2,2,tidings | news | crier | messenger | ajc,tidings | news | crier | messenger | ajc
+lajmet,news,1,1,1,news | announcements | bulletins | podcasts | goings,news | announcements | bulletins | podcasts | goings
+lajmi,news,18,18,18,telegram | belated | informing | tidings | transpired,telegram | belated | informing | tidings | transpired
+lama,lama,19,19,1,naik | garu | kanak | sitaram | giri,lama | naik | garu | kanak | sitaram
+lampard,lampard,12,12,1,shilton | mcmanaman | giroud | berbatov | highbury,lampard | shilton | mcmanaman | giroud | berbatov
+lanka,lanka,6,6,1,nepal | sri | setu | kantha | raya,lanka | nepal | sri | setu | kantha
+larë,brushed | washed,223,223,223,drank | toasters | stoned | drunks | ate,drank | toasters | stoned | drunks | ate
+lashte,ageless,14966,14966,14966,ancient | antiquity | anciently | sumerians | celts,ancient | antiquity | anciently | sumerians | celts
+laura,laura,64,64,1,angelica | inez | juanita | ninfa | veronica,laura | angelica | inez | juanita | ninfa
+laurent,laurent,399,399,1,matthieu | rémy | amand | mathieu | florent,laurent | matthieu | rémy | amand | mathieu
+lavdishme,glorious,1,1,1,glorious | deeds | heroics | immortalized | heroic,glorious | deeds | heroics | immortalized | heroic
+lawrence,lawrence,33,33,1,mather | hales | hopkins | beal | lathrop,lawrence | mather | hales | hopkins | beal
+lazio,lazio,2,2,1,udinese | lazio | chievo | fiorentina | reggina,lazio | udinese | chievo | fiorentina | reggina
+lazër,lazer,28658,28658,28658,risto | velimir | petkov | petri | pappa,risto | velimir | petkov | petri | pappa
+led,led,78208,78208,1273,needle | finders | sandwell | webbe | astley,needle | finders | sandwell | webbe | astley
+leftarm,leftarm,37,37,1,lightblue | fb | ffffff | eto | ffffff}},leftarm | lightblue | fb | ffffff | eto
+legend,legend,1,1,1,legend | arrow | magnum | fist | dragon,legend | arrow | magnum | fist | dragon
+legjendare,legendary,3,3,3,legends | mythical | legendary | mythological | folkloric,legends | mythical | legendary | mythological | folkloric
+legjendë,legend,1,1,1,legend | legendary | legends | mythical | chronicles,legend | legendary | legends | mythical | chronicles
+lehtësi,ease,1,1,1,ease | easy | sharpen | difficult | tips,ease | easy | sharpen | difficult | tips
+lehtësisht,easily,1,1,1,easily | gracefully | conveniently | easy | cleanly,easily | gracefully | conveniently | easy | cleanly
+lejen,license | permission,1,1,1,permission | revoke | hereby | revoked | licence,permission | revoke | hereby | revoked | licence
+lek,money,65,65,65,kroner | wallet | leu | kort | sterling,lek | kroner | wallet | leu | kort
+len,len,5392,5392,1,rip | belanger | hamel | ber | dors,len | rip | belanger | hamel | ber
+lene,left,95,95,96,wilmot | jak | loe | crom | ded,lene | wilmot | jak | loe | crom
+leonard,leonard,519,519,1,whitehead | lachman | burridge | leon | manton,leonard | whitehead | lachman | burridge | leon
+leoni,leon | leonie,629,629,629,farnese | sixtus | pomponius | apollinaris | vitellius,leoni | farnese | sixtus | pomponius | apollinaris
+lexim,reading,1,1,1,reading | comprehension | workbook | jot | read,reading | comprehension | workbook | jot | read
+leximi,reading,1,1,1,reading | learner | memorization | memorizing | comprehension,reading | learner | memorization | memorizing | comprehension
+lexohet,reads,1,1,1,reads | decipher | typeset | devanagari | translates,reads | decipher | typeset | devanagari | translates
+lexuesi,reader,1,1,1,reader | readers | listener | readable | personalize,reader | readers | listener | readable | personalize
+liber,book,44,44,44,sic | pamphlet | dictum | quod | iam,liber | sic | pamphlet | dictum | quod
+liderët,leaders,1,1,1,leaders | hardliners | unionists | dissidents | activists,leaders | hardliners | unionists | dissidents | activists
+ligue,ligue,1,1,1,ligue | sochaux | lyonnais | gueugnon | championnat,ligue | sochaux | lyonnais | gueugnon | championnat
+lika,lika,673,673,1,dida | černý | goran | zlatan | kosta,lika | dida | černý | goran | zlatan
+lille,lille,7,7,1,clichy | niort | marseille | bastia | lyonnais,lille | clichy | niort | marseille | bastia
+lincoln,lincoln,4,4,1,jewell | hardin | strafford | lincoln | totten,lincoln | jewell | hardin | strafford | totten
+lineare,linear,187,187,187,discontinuous | geometric | quadrature | linearity | integrable,discontinuous | geometric | quadrature | linearity | integrable
+linte,stationary,75892,75892,75892,rozelle | lingered | spivey | abate | had,rozelle | lingered | spivey | abate | had
+lionel,lionel,980,980,1,pitbull | tyrell | matador | ballin | shilton,lionel | pitbull | tyrell | matador | ballin
+lippe,lippe,35,35,1,capelle | philibert | bondy | herve | mortier,lippe | capelle | philibert | bondy | herve
+liqene,lakes,1,1,1,lakes | lake | catchments | lagoons | catchment,lakes | lake | catchments | lagoons | catchment
+lirisht,freely,1,1,1,freely | thusly | gratis | redistribute | free,freely | thusly | gratis | redistribute | free
+lituania,lithuania,1,1,1,lithuania | latvia | estonia | belarus | armenia,lithuania | latvia | estonia | belarus | armenia
+lodhur,tired,1,1,1,tired | fatigued | longed | overworked | busy,tired | fatigued | longed | overworked | busy
+logo,logo,1,1,1,logo | logos | portal | offical | tux,logo | logos | portal | offical | tux
+loje,game,1,1,1,game | wario | minigame | games | bomberman,game | wario | minigame | games | bomberman
+lojra,games,1,1,1,games | game | videogames | mmorpgs | tabletop,games | game | videogames | mmorpgs | tabletop
+londra,london,1,1,1,london | kensington | amsterdam | uxbridge | kumasi,london | kensington | amsterdam | uxbridge | kumasi
+luani,lion,1,1,1,lion | elephant | lioness | leopard | leopards,lion | elephant | lioness | leopard | leopards
+luginat,valleys,1,1,1,valleys | ravines | hillsides | marshlands | floodplains,valleys | ravines | hillsides | marshlands | floodplains
+luhet,played,52,52,52,compete | tams | superstars | scrabble | freefall,compete | tams | superstars | scrabble | freefall
+luka,luka,89,89,1,jurij | ivana | lipa | koper | dismas,luka | jurij | ivana | lipa | koper
+lutur,begged,65,65,65,clicked | kindly | messed | forgot | dismas,clicked | kindly | messed | forgot | dismas
+lès,lès,98,98,1,dordogne | yonne | hérault | ariège | pyrénées,lès | dordogne | yonne | hérault | ariège
+lëkura,leather | skin,1,1,1,skin | stains | silk | wrinkles | sweat,skin | stains | silk | wrinkles | sweat
+lëkurë,leather | skin,1,1,1,skin | tanned | stains | nipples | wrinkles,skin | tanned | stains | nipples | wrinkles
+lëngu,juice | smoothie,3,3,3,fluid | viscous | juice | bolus | fluids,fluid | viscous | juice | bolus | fluids
+mac,mac,7,7,1,gizmo | macs | emp | droid | ons,mac | gizmo | macs | emp | droid
+madhështor,superb,58,58,58,magnificent | magnificence | centrepiece | magnificently | crowning,magnificent | magnificence | centrepiece | magnificently | crowning
+maha,maha,9,9,1,singha | chedi | nagara | bhima | puran,maha | singha | chedi | nagara | bhima
+maje,top,79,79,79,lug | notch | whisk | crest | ledge,lug | notch | whisk | crest | ledge
+makine,car,1,1,1,car | mower | truck | lawnmower | automobile,car | mower | truck | lawnmower | automobile
+maksimal,maximum,1,1,1,maximum | minimum | exceeds | maximise | maximizes,maximum | minimum | exceeds | maximise | maximizes
+mala,mala,13,13,1,kuna | ruka | rata | tola | nanga,mala | kuna | ruka | rata | tola
+malazez,montenegrin,2,2,2,montenegrins | montenegrin | serb | bosniak | croat,montenegrins | montenegrin | serb | bosniak | croat
+mall,commodity | longing | mall | merchandise,394,394,1,fare | portobello | faire | dime | lottery,mall | fare | portobello | faire | dime
+malli,cravings | merchandise | stuff,2483,2483,2483,kad | sto | tak | kine | mama,kad | sto | tak | kine | mama
+malo,malo,1,1,1,malo | rast | kolo | javor | sella,malo | rast | kolo | javor | sella
+malta,malta,6,6,1,monte | andorra | simi | badia | fria,malta | monte | andorra | simi | badia
+malësi,highland,247,247,247,hardanger | horo | tahu | betws | ardal,hardanger | horo | tahu | betws | ardal
+mandapa,mandapa,4,4,1,mantapa | mandapam | vimana | mandapa | vestibule,mandapa | mantapa | mandapam | vimana | vestibule
+mannheim,mannheim,24,24,1,westend | karlsruhe | ludwigshafen | offenburg | wuppertal,mannheim | westend | karlsruhe | ludwigshafen | offenburg
+mao,mao,2,2,1,zedong | mao | jinping | enlai | zemin,mao | zedong | jinping | enlai | zemin
+margaret,margaret,63,63,1,cicely | georgina | muriel | mollie | clarissa,margaret | cicely | georgina | muriel | mollie
+marinës,navy,2,2,2,naval | navy | marine | ssbn | marina,naval | navy | marine | ssbn | marina
+maritimes,maritimes,8,8,1,atlantiques | charentes | atlantique | alpes | pyrénées,maritimes | atlantiques | charentes | atlantique | alpes
+marka,brand,78,78,79,hella | merc | pesa | vespa | omx,marka | hella | merc | pesa | vespa
+martesë,marriage | wedding,1,1,1,marriage | remarriage | betrothal | remarry | marry,marriage | remarriage | betrothal | remarry | marry
+martínez,martínez,26,26,1,pareja | pizarro | alfaro | bermúdez | giménez,martínez | pareja | pizarro | alfaro | bermúdez
+mas,mas,106,106,1,pita | mera | maza | boule | bada,mas | pita | mera | maza | boule
+matematika,math | mathematics,1,1,1,mathematics | maths | mathematical | mathematica | math,mathematics | maths | mathematical | mathematica | math
+matematikan,mathematician,1,1,1,mathematician | logician | polymath | mathematicians | physicist,mathematician | logician | polymath | mathematicians | physicist
+matet,measured,4,4,4,calculating | calculate | subtracted | measured | joules,calculating | calculate | subtracted | measured | joules
+mato,mato,371,371,1,sali | piro | gori | niko | tari,mato | sali | piro | gori | niko
+maurice,maurice,577,577,1,romain | blaise | tristan | benoît | renaud,maurice | romain | blaise | tristan | benoît
+mbaj,keep,10,10,10,put | kept | hold | nip | poke,put | kept | hold | nip | poke
+mbeturinat,waste,14,14,14,debris | decontamination | stench | pilings | incineration,debris | decontamination | stench | pilings | incineration
+mbiemri,surname,2,2,2,forename | surname | patronymic | surnames | name,forename | surname | patronymic | surnames | name
+mbiemër,adjective,34,34,34,forename | patronymic | suffix | demonym | name,forename | patronymic | suffix | demonym | name
+mbishkrim,inscription,1,1,1,inscription | epigraph | stele | inscriptions | inscribed,inscription | epigraph | stele | inscriptions | inscribed
+mbishkrime,graffiti,1100,1100,1100,inscriptions | inscription | epigraph | epigraphic | copperplate,inscriptions | inscription | epigraph | epigraphic | copperplate
+mbledhura,collected,1,1,1,collected | collecting | collection | uncollected | collects,collected | collecting | collection | uncollected | collects
+mblodhi,collected,3,3,3,gathered | gather | collected | amassed | compiled,gathered | gather | collected | amassed | compiled
+mbretëreshë,queen,1,1,1,queen | queens | regnant | royal | consort,queen | queens | regnant | royal | consort
+mbrojtësit,defenders,1,1,1,defenders | defensively | defensive | attackers | protectors,defenders | defensively | defensive | attackers | protectors
+mbyllet,closes | closing,1,1,1,closes | ends | closed | opens | shuts,closes | ends | closed | opens | shuts
+mbytur,drowned | strangled,1,1,1,drowned | washed | drowning | beached | wrecked,drowned | washed | drowning | beached | wrecked
+mbërriti,arrived,1,1,1,arrived | departed | arriving | landed | departing,arrived | departed | arriving | landed | departing
+mbështeti,supported,1,1,1,supported | supports | supporting | supporter | support,supported | supports | supporting | supporter | support
+mbështetës,supporter | supporters | supportive,2,2,2,supporting | supporter | supportive | supported | support,supporting | supporter | supportive | supported | support
+mbështetëse,supportive,2,2,2,supporting | supportive | support | sympathetic | supported,supporting | supportive | support | sympathetic | supported
+megjithate,however | nonetheless,5,5,5,but | considering | indeed | only | however,but | considering | indeed | only | however
+mehdi,mehdi,1236,1236,1,vali | dede | jusuf | karya | kartal,mehdi | vali | dede | jusuf | karya
+mekanik,mechanic,3,3,3,mechanical | hydraulics | mechanic | hydraulic | escapement,mechanical | hydraulics | mechanic | hydraulic | escapement
+meksikane,mexican,1,1,1,mexican | venezuelan | chilean | colombian | nicaraguan,mexican | venezuelan | chilean | colombian | nicaraguan
+meksikë,mexico,1,1,1,mexico | americas | acapulco | america | méxico,mexico | americas | acapulco | america | méxico
+menaxher,manager,1,1,1,manager | managing | physiotherapist | trainee | caterer,manager | managing | physiotherapist | trainee | caterer
+menaxhimi,management | managing,1,1,1,management | managing | staffing | resource | budgeting,management | managing | staffing | resource | budgeting
+mendjes,mind,1,1,1,mind | perceptive | volition | subconscious | willpower,mind | perceptive | volition | subconscious | willpower
+mendoni,think,15,15,15,dare | want | you | mean | someplace,dare | want | you | mean | someplace
+menduarit,thinking,8,8,8,intuitive | instinctive | cognition | mindfulness | anticipatory,intuitive | instinctive | cognition | mindfulness | anticipatory
+menjëhershëm,immediate,1,1,1,immediate | inadvertent | delay | immediately | dissatisfaction,immediate | inadvertent | delay | immediately | dissatisfaction
+meriton,deserve | deserves,1,1,1,deserves | worthy | deserve | deserving | merited,deserves | worthy | deserve | deserving | merited
+mermeri,marble,1,1,1,marble | plaster | terrazzo | plinth | sarcophagus,marble | plaster | terrazzo | plinth | sarcophagus
+mesatar,average | medium,1,1,1,average | averaging | averages | maximum | averaged,average | averaging | averages | maximum | averaged
+mesatarja,average,3,3,3,averages | averaging | average | averaged | percentage,averages | averaging | average | averaged | percentage
+mesazhe,messages,1,1,1,messages | message | emails | senders | mails,messages | message | emails | senders | mails
+mesazhet,messages | messaging,1,1,1,messages | message | encrypted | senders | emails,messages | message | encrypted | senders | emails
+messi,messi,3,3,1,maradona | gullit | messi | solari | neymar,messi | maradona | gullit | solari | neymar
+metodën,method,1,1,1,method | methods | methodology | technique | algorithm,method | methods | methodology | technique | algorithm
+meurthe,meurthe,55,55,1,loire | vienne | charente | charentes | alpes,meurthe | loire | vienne | charente | charentes
+miell,flour,5,5,5,betel | cloves | dried | jaggery | flour,betel | cloves | dried | jaggery | flour
+mig,mig,50,50,1,strela | albatros | xb | csar | buran,mig | strela | albatros | xb | csar
+mijëvjeçarit,millennium,1,1,1,millennium | millennial | bce | millennia | ages,millennium | millennial | bce | millennia | ages
+million,million,1,1,1,million | $us | euros | a$ | billion,million | $us | euros | a$ | billion
+miniera,mines | mining,1,1,1,mines | mining | lignite | collieries | colliery,mines | mining | lignite | collieries | colliery
+minierave,mining,2,2,2,mines | mining | metallurgical | quarrying | coking,mines | mining | metallurgical | quarrying | coking
+minister,minister,1,1,1,minister | ministre | ministership | pmo | moh,minister | ministre | ministership | pmo | moh
+miratimin,adoption,25,25,25,ratifying | rulemaking | ratification | codification | authorizing,ratifying | rulemaking | ratification | codification | authorizing
+mirën,meera,67630,67630,67630,thy | goodness | betterment | envy | compassion,thy | goodness | betterment | envy | compassion
+mishi,flesh | gravy | meat,1,1,1,flesh | meat | roti | eaten | roasted,flesh | meat | roti | eaten | roasted
+mjedise,environments,1,1,1,environments | environment | outdoors | outdoor | surroundings,environments | environment | outdoors | outdoor | surroundings
+mjediset,environments | premises,1,1,1,environments | outdoor | outdoors | interiors | surroundings,environments | outdoor | outdoors | interiors | surroundings
+mjedisore,environmental | environmentalist,1,1,1,environmental | biosafety | unep | environment | environmentally,environmental | biosafety | unep | environment | environmentally
+mjekët,doctors | physicians,2,2,2,pediatricians | doctors | physicians | medics | dentists,pediatricians | doctors | physicians | medics | dentists
+modena,modena,8,8,1,flaminia | monza | carpi | brescia | legnano,modena | flaminia | monza | carpi | brescia
+mohamed,mohamed,79,79,1,muammar | idriss | yasser | hamad | arafat,mohamed | muammar | idriss | yasser | hamad
+mohuar,denied,17,17,17,vindicated | upheld | expunged | invalidated | harmed,vindicated | upheld | expunged | invalidated | harmed
+mohuesit,infidels | unbelievers,54,54,54,lest | wretch | deletionists | deleters | err,lest | wretch | deletionists | deleters | err
+moldavia,moldova,1,1,2,moldova | adjara | estonia | abkhazia | guria,moldavia | moldova | adjara | estonia | abkhazia
+molekulat,molecules,2,2,2,intermolecular | molecules | protons | nucleons | macromolecules,intermolecular | molecules | protons | nucleons | macromolecules
+monarkisë,monarchy,1,1,1,monarchy | monarchical | monarchism | régime | monarchies,monarchy | monarchical | monarchism | régime | monarchies
+monedhë,coin | currency,1,1,1,coin | coins | minted | currency | banknote,coin | coins | minted | currency | banknote
+monetare,monetary,1,1,1,monetary | hedging | currency | arbitrage | eurozone,monetary | hedging | currency | arbitrage | eurozone
+mont,mont,1,1,1,mont | aigle | tremblant | cassin | combe,mont | aigle | tremblant | cassin | combe
+montana,montana,6,6,1,bonita | mono | idaho | encino | calla,montana | bonita | mono | idaho | encino
+moon,moon,11,11,1,shinee | lohan | shangri | shines | gillan,moon | shinee | lohan | shangri | shines
+moore,moore,30,30,1,goode | bryden | forrest | jeffry | lightfoot,moore | goode | bryden | forrest | jeffry
+moshe,moshe,33,33,1,ber | age | mitzvah | yrs | midrash,moshe | ber | age | mitzvah | yrs
+motivet,motives,1,1,1,motives | motifs | themes | motivations | metaphors,motives | motifs | themes | motivations | metaphors
+moto,moto | motto,7,7,1,slogan | clio | fiat | turismo | moped,moto | slogan | clio | fiat | turismo
+motër,sis | sister,9,9,9,baby | mom | elin | fiance | darlin,baby | mom | elin | fiance | darlin
+mrekulli,great | miracle,3,3,3,miracles | miraculous | miracle | wonders | wondrous,miracles | miraculous | miracle | wonders | wondrous
+mtv,mtv,1,1,1,mtv | mtg | tmf | axn | jetix,mtv | mtg | tmf | axn | jetix
+mujore,monthly,1,1,1,monthly | yearly | fortnightly | weekly | annual,monthly | yearly | fortnightly | weekly | annual
+mulli,mill,6,6,6,sawmill | tannery | granary | watermill | gristmill,sawmill | tannery | granary | watermill | gristmill
+multi,multi,1,1,1,multi | multimedia | ics | srs | razer,multi | multimedia | ics | srs | razer
+musai,moses,2,2,2,balak | moses | lordi | ahi | hagar,balak | moses | lordi | ahi | hagar
+museo,museo,1,1,1,museo | pinacoteca | uffizi | pintura | gemäldegalerie,museo | pinacoteca | uffizi | pintura | gemäldegalerie
+muskujt,brawn | muscles,1,1,1,muscles | extensor | muscle | flexor | musculature,muscles | extensor | muscle | flexor | musculature
+musliman,muslim,1,1,1,muslim | moslem | muslims | alevi | sunni,muslim | moslem | muslims | alevi | sunni
+muslimane,muslim,1,1,1,muslim | moslem | muslims | alawites | sunni,muslim | moslem | muslims | alawites | sunni
+muslimanët,muslims,1,1,1,muslims | sunnis | christians | ahmadis | shias,muslims | sunnis | christians | ahmadis | shias
+muzike,music,1,1,1,music | musical | pop | busking | electroacoustic,music | musical | pop | busking | electroacoustic
+mynih,munich,2,2,2,berlin | munich | rosenheim | vienna | frankfurt,berlin | munich | rosenheim | vienna | frankfurt
+mysafir,guest,2,2,2,hgtv | guest | hamptons | flav | dibley,hgtv | guest | hamptons | flav | dibley
+mysql,mysql,6,6,1,activex | extensible | git | backend | frontend,mysql | activex | extensible | git | backend
+mëshirë,mercy,10,10,10,righteousness | foolishness | wickedness | righteous | merciful,righteousness | foolishness | wickedness | righteous | merciful
+mësimdhënies,teaching,3,3,3,curriculum | curricula | teaching | curricular | pedagogy,curriculum | curricula | teaching | curricular | pedagogy
+müller,müller,16,16,1,brinkmann | heinze | klinsmann | klose | lahm,müller | brinkmann | heinze | klinsmann | klose
+nam,nam,84,84,1,dang | woo | chon | thang | gook,nam | dang | woo | chon | thang
+namazi,prayer | salah | salat,1,1,1,salat | hajj | shabbat | ramadan | ablution,salat | hajj | shabbat | ramadan | ablution
+nana,nana,407,407,1,sudha | nila | mama | kanda | kako,nana | sudha | nila | mama | kanda
+nano,nano,12,12,1,penta | petro | rane | cec | pangilinan,nano | penta | petro | rane | cec
+nasa,nasa,1,1,1,nasa | seti | landsat | jaxa | noaa,nasa | seti | landsat | jaxa | noaa
+nassau,nassau,5,5,1,dillenburg | stolberg | schwarzburg | weilburg | nassau,nassau | dillenburg | stolberg | schwarzburg | weilburg
+natyral,natural,2,2,2,naturals | natural | natura | buffon | raw,naturals | natural | natura | buffon | raw
+natyre,nature,2,2,2,natural | nature | natura | vivre | …,natural | nature | natura | vivre | …
+natyrshëm,naturally,28,28,28,sensuous | unrestrained | unfettered | graceful | naturalistic,sensuous | unrestrained | unfettered | graceful | naturalistic
+navbox,navbox,454,454,1,addclass | wikitable | liststyle | aboveclass | args,navbox | addclass | wikitable | liststyle | aboveclass
+nazist,nazi,1,1,1,nazi | nazis | hitler | nazism | gestapo,nazi | nazis | hitler | nazism | gestapo
+ndaloi,stopped,1,1,1,stopped | forbade | disallowed | protested | outlawed,stopped | forbade | disallowed | protested | outlawed
+ndalon,forbids | prohibits | stops,1,1,1,forbids | forbid | prohibits | forbidden | disallows,forbids | forbid | prohibits | forbidden | disallows
+ndare,separated,3,3,3,separate | divided | separated | grouped | shared,separate | divided | separated | grouped | shared
+ndau,shared,1,1,1,shared | hoh | goldberg | ryback | tussle,shared | hoh | goldberg | ryback | tussle
+ndezur,heated | lit,103,103,103,lightened | greased | doused | lighten | torches,lightened | greased | doused | lighten | torches
+ndihet,feels,4,4,4,comfort | uplifting | emotionally | feels | attuned,comfort | uplifting | emotionally | feels | attuned
+ndihme,help,5,5,5,assistance | aid | invaluable | thanking | help,assistance | aid | invaluable | thanking | help
+ndihmëse,auxiliary,4,4,4,assistants | janitorial | staffs | auxiliary | helper,assistants | janitorial | staffs | auxiliary | helper
+ndikimet,impacts | influences,1,1,1,influences | influence | trends | outlooks | attitudes,influences | influence | trends | outlooks | attitudes
+ndjerë,felt,278,278,278,sympathise | sympathize | empathize | instilled | slighted,sympathise | sympathize | empathize | instilled | slighted
+ndriçim,enlightenment | lighting,1,1,1,lighting | lamp | incandescent | dimming | lamps,lighting | lamp | incandescent | dimming | lamps
+ndërlikuar,tricky,18,18,18,complicated | nuanced | subtle | delicate | pervasive,complicated | nuanced | subtle | delicate | pervasive
+ndërmarrë,undertake | undertaken,1,1,1,undertaken | enterprises | subcontractor | subcontractors | undertaking,undertaken | enterprises | subcontractor | subcontractors | undertaking
+ndërprerë,aborted | interrupted | paused,2,2,2,interruption | interrupted | uninterrupted | interruptions | interrupting,interruption | interrupted | uninterrupted | interruptions | interrupting
+ndërtime,construction,2,2,2,constructions | construction | restorations | infrastructural | stonework,constructions | construction | restorations | infrastructural | stonework
+ndërtimet,construction | constructions,1,1,1,constructions | construction | edifices | windmills | restorations,constructions | construction | edifices | windmills | restorations
+nelson,nelson,112,112,1,norris | dobbins | weeden | cunningham | nicholson,nelson | norris | dobbins | weeden | cunningham
+nena,mother | nena,63,63,1,paulina | bella | gena | rosina | lora,nena | paulina | bella | gena | rosina
+neni,article,41376,41376,41376,repeals | amended | amendment | unodc | delimitation,repeals | amended | amendment | unodc | delimitation
+neo,neo,1,1,1,neo | futuristic | skinhead | goth | retro,neo | futuristic | skinhead | goth | retro
+neolitike,neolithic,3,3,3,mesolithic | palaeolithic | neolithic | chalcolithic | paleolithic,mesolithic | palaeolithic | neolithic | chalcolithic | paleolithic
+neutral,neutral,1,1,1,neutral | neutrality | irrelevant | unbalance | neutralise,neutral | neutrality | irrelevant | unbalance | neutralise
+next,next,310,310,1,nex | brightside | idt | nes | seg,next | nex | brightside | idt | nes
+neymar,neymar,2,2,1,ronaldo | neymar | pelé | ronaldinho | kaká,neymar | ronaldo | pelé | ronaldinho | kaká
+ngarkesë,cargo | shipment,67,67,67,load | loads | deadweight | ballast | repulsion,load | loads | deadweight | ballast | repulsion
+ngjashmëri,resemblance | similarities,2,2,2,similarity | resemblance | similarities | resemblances | similar,similarity | resemblance | similarities | resemblances | similar
+ngrirë,frozen,1,1,1,frozen | churning | shivering | icy | dreary,frozen | churning | shivering | icy | dreary
+ngrënë,ate | eaten,1,1,1,eaten | ate | eat | canned | poached,eaten | ate | eat | canned | poached
+nicht,nicht,17,17,1,vom | einen | keine | weg | gegen,nicht | vom | einen | keine | weg
+niedersachsen,niedersachsen,14,14,1,pommern | wernigerode | recklinghausen | wangen | saale,niedersachsen | pommern | wernigerode | recklinghausen | wangen
+nikaragua,nicaragua,1,1,1,nicaragua | coronado | monagas | urdaneta | nariño,nicaragua | coronado | monagas | urdaneta | nariño
+nikola,nicola | nikola,1,1,1,nikola | petrov | popov | gavrilov | vladimir,nikola | petrov | popov | gavrilov | vladimir
+nina,nina,1,1,1,nina | kira | kai | arisa | ino,nina | kira | kai | arisa | ino
+njera,one,793,793,793,exes | eachother | obi | tera | gwan,exes | eachother | obi | tera | gwan
+njerzit,people,2,2,2,thier | people | lax | souls | sick,thier | people | lax | souls | sick
+njohës,connoisseur,343,343,343,conversant | knowledgeable | versed | competent | erudite,conversant | knowledgeable | versed | competent | erudite
+njëherësh,simultaneously,20571,20571,20571,weta | taps | clarion | formica | wola,weta | taps | clarion | formica | wola
+njëlloj,equally,21,21,21,insipid | childish | flaunt | shamelessly | like,insipid | childish | flaunt | shamelessly | like
+nofka,nickname,3,3,3,nicknames | diminutive | nickname | peewee | molle,nicknames | diminutive | nickname | peewee | molle
+norman,norman,2,2,1,franks | norman | ironside | fitz | dolph,norman | franks | ironside | fitz | dolph
+nota,grades,645,645,646,downbeat | progressions | counterpoint | cadences | raindrops,nota | downbeat | progressions | counterpoint | cadences
+nova,nova,34,34,1,fabrica | ritmo | nove | antic | futura,nova | fabrica | ritmo | nove | antic
+nowrap,nowrap,855,855,1,cas_number | abbr | assertequals | lightsteelblue | atitle,nowrap | cas_number | abbr | assertequals | lightsteelblue
+numer,number,1,1,1,number | chunk | numbers | dse | harshad,number | chunk | numbers | dse | harshad
+numerike,numeric | numerical,1,1,1,numerical | numeric | numerically | octal | decimals,numerical | numeric | numerically | octal | decimals
+nur,nur,1,1,1,nur | mir | sind | raden | alm,nur | mir | sind | raden | alm
+nuri,nouri | nuri,146,146,1,gani | irfan | gashi | ilias | akram,nuri | gani | irfan | gashi | ilias
+nxit,promotes | spurs,20,20,20,stimulates | strengthens | deterring | malleus | stimulate,stimulates | strengthens | deterring | malleus | stimulate
+nxiti,instigated | rouse | urge,69,69,69,vasa | spearheaded | helped | karlin | energize,vasa | spearheaded | helped | karlin | energize
+nënshkrimin,signing,1,1,1,signing | signature | handshake | sign | biometric,signing | signature | handshake | sign | biometric
+nënshkrua,inked,672,672,672,signed | signatory | signatories | ratified | signing,signed | signatory | signatories | ratified | signing
+nëpunës,clerk | clerks,4,4,4,stenographer | typist | notary | clerk | functionary,stenographer | typist | notary | clerk | functionary
+objektiv,objective | targeted,1,1,1,objective | object | situational | reasoner | experiential,objective | object | situational | reasoner | experiential
+objektivat,objectives | targets,1,1,1,objectives | priorities | imperatives | strategies | objective,objectives | priorities | imperatives | strategies | objective
+oborri,backyard | courtyard | yard,1,1,1,courtyard | spacious | loggia | forecourt | banqueting,courtyard | spacious | loggia | forecourt | banqueting
+oda,oda,4842,4842,1,doma | polsat | babes | muzika | topless,oda | doma | polsat | babes | muzika
+ohio,ohio,22,22,1,indiana | oregon | natrona | missouri | montana,ohio | indiana | oregon | natrona | missouri
+ohër,ohrid,1,1,1,ohrid | nikopol | maritsa | prilep | strumica,ohrid | nikopol | maritsa | prilep | strumica
+oklahoma,oklahoma,18,18,1,tahlequah | georgia | kitsap | wooster | calhoun,oklahoma | tahlequah | georgia | kitsap | wooster
+oksigjen,oxygen,2,2,2,nitrogen | oxygen | chlorine | ammonia | pollutants,nitrogen | oxygen | chlorine | ammonia | pollutants
+olimpik,olympic,1,1,2,olympic | paralympic | ioc | olympian | weightlifting,olimpik | olympic | paralympic | ioc | olympian
+omar,omar,10,10,1,obeid | fathi | el | morell | baraka,omar | obeid | fathi | el | morell
+omega,omega,2,2,1,moka | omega | mugen | ihp | tau,omega | moka | mugen | ihp | tau
+operacione,operations | ops | surgeries,1,1,1,operations | operation | airdrop | hijackings | landings,operations | operation | airdrop | hijackings | landings
+organizim,organization | setup,7,7,7,organisational | organisation | organizational | organising | organizing,organisational | organisation | organizational | organising | organizing
+organizmi,organism,1,1,1,organism | respiration | metabolic | homeostasis | microorganism,organism | respiration | metabolic | homeostasis | microorganism
+organizohet,organised | organized,3,3,3,organizes | organises | organized | organised | organise,organizes | organises | organized | organised | organise
+organizon,hosts | organizes,1,1,1,organizes | organises | organise | organize | organised,organizes | organises | organise | organize | organised
+organizëm,organism,2,2,2,homeostasis | organism | cns | locomotor | anticoagulant,homeostasis | organism | cns | locomotor | anticoagulant
+oriental,oriental,1,1,1,oriental | aam | madura | surakarta | alai,oriental | aam | madura | surakarta | alai
+ortodoksë,orthodox,1,1,1,orthodox | schismatic | christians | arians | rocor,orthodox | schismatic | christians | arians | rocor
+orës,clockwise,657,657,657,hour | hours | afternoon | morning | stopwatch,hour | hours | afternoon | morning | stopwatch
+oslo,oslo,6,6,1,stockholm | malmö | reykjavik | helsinki | tallinn,oslo | stockholm | malmö | reykjavik | helsinki
+ostrobothnia,ostrobothnia,2,2,1,savonia | ostrobothnia | sassandra | rapla | alanya,ostrobothnia | savonia | sassandra | rapla | alanya
+pablo,pablo,2,2,1,mosconi | pablo | chacon | botero | escobar,pablo | mosconi | chacon | botero | escobar
+pafund,endless | infinite,1,1,1,infinite | unending | infinitely | infinity | endless,infinite | unending | infinitely | infinity | endless
+pagesë,payment,18,18,18,refunds | reimburse | refund | refunded | rent,refunds | reimburse | refund | refunded | rent
+paisje,device | equipment,2,2,2,appliance | device | vac | screwdriver | appliances,appliance | device | vac | screwdriver | appliances
+pakistani,pakistan,1,1,2,pakistan | tajikistan | baltistan | balochistan | gilgit,pakistani | pakistan | tajikistan | baltistan | balochistan
+pakistanit,pakistani,108,108,108,balochistan | baluchistan | gilgit | badakhshan | baloch,balochistan | baluchistan | gilgit | badakhshan | baloch
+pallat,palace,1,1,1,palace | stables | palaces | auberge | harem,palace | stables | palaces | auberge | harem
+palëve,sides,1,1,1,sides | arbitrate | klingons | romulans | plo,sides | arbitrate | klingons | romulans | plo
+pan,pan,33,33,1,fang | lotus | barnacle | headhunter | pif,pan | fang | lotus | barnacle | headhunter
+pandërprerë,uninterrupted,2,2,2,ceaseless | uninterrupted | interruption | continual | incessant,ceaseless | uninterrupted | interruption | continual | incessant
+paqësore,peaceful,1,1,1,peaceful | disarmament | redress | peacefully | zanu,peaceful | disarmament | redress | peacefully | zanu
+paralelisht,parallel,1,1,1,parallel | simultaneously | simultaneous | intensive | parallelism,parallel | simultaneously | simultaneous | intensive | parallelism
+parametrat,parameters | settings,2,2,2,predefined | parameters | automatically | optionally | preset,predefined | parameters | automatically | optionally | preset
+parandalimin,prevention,1,1,1,prevention | preventing | mitigating | combating | preventive,prevention | preventing | mitigating | combating | preventive
+paraparë,envisioned,6289,6289,6289,sadc | rto | cso | authorised | computerised,sadc | rto | cso | authorised | computerised
+paraprake,preliminary | primaries | tentative,32,32,32,compensatory | pca | contingency | cdm | scl,compensatory | pca | contingency | cdm | scl
+paraqitjet,appearances | submissions,2,2,2,presentations | appearances | appearance | presences | presentation,presentations | appearances | appearance | presences | presentation
+paraqitën,presented,1,1,1,presented | presentations | saris | tyme | gantt,presented | presentations | saris | tyme | gantt
+parat,money,5,5,5,goodies | cash | coupons | cashes | money,goodies | cash | coupons | cashes | money
+parimin,principle,1,1,1,principle | formulating | principles | adopting | harmonizing,principle | formulating | principles | adopting | harmonizing
+partizanët,partisans,1,1,1,partisans | chetniks | blackshirts | chetnik | guerillas,partisans | chetniks | blackshirts | chetnik | guerillas
+pashko,pasko,193,193,193,bushi | frashëri | kristo | isak | apostol,bushi | frashëri | kristo | isak | apostol
+pasion,passion,1,1,1,passion | passionate | penchant | vocation | passions,passion | passionate | penchant | vocation | passions
+pasme,rear,17,17,17,bulging | plate | hanger | protruding | chest,bulging | plate | hanger | protruding | chest
+pasqyra,mirror | mirrors,1,1,1,mirror | prism | compass | yantra | snowflake,mirror | prism | compass | yantra | snowflake
+pasqyron,reflects,1,1,1,reflects | conveys | reflected | pervades | illustrates,reflects | conveys | reflected | pervades | illustrates
+pasqyruar,reflected,1,1,1,reflected | mirrored | reflecting | summarised | evidenced,reflected | mirrored | reflecting | summarised | evidenced
+pasuar,followed,2,2,2,overtaken | followed | preceded | succeeded | eclipsed,overtaken | followed | preceded | succeeded | eclipsed
+pasuese,successor,1969,1969,1969,/early | previous | anticipated | predecessors | materialized,/early | previous | anticipated | predecessors | materialized
+pasurit,rich,5,5,5,riches | wealth | fortune | richest | rich,riches | wealth | fortune | richest | rich
+patate,potato | potatoes,14,14,14,vegetables | tapioca | delicacies | bananas | carrots,vegetables | tapioca | delicacies | bananas | carrots
+patriotik,patriotic,1,1,1,patriotic | patriot | patriotism | junimea | patriots,patriotic | patriot | patriotism | junimea | patriots
+pazar,shopping,6327,6327,6327,pasar | bebek | slavija | medan | pazar,pazar | pasar | bebek | slavija | medan
+pazari,bazaar | marketplace | shopping,2,2,2,pazar | bazaar | bebek | gjakova | pasar,pazar | bazaar | bebek | gjakova | pasar
+pbb,gdp,3,3,3,gnp | ppp | gdp | pln | capita,gnp | ppp | gdp | pln | capita
+pdk,pdk,9,9,1,akp | bdp | sdp | greenleft | pml,pdk | akp | bdp | sdp | greenleft
+pejgamberi,prophet,17,17,17,allah | quraysh | uthman | usama | sunnah,allah | quraysh | uthman | usama | sunnah
+pemët,trees,1,1,1,trees | orchards | grasshoppers | greenery | crops,trees | orchards | grasshoppers | greenery | crops
+penalltive,shootout,6,6,6,penalty | equalized | equalizer | offside | matchday,penalty | equalized | equalizer | offside | matchday
+peng,hostage,2,2,3,ransom | hostage | grudges | sack | grudge,peng | ransom | hostage | grudges | sack
+pengesa,hurdle | hurdles | obstacles | obstruction,1,1,1,obstacles | obstructions | obstacle | barriers | delays,obstacles | obstructions | obstacle | barriers | delays
+pengesë,barrier | hurdle | obstacle | snag,1,1,1,obstacle | hindrance | impediment | obstacles | obstruct,obstacle | hindrance | impediment | obstacles | obstruct
+pengon,hampers | impedes,2,2,2,interferes | impedes | hinders | prevents | harming,interferes | impedes | hinders | prevents | harming
+perendim,west,65,65,65,wnw | nw | bordering | abay | tol,wnw | nw | bordering | abay | tol
+performance,performance,1,1,1,performance | theatrics | dri | zellweger | hmi,performance | theatrics | dri | zellweger | hmi
+periferi,outskirts | periphery | suburb | suburbs,1,1,1,suburb | neighbourhood | suburbs | suburban | outskirts,suburb | neighbourhood | suburbs | suburban | outskirts
+periferike,peripheral | suburban,1,1,1,peripheral | remote | periphery | localised | dural,peripheral | remote | periphery | localised | dural
+perime,vegetable | vegetables,1,1,1,vegetables | walnuts | beans | spices | bananas,vegetables | walnuts | beans | spices | bananas
+perpara,ahead | before | forward,1,1,1,before | just | ere | wil | on,before | just | ere | wil | on
+perse,perseus,5416,5416,5416,ulterior | hittites | dere | ofcourse | elamite,perse | ulterior | hittites | dere | ofcourse
+perseri,again,6,6,6,tigh | tak | ere | londo | tracey,tigh | tak | ere | londo | tracey
+persia,persia,1,1,1,persia | parthia | transoxiana | bactria | safavids,persia | parthia | transoxiana | bactria | safavids
+personalisht,personally,1,1,1,personally | mero | personal | rawat | zealously,personally | mero | personal | rawat | zealously
+personaliteti,individuality | personality,1,1,1,personality | ego | personalities | personage | persona,personality | ego | personalities | personage | persona
+personalitetit,personality,1,1,1,personality | aspirational | narcissistic | ego | narcissism,personality | aspirational | narcissistic | ego | narcissism
+peshku,fish,9,9,9,fishing | tuna | angler | herring | coconuts,fishing | tuna | angler | herring | coconuts
+pesëdhjetë,fifty,2,2,2,sixty | fifty | twenty | seventy | ninety,sixty | fifty | twenty | seventy | ninety
+pesëmbëdhjetë,fifteen,14,14,14,sixty | forty | eighty | seventy | twenty,sixty | forty | eighty | seventy | twenty
+pfalz,palatinate,159,159,160,amberg | zähringen | pommern | urach | hechingen,pfalz | amberg | zähringen | pommern | urach
+philipp,philipp,2,2,1,bernhard | philipp | fürst | wertheim | emanuel,philipp | bernhard | fürst | wertheim | emanuel
+picardie,picardie,49,49,1,aude | bigorre | alpes | auvergne | charentes,picardie | aude | bigorre | alpes | auvergne
+piero,piero,37,37,1,mazzola | donato | ludovico | simeone | caracciolo,piero | mazzola | donato | ludovico | simeone
+piloti,pilot,35,35,35,driver | scheckter | prost | kubica | andretti,driver | scheckter | prost | kubica | andretti
+pilotët,pilots,55,55,55,scheckter | räikkönen | drivers | heidfeld | kubica,scheckter | räikkönen | drivers | heidfeld | kubica
+piramida,pyramid,2,2,2,pyramids | pyramid | ziggurat | stonehenge | scarab,pyramids | pyramid | ziggurat | stonehenge | scarab
+pirro,pyrrhus,27,27,28,agis | spiros | epaminondas | leonidas | agron,pirro | agis | spiros | epaminondas | leonidas
+pisha,pine,4,4,4,ferns | birch | bottoms | pine | bask,ferns | birch | bottoms | pine | bask
+piu,drank | pius,29,29,30,martini | montalto | apollinaris | pellegrino | rovere,martini | montalto | apollinaris | pellegrino | rovere
+pjesëmarrje,participation,1,1,1,participation | participations | participant | participating | participants,participation | participations | participant | participating | participants
+pjesëmarrëse,participating,3,3,3,participants | participant | participating | participations | participate,participants | participant | participating | participations | participate
+pjesëtar,member,1,1,1,member | veteran | instigator | officer | airman,member | veteran | instigator | officer | airman
+plagë,injuries | wound | wounds,1,1,1,wounds | meds | trauma | lice | scars,wounds | meds | trauma | lice | scars
+plane,plans,2,2,3,plan | plans | ambitious | planned | terraforming,plane | plan | plans | ambitious | planned
+plastike,plastic,7,7,7,textural | nano | mannequins | textures | patina,textural | nano | mannequins | textures | patina
+platforma,platform | platforms,1,1,1,platform | platforms | tiered | tiers | networked,platform | platforms | tiered | tiers | networked
+platformë,platform,1,1,1,platform | platforms | tiered | networked | lsi,platform | platforms | tiered | networked | lsi
+playstation,playstation,7,7,1,dreamcast | famicom | turbografx | console | gamecube,playstation | dreamcast | famicom | turbografx | console
+pllakë,plaque | slab,1,1,1,slab | tablet | armature | cylinders | slabs,slab | tablet | armature | cylinders | slabs
+plotëson,complements,76,76,76,fulfills | fulfils | neglects | satisfies | needs,fulfills | fulfils | neglects | satisfies | needs
+plumbi,bullet,134,134,134,corroded | napalm | blister | rusted | blasting,corroded | napalm | blister | rusted | blasting
+poetët,poets,1,1,1,poets | satirists | romantics | thinkers | orators,poets | satirists | romantics | thinkers | orators
+polak,polish,1,1,2,polish | stanisław | bohumil | stanislaw | piasecki,polak | polish | stanisław | bohumil | stanislaw
+polar,polar,1,1,1,polar | equator | tropic | auroral | hemisphere,polar | equator | tropic | auroral | hemisphere
+polare,polar,1,1,1,polar | rydberg | radians | coronae | hemisphere,polar | rydberg | radians | coronae | hemisphere
+pole,pole,1,1,1,pole | monopole | downforce | kph | idler,pole | monopole | downforce | kph | idler
+politikisht,politically,1,1,1,politically | ideologically | fiscally | oligarchy | politics,politically | ideologically | fiscally | oligarchy | politics
+pont,pont,193,193,1,hyères | albi | oued | narbonne | béziers,pont | hyères | albi | oued | narbonne
+popuj,peoples,1,1,1,peoples | asians | easterners | europeans | caucasians,peoples | asians | easterners | europeans | caucasians
+porosi,errand,2105,2105,2105,pli | instructions | dni | acquaviva | gravina,pli | instructions | dni | acquaviva | gravina
+portat,gates | gateways,1,1,1,gates | gate | gateways | decks | fences,gates | gate | gateways | decks | fences
+portugeze,portuguese,1,1,1,portuguese | azorean | luso | spanish | macanese,portuguese | azorean | luso | spanish | macanese
+posedon,owns | possesses,1,1,1,possesses | owns | earns | excels | prides,possesses | owns | earns | excels | prides
+poshte,down,7,7,7,above | baro | bottom | just | jab,above | baro | bottom | just | jab
+postare,postal,1,1,1,postal | usps | posta | mail | mailboxes,postal | usps | posta | mail | mailboxes
+posti,post,4,4,4,resign | resignation | appointment | post | resigning,resign | resignation | appointment | post | resigning
+pozicionet,positions,1,1,1,positions | position | placements | assignments | positioned,positions | position | placements | assignments | positioned
+praktika,practice | practices,1,1,1,practice | practises | practices | practise | practicing,practice | practises | practices | practise | practicing
+praktikisht,practically | virtually,48,48,48,theoretically | therefore | consequently | technically | equally,theoretically | therefore | consequently | technically | equally
+prani,presence,1,1,1,presence | confirmations | confirmation | pco | acceptance,presence | confirmations | confirmation | pco | acceptance
+prerja,cutting | slicing,3,3,3,clearing | perforation | cutting | tapping | smoothing,clearing | perforation | cutting | tapping | smoothing
+presioni,pressure,1,1,1,pressure | friction | tension | pressures | subside,pressure | friction | tension | pressures | subside
+presionin,pressure,1,1,1,pressure | pressures | tension | exerting | friction,pressure | pressures | tension | exerting | friction
+primare,primary,8,8,8,oha | cis | cno | mll | ghg,oha | cis | cno | mll | ghg
+primitive,primal | primitive,4,4,1,matriarchal | gatherer | gatherers | primitive | proto,primitive | matriarchal | gatherer | gatherers | proto
+prishur,broken | busted | spoiled,339,339,339,snug | qeshm | repaired | spoil | ler,snug | qeshm | repaired | spoil | ler
+pritej,expected,2,2,2,anticipated | expected | awaited | neared | waited,anticipated | expected | awaited | neared | waited
+priten,expected,1,1,1,expected | ere | arrive | converge | commence,expected | ere | arrive | converge | commence
+prix,prix,2,2,1,concours | prix | royale | cours | grand,prix | concours | royale | cours | grand
+procese,processes,1,1,1,processes | process | mechanisms | mechanism | rop,processes | process | mechanisms | mechanism | rop
+prodhuara,manufactured,3,3,3,produced | exported | manufactured | produce | imported,produced | exported | manufactured | produce | imported
+production,production,123,123,1,fremantlemedia | distributor | starz | studiocanal | producer,production | fremantlemedia | distributor | starz | studiocanal
+produkti,product,1,1,1,product | premium | marketer | consumer | buyer,product | premium | marketer | consumer | buyer
+profesori,professor,1,1,1,professor | prof | academician | arata | soren,professor | prof | academician | arata | soren
+profet,prophet,1,1,1,prophet | prophets | isaiah | moses | levite,prophet | prophets | isaiah | moses | levite
+prokurorisë,prosecution | prosecutorial,3,3,3,prosecutor | doj | prosecutorial | icty | pretrial,prosecutor | doj | prosecutorial | icty | pretrial
+promovimin,promotion,7,7,7,promoting | promote | fostering | aims | furthering,promoting | promote | fostering | aims | furthering
+promovuar,boosted | promoted,13,13,13,touted | showcased | promote | forefront | focused,touted | showcased | promote | forefront | focused
+prona,property,7,7,7,estates | proprietorship | manorial | leasehold | landholdings,estates | proprietorship | manorial | leasehold | landholdings
+pronar,landlord | owner,2,2,2,proprietor | owner | landlord | magnate | landowner,proprietor | owner | landlord | magnate | landowner
+proteina,protein,7,7,7,carbohydrates | creatine | polypeptides | carbohydrate | heme,carbohydrates | creatine | polypeptides | carbohydrate | heme
+proteinat,protein | proteins,4,4,4,toxins | polypeptides | residues | proteins | carbohydrates,toxins | polypeptides | residues | proteins | carbohydrates
+provat,evidence | rehearsals,1,1,1,evidence | corroborating | evidences | circumstantial | corroborate,evidence | corroborating | evidences | circumstantial | corroborate
+psikologjik,psychological,1,1,1,psychological | psychodynamic | psychopathology | mental | psychoanalytic,psychological | psychodynamic | psychopathology | mental | psychoanalytic
+punk,punk,1,1,1,punk | britpop | hardcore | screamo | grunge,punk | britpop | hardcore | screamo | grunge
+punëtor,worker,2,2,2,laborer | worker | labourer | bricklayer | janitor,laborer | worker | labourer | bricklayer | janitor
+pushkë,rifle | shotgun,68,68,68,bayonets | ammo | chisel | submachine | splinters,bayonets | ammo | chisel | submachine | splinters
+pyetur,asked | questioned,6,6,6,answered | inquired | enquired | phoned | told,answered | inquired | enquired | phoned | told
+pyjore,forestry,1,1,1,forestry | forests | afforestation | rangeland | ecological,forestry | forests | afforestation | rangeland | ecological
+pylli,forest,1,1,1,forest | woods | glade | moss | mire,forest | woods | glade | moss | mire
+pérez,pérez,292,292,1,díaz | piñera | marín | villalba | álvarez,pérez | díaz | piñera | marín | villalba
+përball,fore,9900,9900,9900,facing | insurmountable | faced | quarters | opposite,facing | insurmountable | faced | quarters | opposite
+përbrenda,inbound,7845,7845,7845,sfs | emu | inside | outside | csis,sfs | emu | inside | outside | csis
+përbënte,constituted,1,1,1,constituted | constitutes | constitute | constituting | entailed,constituted | constitutes | constitute | constituting | entailed
+përbërës,ingredient,1,1,1,ingredient | component | consisting | digestible | fillers,ingredient | component | consisting | digestible | fillers
+përfaqësonte,represented,1,1,1,represented | represents | represent | representing | representative,represented | represents | represent | representing | representative
+përfaqësuese,representative,1,1,1,representative | representatives | representing | represent | represented,representative | representatives | representing | represent | represented
+përfshiu,swept,612,612,612,included | foreshadowed | coincided | includes | coinciding,included | foreshadowed | coincided | includes | coinciding
+përfundimi,completion | conclusion | outcome,1,1,1,conclusion | termination | end | finality | outcome,conclusion | termination | end | finality | outcome
+përgatitja,preparation,1,1,1,preparation | preparing | prepare | preparations | prepares,preparation | preparing | prepare | preparations | prepares
+përgatitje,preparation,1,1,1,preparation | preparing | prepare | preparations | prepared,preparation | preparing | prepare | preparations | prepared
+përgjegjëse,responsible,1,1,1,responsible | coordinating | rnc | mso | mediating,responsible | coordinating | rnc | mso | mediating
+përgjigjur,answered | responded,1,1,1,answered | respond | reply | queried | responding,answered | respond | reply | queried | responding
+përhapet,spreads,1,1,1,spreads | spread | spreading | propagates | propagate,spreads | spread | spreading | propagates | propagate
+përhapje,spreading,2,2,2,spread | spreading | widespread | proliferation | dissemination,spread | spreading | widespread | proliferation | dissemination
+përjashtuar,excluded | exempt | expelled,1,1,1,excluded | excepted | withdrawn | condoned | victimized,excluded | excepted | withdrawn | condoned | victimized
+përjetoi,experienced,75,75,75,endured | tumultuous | endures | disillusionment | experiencing,endured | tumultuous | endures | disillusionment | experiencing
+përjetshme,eternal,1,1,1,eternal | everlasting | eternity | perpetual | eternally,eternal | everlasting | eternity | perpetual | eternally
+përjetuar,experienced,4,4,4,witnessed | experiencing | endured | experienced | witnessing,witnessed | experiencing | endured | experienced | witnessing
+përkrahje,support,7,7,7,solidarity | sympathy | disaffection | supporters | animosity,solidarity | sympathy | disaffection | supporters | animosity
+përkufizimi,definition,1,1,1,definition | redefinition | definitional | tautology | corollary,definition | redefinition | definitional | tautology | corollary
+përkushtim,dedication | devotion,3,3,3,untiring | unselfish | devotion | commendable | selfless,untiring | unselfish | devotion | commendable | selfless
+përmbledhja,overview | summary,23,23,23,summarising | kitab | snippet | collation | summarizing,summarising | kitab | snippet | collation | summarizing
+përmbledhur,recap,1116,1116,1116,annotated | compiled | collected | compiles | appended,annotated | compiled | collected | compiles | appended
+përmbushur,fulfill | fulfilled,1,1,1,fulfilled | fulfil | fulfill | fulfilling | satisfied,fulfilled | fulfil | fulfill | fulfilling | satisfied
+përparuar,advanced,2,2,2,technologically | advanced | progressed | inroads | progress,technologically | advanced | progressed | inroads | progress
+përparësi,priority,65,65,65,downside | acd | feedback | downsides | advantages,downside | acd | feedback | downsides | advantages
+përpjekja,effort | retry,2,2,2,attempt | effort | efforts | attempts | quest,attempt | effort | efforts | attempts | quest
+përpunimi,processing,1,1,1,processing | extraction | extracting | reprocessing | refining,processing | extraction | extracting | reprocessing | refining
+përqindje,percentage | percentages,1,1,1,percentages | percentage | percent | proportion | rate,percentages | percentage | percent | proportion | rate
+përralla,tales,11,11,11,fairytales | enchanter | fairy | fairytale | enchanted,fairytales | enchanter | fairy | fairytale | enchanted
+përshkon,permeates,601,601,601,traverses | paralleling | bends | veers | traversed,traverses | paralleling | bends | veers | traversed
+përshkroi,outlined,305,305,305,described | describes | recalls | chronicled | describing,described | describes | recalls | chronicled | describing
+përshtatje,adaptation | adjustment,4,4,4,adapted | adaptations | adapting | adaptation | adaptions,adapted | adaptations | adapting | adaptation | adaptions
+përshtypje,impress | impression,1,1,1,impression | sublime | compliment | gentle | ambiance,impression | sublime | compliment | gentle | ambiance
+përsëritur,repeated,1,1,1,repeated | reversed | slurred | stuttering | repeating,repeated | reversed | slurred | stuttering | repeating
+përziera,blended | mixed,1,1,1,mixed | mixture | intermixed | mixtures | blended,mixed | mixture | intermixed | mixtures | blended
+qafën,neck,1,1,1,neck | lips | ankles | armpit | fingernails,neck | lips | ankles | armpit | fingernails
+qeni,dog | doggie | doggy,1,1,1,dog | ape | monkey | koko | rooster,dog | ape | monkey | koko | rooster
+qepë,onion | onions,15,15,15,crumbs | carrots | rind | zucchini | cucumber,crumbs | carrots | rind | zucchini | cucumber
+qeramike,ceramic,8,8,8,pottery | terracotta | earthenware | stoneware | sherds,pottery | terracotta | earthenware | stoneware | sherds
+qeveritë,governments,1,1,1,governments | government | goverment | agencies | dictatorships,governments | government | goverment | agencies | dictatorships
+qiellore,celestial | heavenly,1,1,1,celestial | heavenly | heavens | sky | cosmic,celestial | heavenly | heavens | sky | cosmic
+qik,girl | girlfriend,65732,65732,65732,osce | ntc | mapo | oau | peacekeeping,osce | ntc | mapo | oau | peacekeeping
+qipro,cyprus,1,1,1,cyprus | turkey | armenia | greece | campaignbox,cyprus | turkey | armenia | greece | campaignbox
+qumësht,milk,2,2,2,roasted | milk | juices | juice | chilli,roasted | milk | juices | juice | chilli
+qytetarë,citizens,1,1,1,citizens | citizenry | citizen | people | youths,citizens | citizenry | citizen | people | youths
+qytetërimi,civilization,2,2,2,civilisation | civilization | civilisations | civilizations | conquerors,civilisation | civilization | civilisations | civilizations | conquerors
+qëndresa,resistance,88,88,88,redoubt | stubbornly | ilinden | confederacy | bravely,redoubt | stubbornly | ilinden | confederacy | bravely
+qëndrimet,attitudes | stances,1,1,1,stances | stance | attitudes | tendencies | oppositions,stances | stance | attitudes | tendencies | oppositions
+qëndruan,stayed | stood,1,1,1,stayed | rested | regrouped | prevailed | trailed,stayed | rested | regrouped | prevailed | trailed
+race,breed | race,17,17,1,eugenics | blacks | taboo | sole | interracial,race | eugenics | blacks | taboo | sole
+rada,rada,258,258,1,jota | premi | peris | vela | besa,rada | jota | premi | peris | vela
+radikale,radical,1,1,1,radical | radicals | moderates | anarcho | radicalization,radical | radicals | moderates | anarcho | radicalization
+raffaello,raffaello,16,16,1,michelangelo | vasari | giotto | brunelleschi | bernini,raffaello | michelangelo | vasari | giotto | brunelleschi
+raportuar,reported,1,1,1,reported | investigated | speculated | examined | reports,reported | investigated | speculated | examined | reports
+rashid,rachid | rashid,107,107,1,badr | bakri | ansari | yaman | ghor,rashid | badr | bakri | ansari | yaman
+raymond,raymond,1721,1721,1,levesque | chartrand | eddy | berry | millard,raymond | levesque | chartrand | eddy | berry
+reagim,feedback | reaction,1,1,1,reaction | overreaction | reacting | reactions | response,reaction | overreaction | reacting | reactions | response
+realiste,realistic,2,2,2,realist | realistic | realism | naturalistic | naturalism,realist | realistic | realism | naturalistic | naturalism
+realiteti,reality,1,1,1,reality | subjectivity | consciousness | ego | perception,reality | subjectivity | consciousness | ego | perception
+realizimi,implementation | realising | realization,2,2,2,realisation | realization | completion | rollout | harmonisation,realisation | realization | completion | rollout | harmonisation
+realizuara,realised,168,168,168,unrealized | commissions | realizations | etcetera | reproductions,unrealized | commissions | realizations | etcetera | reproductions
+refer,ref,747,747,747,fullname | reference | equestrian | sijsling | equestrians,refer | fullname | reference | equestrian | sijsling
+referencat,references,1,1,1,references | citations | refs | quotes | wikilinks,references | citations | refs | quotes | wikilinks
+reformat,reforms,1,1,1,reforms | reform | reformers | reformation | serfdom,reforms | reform | reformat | reformers | reformation
+refuzuar,declined | denied | refused | rejected,1,1,1,rejected | rescinded | disapproved | denied | withheld,rejected | rescinded | disapproved | denied | withheld
+relativitetit,relativity,1,1,1,relativity | lorentz | debye | bohr | zeeman,relativity | lorentz | debye | bohr | zeeman
+relieve,reliefs,1,1,1,reliefs | depict | niches | depicting | stelae,reliefs | depict | niches | depicting | stelae
+remix,remix,111,111,1,noize | livin | burnin | somethin | lmfao,remix | noize | livin | burnin | somethin
+renditja,sort,2198,2198,2198,ranking | rankings | placings | unranked | ranked,ranking | rankings | placings | unranked | ranked
+republikane,republican,2,2,2,centralist | republican | republic | federalist | monarchist,centralist | republican | republic | federalist | monarchist
+reuss,reuss,6,6,1,schwarzburg | greiz | isenburg | landgrave | hohenlohe,reuss | schwarzburg | greiz | isenburg | landgrave
+revistat,magazines,1,1,1,magazines | periodicals | newspapers | dailies | periodical,magazines | periodicals | newspapers | dailies | periodical
+revolucionar,revolutionary,1,1,1,revolutionary | revolution | revolutionaries | radical | agitator,revolutionary | revolution | revolutionaries | radical | agitator
+rezerva,reservations,1115,1115,1115,reserves | reserve | resources | extractive | bauxite,reserves | reserve | resources | extractive | bauxite
+rezervuar,booked | reserved | reservoir,1,1,1,reserved | sequestered | cne | pumped | supplied,reserved | sequestered | cne | pumped | supplied
+rezultuar,resulting,4,4,4,resulted | precipitated | yielded | resulting | marred,resulted | precipitated | yielded | resulting | marred
+rheinland,rhineland,103,103,103,stralsund | holstein | vorpommern | mecklenburg | schleswig,rheinland | stralsund | holstein | vorpommern | mecklenburg
+ricardo,ricardo,27,27,1,gaviria | hipólito | angélica | rómulo | gutiérrez,ricardo | gaviria | hipólito | angélica | rómulo
+rikthyer,restore,7,7,7,rejuvenated | revived | restored | returned | usurped,rejuvenated | revived | restored | returned | usurped
+rindërtuar,rebuild | rebuilt | reconstructed,1,1,1,rebuilt | built | renovated | remodelled | dilapidated,rebuilt | built | renovated | remodelled | dilapidated
+risi,innovation | innovative | novelty,3,3,4,adopter | foray | innovative | fp | refinement,risi | adopter | foray | innovative | fp
+ritet,rites | rituals,1,1,1,rituals | rites | celebrants | observance | ritual,rituals | rites | celebrants | observance | ritual
+rolit,role,1,1,1,role | portrayal | roles | portraying | giddens,role | portrayal | roles | portraying | giddens
+romakë,romans,1,1,1,romans | gauls | carthaginians | plebeians | legions,romans | gauls | carthaginians | plebeians | legions
+romeo,romeo,1,1,1,romeo | ponti | alfieri | vespa | velo,romeo | ponti | alfieri | vespa | velo
+ron,ron,937,937,1,cates | borrows | cam | reunites | shes,ron | cates | borrows | cam | reunites
+ronald,ronald,3,3,1,brinkley | cosell | ronald | alwyn | beardsley,ronald | brinkley | cosell | alwyn | beardsley
+roosevelt,roosevelt,3,3,1,nixon | truman | roosevelt | reagan | clinton,roosevelt | nixon | truman | reagan | clinton
+root,root,16422,16422,1,batten | trow | mangle | reg | sid,root | batten | trow | mangle | reg
+roza,rosa | rose | roza,3579,3579,1,kaya | daniella | fabiana | tita | sara,roza | kaya | daniella | fabiana | tita
+rradhës,rotating,12673,12673,12673,ahead | quickest | glenavon | carrick | consecutive,ahead | quickest | glenavon | carrick | consecutive
+rrethimin,siege,1,1,1,siege | besieging | besiege | seizing | besiegers,siege | besieging | besiege | seizing | besiegers
+rrethojnë,surround,1,1,1,surround | envelop | surrounds | emanate | surrounding,surround | envelop | surrounds | emanate | surrounding
+rrethues,surround,35,35,35,walls | moats | moat | gates | perimeter,walls | moats | moat | gates | perimeter
+rrethuese,surrounding,47,47,47,moats | perimeter | moat | walls | ramparts,moats | perimeter | moat | walls | ramparts
+rrezatimi,radiation,1,1,1,radiation | ionizing | radiative | scintillation | emission,radiation | ionizing | radiative | scintillation | emission
+rrezja,radius,1,1,1,radius | schwarzschild | kev | beam | velocity,radius | schwarzschild | kev | beam | velocity
+rri,stay,1018,1018,1018,tumble | jump | moan | daddy | yonder,tumble | jump | moan | daddy | yonder
+rriti,boosted,4,4,4,grew | outpaced | raised | boosted | rose,grew | outpaced | raised | boosted | rose
+rrjedhimisht,consequently,10,10,10,thus | wwe | naturally | wcw | ultimately,thus | wwe | naturally | wcw | ultimately
+rrjeta,grid | net | nets,4,4,4,networks | network | grids | grid | interconnect,networks | network | grids | grid | interconnect
+rrjetet,networks,1,1,1,networks | network | isps | earthlink | networked,networks | network | isps | earthlink | networked
+rrota,wheel | wheels,2,2,2,gears | wheel | cart | plough | wrench,gears | wheel | cart | plough | wrench
+rrotull,around,45,45,45,outwards | circling | backwards | anticlockwise | outward,outwards | circling | backwards | anticlockwise | outward
+rrymat,currents,1,1,1,currents | eddies | surges | breakers | waves,currents | eddies | surges | breakers | waves
+ruajtja,preservation | saving,6,6,6,preserving | conserving | integrity | safeguarding | custodian,preserving | conserving | integrity | safeguarding | custodian
+ruajtura,stored,1,1,1,stored | caches | storing | storage | storehouses,stored | caches | storing | storage | storehouses
+ruso,rousseau | russo,1,1,1,russo | russian | crimean | bunin | tsarist,russo | russian | crimean | bunin | tsarist
+russell,russell,55,55,1,townsend | easterbrook | weisberg | tolman | aronson,russell | townsend | easterbrook | weisberg | tolman
+rusë,russians,1,1,1,russians | cossacks | ukrainians | russian | cossack,russians | cossacks | ukrainians | russian | cossack
+réunion,réunion,301,301,1,hérault | castelnau | villefranche | roussillon | mantes,réunion | hérault | castelnau | villefranche | roussillon
+saga,saga,45,45,1,tsubasa | magica | fullmetal | bizarro | mahou,saga | tsubasa | magica | fullmetal | bizarro
+saktësi,accuracy | precision,1,1,1,accuracy | precise | accurate | pinpoint | exact,accuracy | precise | accurate | pinpoint | exact
+salih,saleh | salih,1,1,1,salih | abdurrahman | efendi | kadri | jusuf,salih | abdurrahman | efendi | kadri | jusuf
+sallë,hall | lounge,6,6,6,auditorium | foyer | halls | canteen | lobby,auditorium | foyer | halls | canteen | lobby
+sallën,dancehall,68365,68365,68365,auditorium | hall | halls | foyer | booths,auditorium | hall | halls | foyer | booths
+sasuke,sasuke,6,6,1,ichigo | ryuji | kenshin | koga | kurosaki,sasuke | ichigo | ryuji | kenshin | koga
+savoie,savoie,3,3,1,alpes | basse | savoie | allier | franche,savoie | alpes | basse | allier | franche
+sebastian,sebastian,2,2,1,mathias | sebastian | fabiano | lukas | rinaldo,sebastian | mathias | fabiano | lukas | rinaldo
+sekondë,second,40879,40879,40879,seconds | microseconds | thousandth | milliseconds | tenths,seconds | microseconds | thousandth | milliseconds | tenths
+seksion,section,1,1,1,section | sections | subsection | wikiproject | sectioning,section | sections | subsection | wikiproject | sectioning
+seksionin,section,1,1,1,section | sectioning | rrc | sections | subheader,section | sectioning | rrc | sections | subheader
+seksual,sexual,1,1,1,sexual | sexually | intercourse | paedophilia | consensual,sexual | sexually | intercourse | paedophilia | consensual
+selam,peace | salaam | salam,432,432,432,malak | masih | shema | balak | chandar,malak | masih | shema | balak | chandar
+selman,selman,68,68,1,jaka | akil | assi | pud | andi,selman | jaka | akil | assi | pud
+sen,sen,459,459,1,dake | leer | damme | van | woo,sen | dake | leer | damme | van
+send,thing,49,49,49,—that | fool | whatever | doer | tempt,—that | fool | whatever | doer | tempt
+serioz,serious,1,1,1,serious | warranted | aggravation | contributory | apprehension,serious | warranted | aggravation | contributory | apprehension
+seriozisht,seriously,1,1,1,seriously | hulk | serious | intentionally | eeml,seriously | hulk | serious | intentionally | eeml
+seritë,series | soaps,2,2,2,episodes | series | spinoffs | installments | specials,episodes | series | spinoffs | installments | specials
+serveri,server,1,1,1,server | client | smtp | dns | telnet,server | client | smtp | dns | telnet
+sezone,seasons,1,1,1,seasons | season | midseason | winless | bezirksoberliga,seasons | season | midseason | winless | bezirksoberliga
+sezonet,seasons,1,1,1,seasons | season | midseason | relegations | heelers,seasons | season | midseason | relegations | heelers
+sferike,spherical,1,1,1,spherical | spheroid | concentric | bounding | angular,spherical | spheroid | concentric | bounding | angular
+sfond,background,25,25,25,foreground | backdrop | depiction | silhouette | stylised,foreground | backdrop | depiction | silhouette | stylised
+shen,shen,12241,12241,2,ambo | regis | sancti | bro | syon,ambo | shen | regis | sancti | bro
+shenjt,holy,1,1,1,holy | blessed | venerate | nativity | saintly,holy | blessed | venerate | nativity | saintly
+sheriatit,sharia,3,3,3,shariah | jurisprudence | sharia | fiqh | sunnah,shariah | jurisprudence | sharia | fiqh | sunnah
+shfrytëzimi,exploitation,1,1,1,exploitation | utilisation | commercialisation | logging | mechanisation,exploitation | utilisation | commercialisation | logging | mechanisation
+shfrytëzimin,exploiting,3,3,3,exploitation | utilisation | exploiting | utilization | logging,exploitation | utilisation | exploiting | utilization | logging
+shfrytëzimit,exploitation,1,1,1,exploitation | utilisation | enrichment | extractive | commercialisation,exploitation | utilisation | enrichment | extractive | commercialisation
+shifër,figure,32,32,32,estimate | dac | counted | ⅔ | digits,estimate | dac | counted | ⅔ | digits
+shikim,glance | look,230,230,230,glimpse | gaze | cry | smile | gazing,glimpse | gaze | cry | smile | gazing
+shit,sell | sold,1,1,2,sold | selling | ebay | seller | sale,shit | sold | selling | ebay | seller
+shiu,rain,1,1,1,rain | rainstorm | rains | heatwave | raining,rain | rainstorm | rains | heatwave | raining
+shkaktohet,caused,4,4,4,causes | cause | causing | caused | irreversible,causes | cause | causing | caused | irreversible
+shkallët,ladders | stairs | stairway,1,1,1,ladders | ladder | stairs | rungs | steps,ladders | ladder | stairs | rungs | steps
+shkatërrimi,demolition | destruction,1,1,1,destruction | devastation | decimation | annihilation | destructor,destruction | devastation | decimation | annihilation | destructor
+shkatërroi,destroyed,1,1,1,destroyed | destroy | devastate | devastated | destroys,destroyed | destroy | devastate | devastated | destroys
+shkatërruan,destroyed,1,1,1,destroyed | looted | pillaged | plundered | ruined,destroyed | looted | pillaged | plundered | ruined
+shkelje,breach | violation | violations,2,2,2,breaches | breach | violation | violations | infraction,breaches | breach | violation | violations | infraction
+shkelur,breached | stepped,2,2,2,violated | breached | plowed | ironed | trampled,violated | breached | plowed | ironed | trampled
+shkencorë,scientific,1,1,1,scientific | scientists | phds | scholarly | science,scientific | scientists | phds | scholarly | science
+shkencëtar,scientist,1,1,1,scientist | biologist | biophysicist | physicist | scientists,scientist | biologist | biophysicist | physicist | scientists
+shko,go,1,1,1,go | yer | thes | ako | kayo,go | yer | thes | ako | kayo
+shkoder,shkodra,2,2,2,shkodër | shkodra | tiranë | fier | lika,shkodër | shkodra | tiranë | fier | lika
+shkollimit,schooling,1,1,1,schooling | vocational | schooled | apprenticeship | apprenticeships,schooling | vocational | schooled | apprenticeship | apprenticeships
+shkolluar,educated | enlightened,2,2,2,schooled | educated | tutored | matriculated | gifted,schooled | educated | tutored | matriculated | gifted
+shkronjat,fonts | letters,2,2,2,alphabets | letters | numerals | uppercase | ligatures,alphabets | letters | numerals | uppercase | ligatures
+shkurre,bushes,6,6,6,birches | bushy | mossy | bristly | perches,birches | bushy | mossy | bristly | perches
+shkurti,february,16845,16845,16845,sak | kad | gedeon | oli | kaminski,sak | kad | gedeon | oli | kaminski
+shkurtit,february,8956,8956,8956,lull | eek | february–march | kenna | lapin,lull | eek | february–march | kenna | lapin
+shkëlqim,bling | glow,5,5,5,glitter | lustre | gem | kanan | glow,glitter | lustre | gem | kanan | glow
+shkëlqyeshëm,excellent,3,3,3,mediocre | excelling | excellent | brilliant | superb,mediocre | excelling | excellent | brilliant | superb
+shkëmbinj,rocks,4,4,4,boulders | granites | outcroppings | rocks | andesite,boulders | granites | outcroppings | rocks | andesite
+shndërrohet,transitioning,507,507,507,turn | regenerate | become | regenerates | turning,turn | regenerate | become | regenerates | turning
+shoqatë,association,1,1,1,association | associations | organization | afa | society,association | associations | organization | afa | society
+shoqërie,companionship,2,2,2,society | companionship | societies | egalitarian | societal,society | companionship | societies | egalitarian | societal
+shpallën,proclaimed,2,2,2,declared | proclaimed | proclaim | annulled | boycotted,declared | proclaimed | proclaim | annulled | boycotted
+shpejte,fast,1,1,1,fast | brisk | quick | forward | coasting,fast | brisk | quick | forward | coasting
+shpellën,cave,1,1,1,cave | caves | cavern | stalagmites | grotto,cave | caves | cavern | stalagmites | grotto
+shpie,leads,43,43,43,crooked | bondage | wis | abyss | cul,crooked | bondage | wis | abyss | cul
+shpjegim,explanation,1,1,1,explanation | explaination | explanations | deor | explaining,explanation | explaination | explanations | deor | explaining
+shpjegime,explanations,1,1,1,explanations | explanation | clarifications | explaination | descriptions,explanations | explanation | clarifications | explaination | descriptions
+shprehjet,expressions,1,1,1,expressions | expression | interjections | inflections | adjectives,expressions | expression | interjections | inflections | adjectives
+shpërndara,scattered,2,2,2,distributed | scattered | distributes | dispersed | redistributed,distributed | scattered | distributes | dispersed | redistributed
+shpërndarja,distributing | distribution | sharing,1,1,1,distribution | distributing | distributed | pooling | distributes,distribution | distributing | distributed | pooling | distributes
+shpërngulur,displaced,27,27,27,resettled | migrated | settled | resettle | impoverished,resettled | migrated | settled | resettle | impoverished
+shpërtheu,erupted | exploded,4,4,4,blown | rocked | ignited | erupted | implosion,blown | rocked | ignited | erupted | implosion
+shpëtimi,rescue | salvation,1,1,1,salvation | redemption | deliverance | tribulation | saving,salvation | redemption | deliverance | tribulation | saving
+shqiperia,albania,1,1,1,albania | dhe | tis | ose | zog,albania | dhe | tis | ose | zog
+shqiptareve,tent,68150,68150,68150,albanians | albanian | kosovar | paki | kosova,albanians | albanian | kosovar | paki | kosova
+shtatori,september,87,87,87,konan | timetable | vef | february–march | –april,konan | timetable | vef | february–march | –april
+shtimi,adding,1864,1864,1864,extinction | occupancy | migration | escalation | decile,extinction | occupancy | migration | escalation | decile
+shtimin,addition,1442,1442,1442,migration | crowding | reduction | reducing | shrinking,migration | crowding | reduction | reducing | shrinking
+shtrat,bed,1,1,1,bed | pillows | nappy | sofa | bowels,bed | pillows | nappy | sofa | bowels
+shtrirjen,extending,2,2,2,stretching | extending | spanning | broadening | sweeping,stretching | extending | spanning | broadening | sweeping
+shtypja,oppression | repression | suppression,46,46,46,friction | crushing | crush | dampening | dampened,friction | crushing | crush | dampening | dampened
+shtypje,pressure | repression,1,1,1,pressure | turbulence | friction | vibration | blower,pressure | turbulence | friction | vibration | blower
+shuar,extinct,4816,4816,4816,crushed | swept | castrated | decimated | extinguished,crushed | swept | castrated | decimated | extinguished
+shumëllojshmëri,variety,1,1,1,variety | plethora | assortment | gamut | diverse,variety | plethora | assortment | gamut | diverse
+shëndeti,health,1,1,1,health | wellbeing | nutrition | wellness | aging,health | wellbeing | nutrition | wellness | aging
+shërbejë,serve,1,1,1,serve | serving | hac | recruit | serves,serve | serving | hac | recruit | serves
+shō,shō,1,1,1,shō | ashikaga | ryūkyū | kuni | kamata,shō | ashikaga | ryūkyū | kuni | kamata
+sicili,sicily,1,1,1,sicily | calabria | apulia | sardinia | campania,sicily | calabria | apulia | sardinia | campania
+sigurimi,insurance | security,1,1,1,security | vetting | assurance | safety | procurement,security | vetting | assurance | safety | procurement
+sigurta,fairground,87565,87565,87565,passwords | proxies | vulnerabilities | senders | securely,passwords | proxies | vulnerabilities | senders | securely
+sikh,sikhism,34,34,34,sikh | gurudwara | gurdwara | khalsa | gobind,sikh | gurudwara | gurdwara | khalsa | gobind
+simbolizon,signify | symbolises | symbolizes,1,1,1,symbolizes | symbolises | symbolizing | symbolized | symbolised,symbolizes | symbolises | symbolizing | symbolized | symbolised
+simptomat,symptoms,1,1,1,symptoms | tics | convulsions | lesions | medications,symptoms | tics | convulsions | lesions | medications
+sind,sindh,28625,28625,28625,haben | waren | mensch | als | gemeinde,sind | haben | waren | mensch | als
+sinjale,signals,1,1,1,signals | signal | baseband | sideband | repeaters,signals | signal | baseband | sideband | repeaters
+sinjalet,signals,1,1,1,signals | signal | relays | repeaters | antennas,signals | signal | relays | repeaters | antennas
+sipërfaqësore,superficial,68,68,68,subsurface | surface | anoxic | laminar | seepage,subsurface | surface | anoxic | laminar | seepage
+siria,syria,1,1,1,syria | iraq | lebanon | libya | tripoli,syria | iraq | lebanon | libya | tripoli
+siro,siro,3,3,1,baiano | scolari | siro | cassano | gaúcho,siro | baiano | scolari | cassano | gaúcho
+sistematike,systematic | systemic,7,7,7,methodical | systematized | analogies | logical | kripke,methodical | systematized | analogies | logical | kripke
+sjellja,attitude | behavior | behaviour,1,1,1,behavior | behaviour | behaviors | behaviours | parenting,behavior | behaviour | behaviors | behaviours | parenting
+skema,schema | scheme | uninstall,14,14,14,sequences | schematic | diagrams | sequence | capping,sequences | schematic | diagrams | sequence | capping
+skenat,scenes,1,1,1,scenes | backdrops | scene | dioramas | visuals,scenes | backdrops | scene | dioramas | visuals
+skocez,scottish,1,1,1,scottish | irish | grenadian | guernsey | barbadian,scottish | irish | grenadian | guernsey | barbadian
+skoci,scotland,1,1,1,scotland | scone | leith | dunfermline | dundee,scotland | scone | leith | dunfermline | dundee
+skulpturë,sculpture,1,1,1,sculpture | sculptural | sculptures | sculpt | sculptured,sculpture | sculptural | sculptures | sculpt | sculptured
+sky,sky,5,5,1,talksport | bskyb | mediaset | viasat | sky,sky | talksport | bskyb | mediaset | viasat
+skype,skype,3,3,1,warez | pager | skype | hackers | phone,skype | warez | pager | hackers | phone
+sllavo,slav,1,1,1,slav | slavic | serbians | slavs | vlach,slav | slavic | serbians | slavs | vlach
+sllavët,slavs,1,1,1,slavs | ruthenians | magyars | rusyns | goths,slavs | ruthenians | magyars | rusyns | goths
+sllovene,slovene | slovenian,3,3,3,croatian | croat | slovene | serbo | slovak,croatian | croat | slovene | serbo | slovak
+slloveni,slovenia,2,2,2,croatia | slovenia | međimurje | zaprešić | lika,croatia | slovenia | međimurje | zaprešić | lika
+sllovenia,slovenia,2,2,2,croatia | slovenia | slovakia | montenegro | albania,croatia | slovenia | slovakia | montenegro | albania
+solomon,solomon,1,1,1,solomon | insularis | modestus | monachus | roderic,solomon | insularis | modestus | monachus | roderic
+somme,somme,187,187,1,cantal | pyrénées | côte | savoie | allier,somme | cantal | pyrénées | côte | savoie
+sony,sony,6,6,1,redline | hitachi | lantis | tec | telenet,sony | redline | hitachi | lantis | tec
+sovran,sovereign,1,1,1,sovereign | dominions | guarantor | sovereignty | sovereigns,sovereign | dominions | guarantor | sovereignty | sovereigns
+specialist,specialist,1,1,1,specialist | specialism | specializing | specialized | specialists,specialist | specialism | specializing | specialized | specialists
+specializuara,specialised | specialized,1,1,1,specialized | specialize | specialise | specialised | specializations,specialized | specialize | specialise | specialised | specializations
+specifik,specific,1,1,1,specific | tg | ctf | hrv | optimum,specific | tg | ctf | hrv | optimum
+spektatorë,spectators,1,1,1,spectators | crowds | crowd | audience | onlookers,spectators | crowds | crowd | audience | onlookers
+sql,sql,46,46,1,keyword | fallback | openssl | emacs | posix,sql | keyword | fallback | openssl | emacs
+ssl,ssl,1,1,1,ssl | ietf | spf | tcp | sip,ssl | ietf | spf | tcp | sip
+stacion,station,1,1,1,station | train | substation | trackside | sfm,station | train | substation | trackside | sfm
+stafa,stafa,2,2,1,qemal | stafa | frashëri | tiranë | skënderbeu,stafa | qemal | frashëri | tiranë | skënderbeu
+stafi,staff,1,1,1,staff | tec | interns | uniformed | butkus,staff | tec | interns | uniformed | butkus
+stambolli,istanbul,2,2,2,kadıköy | istanbul | edirne | taksim | üsküdar,kadıköy | istanbul | edirne | taksim | üsküdar
+standardeve,standards,1,1,1,standards | standard | standardization | compliant | standardized,standards | standard | standardization | compliant | standardized
+stanley,stanley,245,245,1,everett | curtis | braddock | ellingham | parker,stanley | everett | curtis | braddock | ellingham
+statistikave,statistics,1,1,1,statistics | statistic | statistical | inegi | statisticians,statistics | statistic | statistical | inegi | statisticians
+statistikore,statistical,1,1,1,statistical | statistic | statistics | statistique | tabulation,statistical | statistic | statistics | statistique | tabulation
+stefani,stefan | stephanie,1,1,2,stefan | krasinski | dobrev | lauria | apostol,stefani | stefan | krasinski | dobrev | lauria
+still,steele,1936,1936,1937,banke | gotcha | summery | style | hebden,banke | gotcha | summery | style | hebden
+strehim,accommodation | housing | refuge | shelter,1,1,1,shelter | refuge | accommodation | respite | lodging,shelter | refuge | accommodation | respite | lodging
+strehuar,sheltered,2,2,2,shelter | sheltered | sheltering | hid | hiding,shelter | sheltered | sheltering | hid | hiding
+strugë,struga,9,9,9,ohrid | skopje | shkodra | bitola | manastir,ohrid | skopje | shkodra | bitola | manastir
+strukture,structure,1,1,1,structure | structural | substructure | structured | structurally,structure | structural | substructure | structured | structurally
+strukturore,structural,1,1,1,structural | structure | structures | structuring | substructure,structural | structure | structures | structuring | substructure
+studenti,student,1,1,1,student | semester | ksu | undergrad | iam,student | semester | ksu | undergrad | iam
+studios,studios,2,2,1,studio | studios | soundstage | polygram | studiocanal,studios | studio | soundstage | polygram | studiocanal
+stupa,stupa,1,1,1,stupa | pagoda | stupas | pagodas | borobudur,stupa | pagoda | stupas | pagodas | borobudur
+stuttgart,stuttgart,1,1,1,stuttgart | frankfurt | saarbrücken | ulm | bielefeld,stuttgart | frankfurt | saarbrücken | ulm | bielefeld
+subpage,subpage,509,509,1,attr | atitle | recentchanges | addclass | args,subpage | attr | atitle | recentchanges | addclass
+substanca,substance | substances,1,1,1,substances | vitamins | sugars | substance | salts,substances | vitamins | sugars | substance | salts
+sugjerojnë,suggest,2,2,2,suggests | suggest | theorize | contemporaneous | hypothesize,suggests | suggest | theorize | contemporaneous | hypothesize
+sugjeron,suggests,1,1,1,suggests | theorizes | suggested | proposes | confirms,suggests | theorizes | suggested | proposes | confirms
+sugjeruar,suggested,1,1,1,suggested | surmised | speculated | suggesting | theorized,suggested | surmised | speculated | suggesting | theorized
+sul,sul,34,34,1,fara | gol | torna | piri | derna,sul | fara | gol | torna | piri
+sulejmani,solomon | sulaiman,2796,2796,2796,hilmi | zafer | orhan | mahmut | burak,hilmi | zafer | orhan | mahmut | burak
+sulmuesi,attacker | striker,1,1,1,attacker | equalizer | playmaker | offside | goalkeeper,attacker | equalizer | playmaker | offside | goalkeeper
+sulmuesit,assailants | attackers,2,2,2,attacker | attackers | robinho | intruders | falcao,attacker | attackers | robinho | intruders | falcao
+sundimtar,ruler,1,1,1,ruler | despot | usurper | vassal | nobleman,ruler | despot | usurper | vassal | nobleman
+sundimtari,ruler,2,2,2,despot | ruler | overlord | conqueror | vassal,despot | ruler | overlord | conqueror | vassal
+superkupa,supercup,1,1,1,supercup | supercopa | superliga | supercoppa | cup,supercup | supercopa | superliga | supercoppa | cup
+supozohet,assumed | presumed,5,5,5,inferred | undetermined | derived | unknown | assumed,inferred | undetermined | derived | unknown | assumed
+supreme,supreme,1,1,1,supreme | presiding | tribunal | subordinate | mercy,supreme | presiding | tribunal | subordinate | mercy
+synimet,intentions,9,9,9,ambitions | objectives | aspirations | priorities | agendas,ambitions | objectives | aspirations | priorities | agendas
+synonte,intended | targeted,82,82,82,aimed | avowed | advocated | subverted | endeavoured,aimed | avowed | advocated | subverted | endeavoured
+sánchez,sánchez,160,160,1,trejo | caballero | galván | arrieta | gamarra,sánchez | trejo | caballero | galván | arrieta
+tabelë,billboard | chart | table,1,1,1,table | tables | brackets | tab | rightmost,table | tables | brackets | tab | rightmost
+tahiri,tahir,5,5,5,ramazan | abri | ihsan | gani | tahir,ramazan | abri | ihsan | gani | tahir
+take,heels,8589,8589,8590,gogo | meow | desu | goto | yum,gogo | meow | desu | goto | yum
+takime,appointments | meetings,1,1,1,meetings | sessions | reunions | gatherings | conferences,meetings | sessions | reunions | gatherings | conferences
+takimet,appointments | dating | meetings,1,1,1,meetings | briefings | sessions | gatherings | conferences,meetings | briefings | sessions | gatherings | conferences
+taksa,tax | taxes | tributes,1,1,1,taxes | levied | tax | levies | taxed,taxes | levied | tax | levies | taxed
+tanimë,already,11,11,11,now | dustbin | benji | meantime | submission,now | dustbin | benji | meantime | submission
+tcp,tcp,1,1,1,tcp | ssl | scp | qos | vps,tcp | ssl | scp | qos | vps
+teatrore,theatrical,2,2,2,theater | theatrical | theatre | theatres | theaters,theater | theatrical | theatre | theatres | theaters
+ted,ted,5551,5551,1,duggan | thomason | reilly | glazer | weinstein,ted | duggan | thomason | reilly | glazer
+teknologjike,technological,1,1,1,technological | technologies | technology | technical | sdi,technological | technologies | technology | technical | sdi
+tektonike,tectonic,1,1,1,tectonic | erosional | magmatic | eruptive | crustal,tectonic | erosional | magmatic | eruptive | crustal
+teme,theme | topic,98,98,99,grundle | sandifer | basc | ent | wos,teme | grundle | sandifer | basc | ent
+tendencë,tendency,2,2,2,trend | tendency | strongly | gravitate | undercurrent,trend | tendency | strongly | gravitate | undercurrent
+tenerife,tenerife,12,12,1,baleares | pinos | canarias | corozal | melilla,tenerife | baleares | pinos | canarias | corozal
+tenton,tends,363,363,363,pushes | deflects | propels | captures | instantly,pushes | deflects | propels | captures | instantly
+teologjike,theological,1,1,1,theological | christological | scholasticism | patristic | theology,theological | christological | scholasticism | patristic | theology
+tepërt,excess | redundant,370,370,370,smother | straining | lowers | smothering | lessens,smother | straining | lowers | smothering | lessens
+teqe,tekke,8,8,8,caravanserai | bektashi | dargah | waqf | hamam,caravanserai | bektashi | dargah | waqf | hamam
+tetori,october,157,157,157,akureyri | year | month | vef | konan,akureyri | year | month | vef | konan
+thata,dried | dry,5,5,5,drier | arabica | wetter | warmer | dry,drier | arabica | wetter | warmer | dry
+thellësia,depth,2,2,2,depths | depth | deepest | breadth | narrowness,depths | depth | deepest | breadth | narrowness
+themel,foundation,9,9,9,foundations | cornerstones | cornerstone | founders | groundwork,foundations | cornerstones | cornerstone | founders | groundwork
+theodor,theodor,58,58,1,nicolaus | theodore | paulus | georgius | burchard,theodor | nicolaus | theodore | paulus | georgius
+thjeshte,simple,1,1,1,simple | shorthand | simply | ordinary | fancy,simple | shorthand | simply | ordinary | fancy
+thot,says,1,1,1,says | wot | gud | cheri | thang,says | wot | gud | cheri | thang
+thërret,calls,39,39,39,instructs | quits | blesses | expels | gathers,instructs | quits | blesses | expels | gathers
+tibet,tibet,42,42,1,dadu | tien | thimphu | guizhou | qinghai,tibet | dadu | tien | thimphu | guizhou
+ticino,ticino,1,1,1,ticino | lecco | sondrio | graubünden | lepontine,ticino | lecco | sondrio | graubünden | lepontine
+tipe,types,1,1,1,types | ones | shapes | sizes | subtypes,types | ones | shapes | sizes | subtypes
+titlestyle,titlestyle,28,28,1,#} | titlebackground | lightsteelblue | belowstyle | colspan,titlestyle | #} | titlebackground | lightsteelblue | belowstyle
+tobi,tobi | toby,2519,2519,1,tomoki | tsuna | imagin | aoba | ryuji,tobi | tomoki | tsuna | imagin | aoba
+token,token,20645,20645,1,earthlings | land | asgard | wastelands | hell,token | earthlings | land | asgard | wastelands
+toledo,toledo,9,9,1,ronda | aragón | baeza | antequera | frontera,toledo | ronda | aragón | baeza | antequera
+tonumber,tonumber,1,1,1,tonumber | concat | nil | parms | tostring,tonumber | concat | nil | parms | tostring
+tostring,tostring,1,1,1,tostring | concat | ustring | %s | num,tostring | concat | ustring | %s | num
+tottenham,tottenham,1,1,1,tottenham | guiseley | fulham | whitecaps | jermain,tottenham | guiseley | fulham | whitecaps | jermain
+tower,tower,100,100,1,nene | himeji | pictured | canmore | stn,tower | nene | himeji | pictured | canmore
+tragjike,tragic,1,1,1,tragic | fateful | horrific | nightmarish | poignant,tragic | fateful | horrific | nightmarish | poignant
+trajtim,treatment,1,1,1,treatment | treating | regimen | treat | patient,treatment | treating | regimen | treat | patient
+trajtohen,treated,2,2,2,treat | treated | treats | recur | dealt,treat | treated | treats | recur | dealt
+trajtohet,treated,1,1,1,treated | treats | treat | treating | dealt,treated | treats | treat | treating | dealt
+traktat,treaty,2,2,2,treaties | treaty | pact | casus | preamble,treaties | treaty | pact | casus | preamble
+transferohet,transferred,1,1,1,transferred | transfer | transferring | loaned | loan,transferred | transfer | transferring | loaned | loan
+transferuar,transferred,1,1,1,transferred | loaned | transfer | transferring | transfered,transferred | loaned | transfer | transferring | transfered
+transmetim,broadcast | broadcasting | transmission,7,7,7,transmitted | transmitting | transmit | transmits | retransmission,transmitted | transmitting | transmit | transmits | retransmission
+transmetimi,broadcast | broadcasting | transmission,3,3,3,retransmission | transmitting | transmission | transmitted | transmissions,retransmission | transmitting | transmission | transmitted | transmissions
+trashëgiminë,inheritance,7,7,7,legacy | heritage | heritages | patrimony | legacies,legacy | heritage | heritages | patrimony | legacies
+trazirave,riot,31,31,31,unrest | riots | turmoil | aftermath | upheaval,unrest | riots | turmoil | aftermath | upheaval
+tregim,story | tale,1,1,1,tale | narrative | story | retelling | epic,tale | narrative | story | retelling | epic
+tregjet,markets,1,1,1,markets | marketplaces | merchandise | fairs | apac,markets | marketplaces | merchandise | fairs | apac
+treguan,indicated | showed,1,1,1,showed | concluded | reports | testified | reported,showed | concluded | reports | testified | reported
+trembëdhjetë,thirteen,5,5,5,forty | thirty | eighty | twenty | thirteen,forty | thirty | eighty | twenty | thirteen
+treve,trinity,55224,55224,55224,eke | boli | emer | mahala | gond,eke | boli | emer | mahala | gond
+trimat,braves,9442,9442,9442,frontiersmen | brave | ogres | countrymen | bravest,frontiersmen | brave | ogres | countrymen | bravest
+trimi,brave | bravest,1,1,1,brave | warrior | bravest | ferryman | gallant,brave | warrior | bravest | ferryman | gallant
+tropikale,tropical,3,3,3,subtropical | tropics | tropical | temperate | climates,subtropical | tropics | tropical | temperate | climates
+tru,brain | brains,1,1,1,brain | viscera | nervous | nerves | surgically,brain | viscera | nervous | nerves | surgically
+truri,brain,1,1,1,brain | cerebellum | neural | neuron | brains,brain | cerebellum | neural | neuron | brains
+tyne,tyne,23785,23785,1,ponca | butts | niggers | okie | cheek,tyne | ponca | butts | niggers | okie
+tërheqjen,withdrawal,1,1,1,withdrawal | withdrawing | halting | deserting | canceling,withdrawal | withdrawing | halting | deserting | canceling
+tërhiqet,retire | withdraw,40,40,40,pull | pulling | spins | disengage | pushes,pull | pulling | spins | disengage | pushes
+tërësinë,entirety,93,93,93,uniqueness | connectedness | indivisible | materiality | underlying,uniqueness | connectedness | indivisible | materiality | underlying
+uashington,washington,1,1,1,washington | roosevelt | centralia | thurmond | bowdoin,washington | roosevelt | centralia | thurmond | bowdoin
+udha,road,16,16,16,tarka | spiti | ili | bazar | boda,tarka | spiti | ili | bazar | boda
+udhëtoi,traveled | travelled,1,1,1,travelled | traveled | journeyed | traveling | travelling,travelled | traveled | journeyed | traveling | travelling
+udhëtuar,traveled | travelled,1,1,1,travelled | traveled | travelling | traveling | navigated,travelled | traveled | travelling | traveling | navigated
+uje,water,1,1,1,water | boil | drinking | stinking | quench,water | boil | drinking | stinking | quench
+ulliri,olive | olives,1,1,1,olives | olive | copra | pomegranate | cucumber,olives | olive | copra | pomegranate | cucumber
+unaza,ring | rings,1,1,1,rings | prismatic | bead | twisted | ring,rings | prismatic | bead | twisted | ring
+unioni,union,4,4,4,societe | defunct | federation | union | wosm,societe | defunct | federation | union | wosm
+universiteteve,universities,1,1,1,universities | colleges | faculties | workplaces | campuses,universities | colleges | faculties | workplaces | campuses
+unter,unter,1,1,1,unter | dieser | ihr | diese | schwarze,unter | dieser | ihr | diese | schwarze
+urime,congrats | congratulations,4,4,4,"thanks, | greetings | welcome | congratulations | holidays","thanks, | greetings | welcome | congratulations | holidays"
+urtë,wise,145,145,145,wisest | dutiful | impolite | lazy | mouthed,wisest | dutiful | impolite | lazy | mouthed
+ushqyer,fed | feed | feeding,18,18,18,nourished | nourishing | sustenance | nourish | starved,nourished | nourishing | sustenance | nourish | starved
+ushtarakë,military,2,2,2,militaries | military | officers | sergeants | ncos,militaries | military | officers | sergeants | ncos
+ustring,ustring,3,3,1,tostring | concat | ustring | %s | args,ustring | tostring | concat | %s | args
+vaji,oil,5,5,5,aphrodisiac | myrrh | padi | lemons | oil,aphrodisiac | myrrh | padi | lemons | oil
+vale,vale | wave,4,4,4,candela | stokes | elisa | wave | waves,candela | stokes | elisa | wave | waves
+valea,valea,27,27,1,aldea | langa | gorj | aran | dolj,valea | aldea | langa | gorj | aran
+valid,walid,826,826,827,ansi | hashed | iid | baf | baz,valid | ansi | hashed | iid | baf
+valley,valley,13591,13591,1,aiken | kendal | belmore | newport | shanklin,valley | aiken | kendal | belmore | newport
+vallès,vallès,9,9,1,baixa | empordà | terrassa | girona | vall,vallès | baixa | empordà | terrassa | girona
+varen,hinge,7319,7319,7319,variables | depend | variable | nodes | copes,variables | depend | variable | nodes | copes
+varreza,cemeteries | cemetery | graveyard | graveyards,1,1,1,graveyards | graves | burial | tombs | tombstones,graveyards | graves | burial | tombs | tombstones
+varrosur,buried,1,1,1,buried | cremated | reburied | exhumed | reinterred,buried | cremated | reburied | exhumed | reinterred
+vazhdimësi,continuity,3,3,3,continuation | continuing | continuity | continuations | continual,continuation | continuing | continuity | continuations | continual
+vdiqën,died,1,1,1,died | gassed | perished | grieved | maimed,died | gassed | perished | grieved | maimed
+vega,vega,69,69,1,roto | villalba | aldea | espada | rueda,vega | roto | villalba | aldea | espada
+vegël,gadget | tool,2,2,2,manipulator | tool | capstan | scissors | handy,manipulator | tool | capstan | scissors | handy
+vendime,decisions | verdicts,1,1,1,decisions | rulings | judgments | deliberations | judgements,decisions | rulings | judgments | deliberations | judgements
+vendimtar,crucial | decisive,1,1,1,decisive | crucial | pivotal | undisputed | ultimate,decisive | crucial | pivotal | undisputed | ultimate
+vendosë,deploy,110,110,110,decide | reevaluate | consult | set | finalize,decide | reevaluate | consult | set | finalize
+venecia,venice,1,1,1,venice | piombino | castello | amalfi | gaeta,venice | piombino | castello | amalfi | gaeta
+veprimtaritë,activities,1,1,1,activities | endeavors | pursuits | activity | involvements,activities | endeavors | pursuits | activity | involvements
+veproi,acted,1,1,1,acted | sipe | umkhonto | functioned | quarreled,acted | sipe | umkhonto | functioned | quarreled
+verbër,blind,2,2,2,frailty | blind | blemish | colorblind | deceiver,frailty | blind | blemish | colorblind | deceiver
+vere,summer | wine,1,1,2,summer | midsummer | winter | brunch | daylight,vere | summer | midsummer | winter | brunch
+versionet,versions,1,1,1,versions | version | variants | versioning | originals,versions | version | variants | versioning | originals
+veshin,wear,10,10,10,gloves | haircuts | haircut | clothes | pads,gloves | haircuts | haircut | clothes | pads
+veshja,attire | dress | outfit,1,1,1,attire | clothing | dress | dresses | outfits,attire | clothing | dress | dresses | outfits
+vetmuar,lonely,1,1,1,lonely | unloved | desolate | upstanding | wayward,lonely | unloved | desolate | upstanding | wayward
+vetvetes,themselves,3432,3432,3432,oneself | ourselves | yourself | thyself | carnal,oneself | ourselves | yourself | thyself | carnal
+vetëdijshëm,aware | conscious,1,1,1,conscious | enlightened | subconscious | attuned | aware,conscious | enlightened | subconscious | attuned | aware
+veçmas,separately,379,379,379,kratos | daemons | muses | denizens | mortals,kratos | daemons | muses | denizens | mortals
+vida,vida,4,4,1,aventura | cala | caracol | vida | tres,vida | aventura | cala | caracol | tres
+vietnami,vietnam,1,1,1,vietnam | indochina | viet | laos | cambodia,vietnam | indochina | viet | laos | cambodia
+viktimat,victims,1,1,1,victims | perpetrators | victim | killers | survivors,victims | perpetrators | victim | killers | survivors
+vilaine,vilaine,23,23,1,garonne | tarn | creuse | allier | morbihan,vilaine | garonne | tarn | creuse | allier
+vilajeti,vilayet,3,3,3,sanjak | eyalet | vilayet | kaza | rumelia,sanjak | eyalet | vilayet | kaza | rumelia
+vini,vinnie,4504,4504,4504,brainstorm | noto | rava | fido | pare,vini | brainstorm | noto | rava | fido
+violinë,violin,2,2,2,piano | violin | sitar | xylophone | accordion,piano | violin | sitar | xylophone | accordion
+virusi,virus,1,1,1,virus | infected | infect | viruses | infects,virus | infected | infect | viruses | infects
+vishnu,vishnu,3,3,1,varaha | linga | vishnu | ravana | bhima,vishnu | varaha | linga | ravana | bhima
+vitamina,vitamin | vitamins,1,1,1,vitamin | allergens | lactate | niacin | antioxidants,vitamin | allergens | lactate | niacin | antioxidants
+vizita,visit | visits,1,1,1,visit | visits | visited | vacations | visiting,visit | visits | visited | vacations | visiting
+vizitorët,visitors,1,1,1,visitors | tourists | backpackers | vacationers | goers,visitors | tourists | backpackers | vacationers | goers
+vizitë,visit,1,1,1,visit | visits | visited | vacation | visiting,visit | visits | visited | vacation | visiting
+vjetori,anniversary,3,3,3,annual | yearly | anniversary | annually | fortieth,annual | yearly | anniversary | annually | fortieth
+vlefshëm,valid,1,1,1,valid | worthy | invalid | valuable | useful,valid | worthy | invalid | valuable | useful
+vlerësime,assessments | ratings,3,3,3,appraisals | appraisal | assessments | evaluations | acknowledgements,appraisals | appraisal | assessments | evaluations | acknowledgements
+vom,vom,26,26,1,nichts | fünf | leben | dem | geburtstag,vom | nichts | fünf | leben | dem
+votimi,voting,2,2,2,vote | voting | contesting | votes | voter,vote | voting | contesting | votes | voter
+votuar,voted,2,2,2,polled | voted | votes | vote | voters,polled | voted | votes | vote | voters
+vreshta,vineyards,17,17,17,fallow | arable | olives | orchards | coppice,fallow | arable | olives | orchards | coppice
+vrimë,hole,1,1,1,hole | slit | holes | slits | trapdoor,hole | slit | holes | slits | trapdoor
+vuajtur,suffered,175,175,175,tormented | endured | repressed | sickened | persecuted,tormented | endured | repressed | sickened | persecuted
+vëmendjes,spotlight,42,42,42,attention | attentional | refocus | focus | salience,attention | attentional | refocus | focus | salience
+vërejtur,noticed,2,2,2,observed | noticed | surmised | detected | prescient,observed | noticed | surmised | detected | prescient
+vështirësitë,difficulties | hardships,1,1,1,difficulties | difficulty | obstacles | vagaries | rigors,difficulties | difficulty | obstacles | vagaries | rigors
+warren,warren,161,161,1,keene | mckean | averill | bartley | woodford,warren | keene | mckean | averill | bartley
+wikipedian,wikipedian,4,4,1,wiki | wikipeida | citizendium | wikipedian | wikipedia,wikipedian | wiki | wikipeida | citizendium | wikipedia
+wild,wild,11625,11625,1,collie | murphys | childs | westenra | hart,wild | collie | murphys | childs | westenra
+willy,willy,97,97,1,willi | speer | brandt | wille | voigt,willy | willi | speer | brandt | wille
+xhamitë,mosques,1,1,1,mosques | mosque | minarets | masjid | bazaars,mosques | mosque | minarets | masjid | bazaars
+xhiruar,shoot,1447,1447,1447,filmed | screened | directed | theatrically | colorized,filmed | screened | directed | theatrically | colorized
+x}},x}},217,217,1,em}} | image_width | }/} | imagesize | barincrement,x}} | em}} | image_width | }/} | imagesize
+yang,yang,4,4,1,saeng | taiji | rong | yang | khong,yang | saeng | taiji | rong | khong
+yusuf,yusuf,43,43,1,qara | ghalib | umaru | mullah | baki,yusuf | qara | ghalib | umaru | mullah
+zagrebit,zagreb,1,1,1,zagreb | kragujevac | ljubljana | osijek | maribor,zagreb | kragujevac | ljubljana | osijek | maribor
+zana,fairy | zana,882,882,1,padi | vivi | kaja | sveta | vani,zana | padi | vivi | kaja | sveta
+zanetti,zanetti,168,168,1,maradona | kaká | floro | balotelli | ronaldinho,zanetti | maradona | kaká | floro | balotelli
+zbatim,implementation,1,1,1,implementation | implement | implementing | fft | simplification,implementation | implement | implementing | fft | simplification
+zbatohet,applies | implemented,3,3,3,implement | apply | implemented | impose | behave,implement | apply | implemented | impose | behave
+zbret,descends,1,1,1,descends | ascends | descend | drowns | plunges,descends | ascends | descend | drowns | plunges
+zbriti,descended | landed,1,1,1,landed | leaped | wept | roared | ascended,landed | leaped | wept | roared | ascended
+zeusi,zeus,1,1,1,zeus | hephaestus | heracles | cronus | diomedes,zeus | hephaestus | heracles | cronus | diomedes
+zgjerim,enhancement | expansion,1,1,1,expansion | enlargement | extension | expanding | expansions,expansion | enlargement | extension | expanding | expansions
+zgjerohet,expand,3,3,3,expands | broadens | expand | expander | expanding,expands | broadens | expand | expander | expanding
+zgjidhen,solved,5,5,5,solve | solvers | choose | vacancies | solved,solve | solvers | choose | vacancies | solved
+zhduket,disappear | disappearing | disappears,1,1,1,disappear | disappears | eons | vanishes | vanish,disappear | disappears | eons | vanishes | vanish
+zhvendosur,displaced | shifted,10,10,10,placed | relocated | shunted | moved | ns,placed | relocated | shunted | moved | ns
+zhveshur,naked,260,260,260,clothed | ploughed | stripped | soiled | encumbered,clothed | ploughed | stripped | soiled | encumbered
+zhvillime,developments,1,1,1,developments | development | innovations | advancements | breakthroughs,developments | development | innovations | advancements | breakthroughs
+zhytur,dipped,874,874,874,filled | sucked | absorbing | absorbed | washed,filled | sucked | absorbing | absorbed | washed
+zulu,zulu,2,2,1,kediri | zulu | númenor | gondor | lunda,zulu | kediri | númenor | gondor | lunda
+zvogëluar,diminished | diminishing | reduced,3,3,3,decreased | decreasing | reduced | increasing | increased,decreased | decreasing | reduced | increasing | increased
+zyrat,offices,1,1,1,offices | staffs | bureaus | mailboxes | office,offices | staffs | bureaus | mailboxes | office
+zyrtarë,officials,3,3,3,official | unofficial | officials | offical | takers,official | unofficial | officials | offical | takers
+zëra,speculation | voices,3,3,3,timbres | sounds | voices | octaves | strings,timbres | sounds | voices | octaves | strings
+zëvëndësues,replacement,250,250,250,willian | substitute | allsopp | graafschap | portimonense,willian | substitute | allsopp | graafschap | portimonense
+çati,roof,14,14,14,veranda | outhouse | fireplace | slab | railing,veranda | outhouse | fireplace | slab | railing
+çela,cela,107,107,107,mili | meno | aika | vala | kismet,mili | meno | aika | vala | kismet
+çeliku,steel,11,11,11,fibreglass | mica | nano | rebar | bakelite,fibreglass | mica | nano | rebar | bakelite
+çelësi,key,311,311,311,identifier | token | sender | ciphertext | cryptographic,identifier | token | sender | ciphertext | cryptographic
+çerek,quarter,1,1,1,quarter | losers | round | huybrechts | qualifiers,quarter | losers | round | huybrechts | qualifiers
+çift,couple | pair,1,1,1,pair | pairs | wedge | yz | swinger,pair | pairs | wedge | yz | swinger
+çifti,couple | pair,2,2,2,surrogate | pair | kostka | tuxedo | dinah,surrogate | pair | kostka | tuxedo | dinah
+çlirim,liberating | liberation | redemption,1,1,1,liberation | liberating | fatherland | mukti | liberate,liberation | liberating | fatherland | mukti | liberate
+çliruar,liberate | liberated,1,1,1,liberated | liberate | pacified | liberating | retaken,liberated | liberate | pacified | liberating | retaken
+çojë,lead,1,1,1,lead | gid | diminish | spawn | worf,lead | gid | diminish | spawn | worf
+étienne,étienne,14,14,1,romain | auxerre | lyonnais | nîmes | cholet,étienne | romain | auxerre | lyonnais | nîmes

@@ -1,4 +1,4 @@
-"""Regenerate the two report figures from the recorded experiment results."""
+"""Regenerate the report figures from the recorded experiment results."""
 
 import json
 from pathlib import Path
@@ -38,6 +38,27 @@ def main() -> None:
     axis.grid(axis="x", alpha=0.2)
     figure.savefig(figures / "paired_gains.png", dpi=300)
     plt.close(figure)
+
+    improvement_path = results / "improvement_comparison.json"
+    if improvement_path.is_file():
+        improvement = json.loads(improvement_path.read_text())
+        before = improvement["final_test"]["baseline_rcsls_csls"]
+        after = improvement["final_test"]["selected"]
+        figure, axis = plt.subplots(figsize=(3.55, 2.1), layout="constrained")
+        positions = [0, 1, 2]
+        for offset, row, label, color in (
+            (-0.18, before, "RCSLS + CSLS", "#526b7a"),
+            (0.18, after, "Selected spelling bonus", "#26715c"),
+        ):
+            bars = axis.bar([x + offset for x in positions],
+                            [100 * row[k] for k in ("precision_at_1", "precision_at_5", "mean_reciprocal_rank")],
+                            width=0.34, label=label, color=color)
+            axis.bar_label(bars, fmt="%.1f", fontsize=7, padding=2)
+        axis.set(xticks=positions, xticklabels=["Hit@1", "Hit@5", "MRR"],
+                 ylabel="Score (%)", ylim=(0, 103))
+        axis.legend(loc="upper left", fontsize=6.5, frameon=False)
+        figure.savefig(figures / "improvement_comparison.png", dpi=300)
+        plt.close(figure)
 
     study = json.loads((results / "training_size_comparison.json").read_text())
     figure, axis = plt.subplots(figsize=(3.55, 2.3), layout="constrained")

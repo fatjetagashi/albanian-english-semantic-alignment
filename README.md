@@ -1,153 +1,107 @@
 # Cross-Lingual Word Embeddings for Albanian-English Semantic Alignment
 
-This repository contains an academic Natural Language Processing project that
-aligns independently trained Albanian and English word embeddings. It compares
-a supervised orthogonal Procrustes baseline with a supervised RCSLS mapping and
-uses CSLS to retrieve English translations.
+*Përputhja semantike e përfaqësimeve vektoriale të fjalëve shqip-anglisht*
 
-## Academic context
+Ky projekt akademik i përpunimit të gjuhës natyrore shqyrton përputhjen e vektorëve të fjalëve në shqip dhe anglisht, të trajnuar veçmas. Krahasohet metoda bazë e mbikëqyrur Orthogonal Procrustes me hartëzimin e mbikëqyrur RCSLS, ndërsa për gjetjen e përkthimeve në anglisht përdoret CSLS.
 
-| Field | Details |
+## Të dhënat akademike
+
+| Fusha | Të dhënat |
 |---|---|
-| University | University of Prishtina "Hasan Prishtina" |
-| Faculty | Faculty of Electrical and Computer Engineering |
-| Study program | Computer and Software Engineering |
-| Study level | Master, Semester III |
-| Course | Natural Language Processing (NLP), academic year 2026/27 |
-| Instructor | Prof. Asst. Dr. Mërgim H. Hoti, MSc. Blend Berisha |
-| Student contributors | Diellza Pervetica, Fatjeta Gashi |
-| Project topic | Cross-Lingual Word Embeddings for Albanian-English Semantic Alignment |
+| Universiteti | University of Prishtina "Hasan Prishtina" |
+| Fakulteti | Faculty of Electrical and Computer Engineering |
+| Programi | Computer and Software Engineering |
+| Niveli i studimeve | Master, Semestri III |
+| Lënda | Natural Language Processing (NLP), viti akademik 2026/27 |
+| Mësimdhënësit | Prof. Asst. Dr. Mërgim H. Hoti, MSc. Blend Berisha |
+| Studentët kontribues | Diellza Pervetica, Fatjeta Gashi |
+| Tema e projektit | Cross-Lingual Word Embeddings for Albanian-English Semantic Alignment |
 
-## Project objective
+## Qëllimi i projektit
 
-The project studies bilingual lexicon induction: given a word in Albanian, find
-its English translation by mapping independently trained monolingual word
-embeddings into a shared space. The experiment compares a supervised
-orthogonal Procrustes baseline with RCSLS, and compares cosine retrieval with
-Cross-domain Similarity Local Scaling (CSLS).
+Projekti trajton induksionin e leksikut dygjuhësh: duke pasur një fjalë shqipe si hyrje, synohet të gjendet përkthimi i saj në anglisht duke i vendosur në një hapësirë të përbashkët vektorët e fjalëve të trajnuar veçmas për secilën gjuhë. Eksperimenti krahason metodën bazë Orthogonal Procrustes me RCSLS, si dhe kërkimin me kosinus me Cross-domain Similarity Local Scaling (CSLS).
 
-The central question is whether RCSLS training and CSLS retrieval improve
-Albanian-to-English word retrieval over the Procrustes baseline when both
-methods use the same pretrained fastText vectors and held-out MUSE queries.
+Pyetja kryesore është nëse trajnimi me RCSLS dhe kërkimi me CSLS e përmirësojnë gjetjen e përkthimeve shqip-anglisht, krahasuar me Procrustes, kur të dy metodat përdorin të njëjtët vektorë fastText dhe të njëjtat pyetje testimi nga MUSE.
 
-## Main result
+## Rezultati kryesor
 
-RCSLS with CSLS retrieval was selected by validation MRR before final test
-evaluation. It was trained with 6,838 in-vocabulary Albanian-English pairs and
-evaluated on 1,468 unseen Albanian queries against all 99,982 retained English
-candidates.
+RCSLS me kërkim CSLS u përzgjodh sipas MRR-së në validim, përpara vlerësimit përfundimtar në test. Modeli u trajnua me 6,838 çifte shqip-anglisht që kishin vektorë dhe u vlerësua me 1,468 fjalë burimore shqipe të papara gjatë trajnimit, kundrejt 99,982 fjalëve angleze.
 
-| Test method | Precision@1 | Precision@5 | MRR |
+| Metoda në test | P@1 | P@5 | MRR |
 |---|---:|---:|---:|
-| Procrustes + cosine | 38.15% | 59.95% | 48.26% |
+| Procrustes + kosinus | 38.15% | 59.95% | 48.26% |
 | Procrustes + CSLS | 41.62% | 63.83% | 52.20% |
 | **RCSLS + CSLS** | **44.28%** | **64.44%** | **53.58%** |
 
-The RCSLS training neighborhoods use the first 10,000 frequency-ordered vectors
-in each language; final retrieval still searches the full retained English
-vocabulary. Full results, validation comparisons, and limitations are in
-[docs/results.md](docs/results.md).
+P@1 mat përqindjen e pyetjeve për të cilat një përkthim i vlefshëm renditet i pari; P@5 mat nëse një përkthim i tillë gjendet ndër pesë rezultatet e para. MRR (renditja mesatare reciproke) e merr parasysh pozitën e përkthimit të parë të vlefshëm në listë.
 
-The paired P@1 gain is 2.66 percentage points, with a 95% query-bootstrap
-interval of 1.02–4.22 points. Counting excluded queries as misses gives 43.33%
-P@1 on the original 1,500 test words.
+Gjatë trajnimit të RCSLS përdoren grupet e fqinjësisë me 10,000 vektorët e parë të renditur sipas frekuencës për secilën gjuhë. Gjatë vlerësimit përfundimtar, kërkimi bëhet në të gjithë fjalorin e ruajtur të anglishtes. Rezultatet e plota, krahasimet në validim dhe kufizimet përshkruhen te [docs/results.md](docs/results.md).
 
-On paired test queries, MRR increases by 1.38 points [0.35, 2.40]. The P@5
-gain is 0.61 points [-0.68, 1.91]; this interval includes zero, so the test
-sample does not show a clear P@5 improvement. These intervals compare the
-methods on the same test queries; they do not measure performance on every
-Albanian word.
+Përmirësimi i çiftuar në P@1 është 2.66 pikë përqindjeje, me interval 95% të bootstrap-it sipas pyetjeve prej 1.02 deri në 4.22 pikë. Nëse pyetjet e përjashtuara llogariten si gabime, P@1 është 43.33% për të gjitha 1,500 fjalët origjinale të testimit.
 
-## Evaluation design
+Për pyetjet e njëjta të testimit, MRR rritet me 1.38 pikë [0.35, 2.40]. Përmirësimi në P@5 është 0.61 pikë [-0.68, 1.91]; intervali përfshin zero, prandaj kampioni i testimit nuk tregon përmirësim të qartë në P@5. Këto intervale krahasojnë metodat në të njëjtat pyetje testimi dhe nuk e matin performancën për çdo fjalë shqipe.
 
-The MUSE training dictionary is split by Albanian source word: 80% is used to
-fit each validation candidate and 20% is held out for model selection. This
-produces 5,476 validation training pairs and 987 validation queries. The final
-RCSLS configuration is selected by validation MRR, then retrained on all 6,838
-retained training pairs. The official test split is used for the final
-comparison of the selected system and baselines.
+## Projektimi i vlerësimit
 
-| Choice | Setting |
+Fjalori i trajnimit MUSE ndahet sipas fjalës burimore shqipe: 80% përdoret për të trajnuar secilin kandidat të validimit, ndërsa 20% mbahet veç për përzgjedhjen e modelit. Kjo jep 5,476 çifte trajnimi dhe 987 pyetje validimi. Konfigurimi përfundimtar i RCSLS zgjidhet sipas MRR-së në validim dhe më pas ritrajnohet me të gjitha 6,838 çiftet e ruajtura. Ndarja zyrtare e testimit përdoret për krahasimin përfundimtar të modelit të përzgjedhur me metodat bazë.
+
+| Parametri | Vlera |
 |---|---|
-| Random seed | 42 |
-| Validation split | 20%, grouped by Albanian source word |
-| RCSLS learning rates checked | 1, 10, 25, 50 |
-| RCSLS checkpoints checked | 10 and 20 iterations |
-| Selected RCSLS setting | learning rate 25, 10 iterations |
-| RCSLS training neighborhood | 10,000 frequency-ordered vectors per language |
-| Final retrieval | CSLS with 10 neighbors over 99,982 English candidates |
+| Fara e rastësisë | 42 |
+| Ndarja e validimit | 20%, e grupuar sipas fjalës burimore shqipe |
+| Normat e të nxënit të provuara për RCSLS | 1, 10, 25, 50 |
+| Iteracionet e kontrolluara për RCSLS | 10 dhe 20 |
+| Konfigurimi i përzgjedhur për RCSLS | Norma e të nxënit 25, 10 iteracione |
+| Grupi i fqinjësisë në trajnimin RCSLS | 10,000 vektorë të renditur sipas frekuencës për gjuhë |
+| Kërkimi përfundimtar | CSLS me 10 fqinjë, mbi 99,982 kandidatë në anglisht |
 
-The selection and test counts, candidate settings, and bootstrap results are
-recorded in [results/rcsls_comparison.json](results/rcsls_comparison.json).
-Per-query rankings used for the paired comparison are in
-[results/rcsls_comparison_queries.csv](results/rcsls_comparison_queries.csv).
+Numri i shembujve në përzgjedhje dhe test, parametrat e kandidatëve dhe rezultatet e bootstrap-it gjenden te [results/rcsls_comparison.json](results/rcsls_comparison.json). Renditjet për secilën pyetje, të përdorura në krahasimin e çiftuar, gjenden te [results/rcsls_comparison_queries.csv](results/rcsls_comparison_queries.csv).
 
-## Final report
+## Raporti përfundimtar
 
-The IEEE report is available in editable Word and PDF forms:
+Raporti IEEE është i disponueshëm në format Word të redaktueshëm dhe në PDF:
 
-- [IEEE-style report (PDF)](docs/report/Cross_Lingual_Embeddings_Albanian_English_IEEE.pdf)
-- [Editable Word source (DOCX)](docs/report/Cross_Lingual_Embeddings_Albanian_English_IEEE.docx)
+- [Raporti në stilin IEEE (PDF)](docs/report/Cross_Lingual_Embeddings_Albanian_English_IEEE.pdf)
+- [Skedari Word i redaktueshëm (DOCX)](docs/report/Cross_Lingual_Embeddings_Albanian_English_IEEE.docx)
 
-The A4 report uses a two-column IEEE layout and includes 25 references. The
-Word copy is the editable source; the PDF is the final export.
+Raporti A4 përdor format me dy kolona të stilit IEEE dhe përmban 25 referenca. Word-i është versioni burimor për redaktim, ndërsa PDF-ja është versioni i eksportuar përfundimtar.
 
-## Dataset
+## Të dhënat
 
-The project uses official frequency-ordered fastText Wikipedia vectors and the
-official MUSE Albanian-English train/test dictionaries.
+Projekti përdor vektorët zyrtarë fastText të Wikipedia-s, të renditur sipas frekuencës, si dhe fjalorët zyrtarë të trajnimit dhe testimit MUSE për çiftin shqip-anglisht.
 
-| Resource | Objects used | Attributes per object | Local size | Source |
+| Burimi | Objektet e përdorura | Atributet për objekt | Madhësia lokale | Burimi |
 |---|---:|---:|---:|---|
-| Albanian fastText subset | 100,000 raw rows; 99,863 normalized tokens | token + 300 vector values | 262,007,573 bytes | [fastText `wiki.sq.vec`](https://dl.fbaipublicfiles.com/fasttext/vectors-wiki/wiki.sq.vec) |
-| English fastText subset | 100,000 raw rows; 99,982 normalized tokens | token + 300 vector values | 261,485,723 bytes | [fastText `wiki.en.vec`](https://dl.fbaipublicfiles.com/fasttext/vectors-wiki/wiki.en.vec) |
-| MUSE training dictionary | 6,944 unique pairs; 6,838 retained | Albanian token + English token | 106,946 bytes | [MUSE train split](https://dl.fbaipublicfiles.com/arrival/dictionaries/sq-en.0-5000.txt) |
-| MUSE test dictionary | 1,931 unique pairs; 1,890 retained | Albanian token + English token | 31,420 bytes | [MUSE test split](https://dl.fbaipublicfiles.com/arrival/dictionaries/sq-en.5000-6500.txt) |
+| Nën-bashkësia fastText në shqip | 100,000 rreshta bruto; 99,863 fjalë pas normalizimit | fjala + 300 vlera vektoriale | 262,007,573 bajtë | [fastText `wiki.sq.vec`](https://dl.fbaipublicfiles.com/fasttext/vectors-wiki/wiki.sq.vec) |
+| Nën-bashkësia fastText në anglisht | 100,000 rreshta bruto; 99,982 fjalë pas normalizimit | fjala + 300 vlera vektoriale | 261,485,723 bajtë | [fastText `wiki.en.vec`](https://dl.fbaipublicfiles.com/fasttext/vectors-wiki/wiki.en.vec) |
+| Fjalori i trajnimit MUSE | 6,944 çifte unike; 6,838 të ruajtura | fjalë shqipe + fjalë angleze | 106,946 bajtë | [Ndarja e trajnimit MUSE](https://dl.fbaipublicfiles.com/arrival/dictionaries/sq-en.0-5000.txt) |
+| Fjalori i testimit MUSE | 1,931 çifte unike; 1,890 të ruajtura | fjalë shqipe + fjalë angleze | 31,420 bajtë | [Ndarja e testimit MUSE](https://dl.fbaipublicfiles.com/arrival/dictionaries/sq-en.5000-6500.txt) |
 
-The filenames `0-5000` and `5000-6500` refer to source-word frequency bands,
-not literal row counts. Multiple English translations may exist for one
-Albanian word. After grouping them, the test split contains 1,468 retained
-source queries. Exact train/test pair overlap and source-query overlap are both
-zero.
+Emrat e skedarëve `0-5000` dhe `5000-6500` tregojnë brezat e frekuencës së fjalëve burimore, jo numrin e rreshtave. Një fjalë shqipe mund të ketë disa përkthime në anglisht. Pas grupimit të tyre, ndarja e testimit përmban 1,468 fjalë burimore të ruajtura. Nuk ka mbivendosje të çifteve të sakta mes trajnimit dhe testimit, as të fjalëve burimore shqipe.
 
-The first 100,000 vectors per language were selected after measuring both
-50,000 and 100,000 rows. The larger subset provides 97.87% test-query coverage,
-while avoiding the complete English text file of approximately 6.6 GB. This
-cutoff decision used coverage measured on the official test dictionary, so the
-test data influenced dataset design. This is a methodological limitation and
-the measured scores should be interpreted with that in mind. Model
-hyperparameters were selected separately using the validation split.
+Për secilën gjuhë u morën 100,000 vektorët e parë. Kjo zgjedhje u bë pasi u krahasua mbulimi me 50,000 dhe 100,000 vektorë. Nën-bashkësia më e madhe mbulon 97.87% të pyetjeve të testimit, pa shkarkuar skedarin e plotë të tekstit për anglishten, i cili është rreth 6.6 GB. Vendimi për kufirin e fjalorit u ndikua edhe nga matja e mbulimit në fjalorin zyrtar të testimit; pra, të dhënat e testimit ndikuan në projektimin e të dhënave. Ky është kufizim metodologjik dhe rezultatet duhen interpretuar duke e pasur parasysh. Parametrat e modelit u përzgjodhën veçmas, në ndarjen e validimit.
 
-Of the 1,500 original test source words, 32 are outside the retained Albanian
-vocabulary. The reported retrieval metrics use the 1,468 queries with source
-vectors. When the 32 out-of-vocabulary queries are counted as misses, P@1 is
-43.33% and P@5 is 63.07% over all 1,500 original words. More dataset details
-are recorded in [data/README.md](data/README.md).
+Nga 1,500 fjalët burimore në testin origjinal, 32 nuk gjenden në fjalorin e ruajtur shqip. Metrikat e raportuara të kërkimit llogariten mbi 1,468 pyetjet me vektor shqip. Nëse 32 fjalët jashtë fjalorit llogariten si gabime, P@1 është 43.33% dhe P@5 është 63.07% mbi të gjitha 1,500 fjalët. Më shumë hollësi për të dhënat gjenden te [data/README.md](data/README.md).
 
-## Repository structure
+## Struktura e depos
 
 ```text
-data/       dataset source documentation
-docs/       methodology, results, and the final report
-results/    reviewed, versioned experiment summaries
-scripts/    data preparation and algorithm entry points
-  procrustes_csls/       Procrustes baseline and cosine/CSLS retrieval
-  rcsls/                supervised RCSLS comparison
-  muse_self_learning/    experimental pseudo-dictionary refinement
-src/        reusable loading, alignment, evaluation, and experiment modules
-tests/      automated unit and edge-case tests
+data/       dokumentimi i burimeve të të dhënave
+docs/       metodologjia, rezultatet dhe raporti përfundimtar
+results/    përmbledhjet e rishikuara të eksperimenteve
+scripts/    përgatitja e të dhënave dhe skriptet për metodat
+  procrustes_csls/       metoda Procrustes dhe kërkimi me kosinus/CSLS
+  rcsls/                 krahasimi i mbikëqyrur me RCSLS
+  muse_self_learning/    rafinimi eksperimental i fjalorit automatik
+src/        modulet për ngarkim, përputhje, vlerësim dhe eksperimente
+tests/      testet e automatizuara dhe rastet kufitare
 ```
 
-The raw and processed datasets and trained model stay in local folders
-excluded by `.gitignore`. The reviewed experiment summary and paired query
-rankings are versioned in `results/`, so the reported metrics can be checked
-without committing the large fastText vectors.
+Të dhënat bruto dhe të përpunuara, si dhe modeli i trajnuar, ruhen lokalisht në dosje të përjashtuara nga `.gitignore`. Përmbledhjet e rishikuara të eksperimenteve dhe renditjet për secilën pyetje ruhen në `results/`, që metrikat të mund të kontrollohen pa ngarkuar në Git vektorët e mëdhenj fastText.
 
-## Installation
+## Instalimi
 
-The recorded final reproduction used Python 3.13.14 and NumPy 2.2.5 on Windows 11.
-For closest reproduction, use Python 3.13 and install the requirements from
-this repository. From PowerShell:
+Riprodhimi përfundimtar i dokumentuar u krye në Windows 11 me Python 3.13.14 dhe NumPy 2.2.5. Për riprodhim sa më të afërt, përdorni Python 3.13 dhe instaloni varësitë e projektit. Në PowerShell:
 
 ```powershell
 git clone https://github.com/fatjetagashi/albanian-english-semantic-alignment.git
@@ -157,142 +111,108 @@ python -m venv .venv
 python -m pip install -r requirements-dev.txt
 ```
 
-The application requires only NumPy. The development requirements also install
-pytest for verification and Matplotlib for the scientific figures.
+Për ekzekutimin e projektit nevojitet vetëm NumPy. Varësitë shtesë të zhvillimit instalojnë pytest për verifikim dhe Matplotlib për grafikët shkencorë.
 
-## Reproduce the project
+## Riprodhimi i projektit
 
-Run the commands from the repository root.
+Ekzekutoni komandat nga dosja kryesore e depos.
 
-Reproduce all comparisons, the four-seed supervision study, source checksums and
-paired-query analysis with one command.
+Për të riprodhuar të gjitha krahasimet, studimin me katër fara, verifikimin e shumave kontrolluese të skedarëve burimorë dhe analizën e renditjeve për pyetje, përdorni një komandë:
 
 ```powershell
 python -m scripts.reproduce
 ```
 
-With the four source files already present in `data/raw/`, run:
+Nëse katër skedarët burimorë gjenden tashmë në `data/raw/`, ekzekutoni:
 
 ```powershell
 python -m scripts.reproduce --skip-download
 ```
 
-The full run includes model comparisons, uncertainty analysis, and the
-four-seed training-size study; it took about six minutes in the recorded
-environment. It writes reviewed CSV and JSON outputs into `results/`,
-regenerates files under `results/generated/`, and saves the selected mapping
-and retrieval settings in `models/selected_model.npz`. Generated model and
-intermediate files are ignored by Git. Use the generated prediction file only
-after a full reproduction run; the versioned paired rankings in
-`results/rcsls_comparison_queries.csv` are the canonical query-level results.
+Ekzekutimi i plotë përfshin krahasimet e metodave, analizën e pasigurisë dhe studimin me katër fara për madhësinë e trajnimit; në mjedisin e dokumentuar zgjati rreth gjashtë minuta. Ai shkruan rezultatet e rishikuara CSV dhe JSON në `results/`, rigjeneron skedarët në `results/generated/` dhe ruan hartëzimin e përzgjedhur bashkë me parametrat e kërkimit te `models/selected_model.npz`. Modeli dhe skedarët ndërmjetës të gjeneruar përjashtohen nga Git. Skedari i parashikimeve të gjeneruara përdoret vetëm pas ekzekutimit të plotë; renditjet për pyetje të ruajtura te `results/rcsls_comparison_queries.csv` janë rezultatet përfundimtare të versionuara.
 
-To check the reproduced project and try the translation command:
+Për të kontrolluar riprodhimin dhe për të provuar përkthyesin:
 
 ```powershell
 python -m pytest -q
 python -m scripts.translate aeroport acidi mishi
 ```
 
-The translation command requires `models/selected_model.npz`, which the full
-reproduction run creates. If the model is absent, rerun the reproduction
-command before using the translator.
+Komanda e përkthimit kërkon `models/selected_model.npz`, të cilin e krijon ekzekutimi i plotë i riprodhimit. Nëse modeli mungon, ekzekutoni përsëri komandën e riprodhimit përpara se të përdorni përkthyesin.
 
-The individual steps are also available.
+Hapat individualë janë gjithashtu të disponueshëm:
 
-1. Download the MUSE dictionaries and stream the first 100,000 fastText vectors
-   for each language:
+1. Shkarkoni fjalorët MUSE dhe merrni 100,000 vektorët e parë fastText për secilën gjuhë:
 
    ```powershell
    python -m scripts.download_data --include-embeddings
    ```
 
-2. Validate coverage and prepare normalized training/test artifacts:
+2. Kontrolloni mbulimin dhe përgatitni skedarët e normalizuar për trajnim dhe testim:
 
    ```powershell
    python -m scripts.inspect_data
    python -m scripts.prepare_data
    ```
 
-3. Reproduce the Procrustes cosine baseline:
+3. Riprodhoni metodën bazë Procrustes me kërkim sipas kosinusit:
 
    ```powershell
    python -m scripts.procrustes_csls.run_alignment --retrieval-metric cosine
    ```
 
-4. Compare Procrustes+CSLS with RCSLS+CSLS and select RCSLS settings on
-   validation MRR:
+4. Krahasoni Procrustes+CSLS me RCSLS+CSLS dhe përzgjidhni parametrat e RCSLS sipas MRR-së në validim:
 
    ```powershell
    python -m scripts.rcsls.compare_rcsls
    ```
 
-5. Reproduce the separate Procrustes+cosine training-size comparison with seed
-   42:
+5. Riprodhoni krahasimin e veçantë të madhësive të trajnimit për Procrustes+kosinus me farën 42:
 
    ```powershell
    python -m scripts.procrustes_csls.compare_training_sizes
    ```
 
-6. Run all automated tests:
+6. Ekzekutoni të gjitha testet e automatizuara:
 
    ```powershell
    python -m pytest -q
    ```
 
-Use the fitted model to retrieve real English candidates.
+Përdorni modelin e trajnuar për të gjetur kandidatë realë në anglisht:
 
 ```powershell
 python -m scripts.translate aeroport acidi mishi
 ```
 
-The lookup accepts words with Unicode normalization and case folding. It
-reports a missing Albanian vector explicitly. Its top-five suggestions use the
-same candidate vocabulary, tie order and CSLS settings as the saved model.
+Kërkimi pranon fjalë me normalizim Unicode dhe shndërrim të shkronjave në të njëjtën formë. Nëse nuk ka vektor shqip për një fjalë, kjo raportohet qartë. Pesë sugjerimet e para përdorin të njëjtin fjalor kandidatësh, renditje për barazime dhe parametra CSLS si modeli i ruajtur.
 
-Regenerate the two report figures from the reviewed results with
-`python -m scripts.plot_results`.
+Dy grafikët e raportit rigjenerohen nga rezultatet e rishikuara me `python -m scripts.plot_results`.
 
-## Method summary
+## Përmbledhja e metodës
 
-The pipeline applies Unicode NFC normalization and case folding, filters
-out-of-vocabulary dictionary pairs, and L2-normalizes vectors. The Procrustes
-baseline learns an orthogonal map with singular value decomposition. RCSLS
-refines that initialization with a retrieval-based objective; its selected
-training uses a 10,000-vector neighborhood pool per language. Final evaluation
-uses CSLS over all 99,982 retained English words. The training-size study is a
-separate Procrustes+cosine ablation.
+Rrjedha e përpunimit zbaton normalizimin Unicode NFC dhe shndërrimin e shkronjave në të njëjtën formë, filtron çiftet e fjalorit pa vektorë dhe normalizon vektorët me normën L2. Metoda bazë Procrustes mëson një hartëzim ortogonal përmes zbërthimit në vlera singulare. RCSLS e rafinon këtë pikënisje me një objektiv të bazuar në kërkim; trajnimi i përzgjedhur përdor një grup fqinjësie prej 10,000 vektorësh për secilën gjuhë. Vlerësimi përfundimtar përdor CSLS mbi 99,982 fjalët e ruajtura në anglisht. Studimi i madhësisë së trajnimit është një analizë e veçantë Procrustes+kosinus.
 
-The mathematical definitions, implementation decisions, and limitations are
-documented in [docs/methodology.md](docs/methodology.md).
+Përkufizimet matematikore, vendimet e implementimit dhe kufizimet përshkruhen te [docs/methodology.md](docs/methodology.md).
 
-### Interpretation and limitations
+### Interpretimi dhe kufizimet
 
-- Evaluation covers dictionary words represented in the selected 100,000-row
-  embedding subsets; it does not measure translation quality for every
-  Albanian word or sentence-level translation.
-- The vocabulary cutoff was informed partly by test-query coverage. This
-  limitation is disclosed here and in the methodology and results documents.
-- The confidence interval for the P@5 difference includes zero. The results
-  support gains in P@1 and MRR for this test set, but do not establish a clear
-  P@5 gain.
-- The MUSE dictionary is a benchmark lexicon. Domain coverage, spelling
-  variants, and words with multiple valid translations can affect scores.
+- Vlerësimi përfshin vetëm fjalët e fjalorit që përfaqësohen në nën-bashkësitë e zgjedhura prej 100,000 rreshtash vektorialë. Ai nuk mat cilësinë e përkthimit për çdo fjalë shqipe ose për fjali të plota.
+- Kufiri i fjalorit u ndikua pjesërisht nga mbulimi i pyetjeve të testimit. Ky kufizim shpjegohet këtu, në metodologji dhe në rezultatet e projektit.
+- Intervali i besimit për ndryshimin në P@5 përfshin zeron. Rezultatet tregojnë përmirësim në P@1 dhe MRR për këtë bashkësi testimi, por nuk vërtetojnë përmirësim të qartë në P@5.
+- Fjalori MUSE është një leksik standard krahasues. Mbulimi i fushave, variantet drejtshkrimore dhe fjalët me disa përkthime të vlefshme mund të ndikojnë rezultatet.
 
-For a stricter follow-up experiment, choose the vocabulary cutoff using only
-training or validation information and evaluate once on an independent test
-set. Do not tune the current cutoff or model settings against the reported test
-scores.
+Në një eksperiment vijues më rigoroz, kufiri i fjalorit duhet të zgjidhet vetëm me të dhëna trajnimi ose validimi, pastaj modeli të vlerësohet një herë mbi një bashkësi të pavarur testimi. Mos i përshtatni kufirin aktual ose parametrat e modelit sipas rezultateve të raportuara në test.
 
-## Testing and verification
+## Testimi dhe verifikimi
 
-The test suite covers vector normalization, orthogonal mapping, the RCSLS
-objective and gradient, dictionary and embedding parsing, out-of-vocabulary
-filtering, multiple valid translations, retrieval metrics, invalid inputs, and
-reproducible nested training subsets. Additional regressions cover tied scores,
-truncated vector files and paired bootstrap intervals. The current suite has 49
-tests. Run `python -m pytest -q` from the repository root to verify it.
+Suita e testeve mbulon normalizimin e vektorëve, hartëzimin ortogonal, objektivin dhe gradientin RCSLS, leximin e fjalorëve dhe vektorëve, filtrimin e fjalëve pa vektorë, përkthimet e shumta të vlefshme, metrikat e kërkimit, hyrjet e pavlefshme dhe nën-bashkësitë e përsëritshme të trajnimit. Testet shtesë kontrollojnë pikët e barabarta, skedarët e cunguar të vektorëve dhe intervalet e bootstrap-it për krahasime të çiftuara. Suita aktuale përmban 49 teste. Ekzekutojeni nga dosja kryesore e depos:
 
-## References
+```powershell
+python -m pytest -q
+```
+
+## Referencat
 
 [1] P. Bojanowski, E. Grave, A. Joulin, and T. Mikolov, "Enriching Word
 Vectors with Subword Information," *Transactions of the Association for

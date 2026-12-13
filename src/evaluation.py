@@ -32,6 +32,66 @@ class RetrievalEvaluation:
         return len(self.predictions)
 
 
+def _candidate_neighborhood_density(
+    source_reference_vectors: np.ndarray,
+    candidate_vectors: np.ndarray,
+    *,
+    neighbors: int,
+    batch_size: int,
+) -> np.ndarray:
+    """Compute each target's mean similarity to its nearest source references."""
+    best_scores = np.empty((0, len(candidate_vectors)), dtype=np.float32)
+
+    for batch_start in range(0, len(source_reference_vectors), batch_size):
+        batch_end = min(batch_start + batch_size, len(source_reference_vectors))
+        similarities = (
+            source_reference_vectors[batch_start:batch_end] @ candidate_vectors.T
+        )
+        combined = np.concatenate((best_scores, similarities), axis=0)
+        if len(combined) > neighbors:
+            first_top_index = len(combined) - neighbors
+            best_scores = np.partition(
+                combined,
+                first_top_index,
+                axis=0,
+            )[first_top_index:]
+        else:
+            best_scores = combined
+
+    return best_scores.mean(axis=0)
+
+
+def compute_csls_candidate_density(
+    source_reference_vectors: np.ndarray,
+    candidate_vectors: np.ndarray,
+    *,
+    neighbors: int = 10,
+    batch_size: int = 64,
+) -> np.ndarray:
+    """Return the CSLS source-neighborhood density for every target candidate."""
+    if neighbors < 1:
+        raise ValueError("neighbors must be positive")
+    if batch_size < 1:
+        raise ValueError("batch_size must be positive")
+
+    references = normalize_rows(source_reference_vectors).astype(
+        np.float32,
+        copy=False,
+    )
+    candidates = normalize_rows(candidate_vectors).astype(np.float32, copy=False)
+    if references.shape[1] != candidates.shape[1]:
+        raise ValueError("source references and candidates must share a dimension")
+    if neighbors > len(references) or neighbors > len(candidates):
+        raise ValueError("neighbors cannot exceed the reference or candidate count")
+
+    return _candidate_neighborhood_density(
+        references,
+        candidates,
+        neighbors=neighbors,
+        batch_size=batch_size,
+    )
+
+
 def evaluate_translation_retrieval(
     query_words: Sequence[str],
     aligned_query_vectors: np.ndarray,
@@ -40,10 +100,17 @@ def evaluate_translation_retrieval(
     gold_translations: Mapping[str, Sequence[str]],
     *,
     batch_size: int = 64,
+    scoring: str = "cosine",
+    source_reference_vectors: np.ndarray | None = None,
+    csls_neighbors: int = 10,
 ) -> RetrievalEvaluation:
-    """Calculate exact P@1, P@5, and MRR using batched cosine search."""
+    """Calculate exact P@1, P@5, and MRR with cosine or CSLS ranking."""
     if batch_size < 1:
         raise ValueError("batch_size must be positive")
+    if scoring not in {"cosine", "csls"}:
+        raise ValueError("scoring must be 'cosine' or 'csls'")
+    if csls_neighbors < 1:
+        raise ValueError("csls_neighbors must be positive")
     if len(query_words) == 0:
         raise ValueError("at least one query is required")
     if len(query_words) != len(aligned_query_vectors):
@@ -55,6 +122,25 @@ def evaluate_translation_retrieval(
 
     queries = normalize_rows(aligned_query_vectors).astype(np.float32, copy=False)
     candidates = normalize_rows(candidate_vectors).astype(np.float32, copy=False)
+    candidate_density = None
+    effective_neighbors = min(csls_neighbors, len(queries), len(candidates))
+    if scoring == "csls":
+        if source_reference_vectors is None:
+            raise ValueError("CSLS scoring requires source_reference_vectors")
+        references = normalize_rows(source_reference_vectors).astype(
+            np.float32,
+            copy=False,
+        )
+        if references.shape[1] != candidates.shape[1]:
+            raise ValueError("source references and candidates must share a dimension")
+        effective_neighbors = min(csls_neighbors, len(references), len(candidates))
+        candidate_density = _candidate_neighborhood_density(
+            references,
+            candidates,
+            neighbors=effective_neighbors,
+            batch_size=batch_size,
+        )
+
     candidate_index = {word: index for index, word in enumerate(candidate_words)}
     top_count = min(5, len(candidate_words))
     predictions: list[RetrievalPrediction] = []
@@ -62,6 +148,17 @@ def evaluate_translation_retrieval(
     for batch_start in range(0, len(query_words), batch_size):
         batch_end = min(batch_start + batch_size, len(query_words))
         similarities = queries[batch_start:batch_end] @ candidates.T
+        if scoring == "csls":
+            query_density = np.partition(
+                similarities,
+                similarities.shape[1] - effective_neighbors,
+                axis=1,
+            )[:, -effective_neighbors:].mean(axis=1)
+            similarities = (
+                2.0 * similarities
+                - query_density[:, np.newaxis]
+                - candidate_density[np.newaxis, :]
+            )
 
         for row_index, source in enumerate(query_words[batch_start:batch_end]):
             gold = tuple(gold_translations.get(source, ()))
@@ -91,9 +188,7 @@ def evaluate_translation_retrieval(
         / query_count,
         precision_at_5=sum(item.best_gold_rank <= 5 for item in predictions)
         / query_count,
-        mean_reciprocal_rank=sum(
-            1.0 / item.best_gold_rank for item in predictions
-        )
+        mean_reciprocal_rank=sum(1.0 / item.best_gold_rank for item in predictions)
         / query_count,
         predictions=tuple(predictions),
     )

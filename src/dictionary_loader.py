@@ -111,3 +111,19 @@ def dictionary_overlap(
 ) -> set[BilingualPair]:
     """Return exact bilingual pairs shared by train and test splits."""
     return set(train_pairs).intersection(test_pairs)
+
+
+def validate_disjoint_splits(
+    train_pairs: Collection[BilingualPair],
+    test_pairs: Collection[BilingualPair],
+) -> None:
+    """Reject exact-pair or source-word overlap between train and test data."""
+    pair_overlap = dictionary_overlap(train_pairs, test_pairs)
+    if pair_overlap:
+        raise ValueError(f"exact train/test pair overlap detected: {len(pair_overlap)}")
+
+    train_sources = {pair.source for pair in train_pairs}
+    test_sources = {pair.source for pair in test_pairs}
+    source_overlap = train_sources.intersection(test_sources)
+    if source_overlap:
+        raise ValueError(f"train/test source overlap detected: {len(source_overlap)}")

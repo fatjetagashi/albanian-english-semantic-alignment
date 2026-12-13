@@ -12,23 +12,79 @@ Albanian source vector was missing.
 | Train | 6,944 | 6,838 | 98.47% | 4,998 | 4,937 | 98.78% |
 | Test | 1,931 | 1,890 | 97.88% | 1,500 | 1,468 | 97.87% |
 
-There are zero shared bilingual pairs and zero shared Albanian queries between
-training and test data. The reported evaluation therefore does not retrieve
+There are zero shared bilingual pairs and zero shared Albanian source queries
+between training and test. The reported evaluation therefore does not retrieve
 answers for source words already observed during mapping training.
 
-## 2. Full-data baseline
+## 2. Validation-based method selection
 
-The main model uses all 6,838 retained training pairs and exact cosine retrieval
-over all 99,982 English candidates.
+The method and RCSLS hyperparameters were selected on 987 validation queries,
+split by Albanian source word from the training dictionary (seed 42). The
+official test split was kept separate. The search selected learning rate 25 and
+10 RCSLS iterations by validation MRR.
 
-| Metric | Score | Direct interpretation |
-|---|---:|---|
-| Precision@1 | 38.15% | 560 of 1,468 queries have a valid translation first |
-| Precision@5 | 59.95% | 880 of 1,468 have a valid translation in the first five |
-| MRR | 48.26% | correct translations are generally concentrated near the top |
+| Validation method | P@1 | P@5 | MRR |
+|---|---:|---:|---:|
+| Procrustes + cosine | 53.39% | 71.33% | 61.70% |
+| Procrustes + CSLS | 57.35% | 73.76% | 65.02% |
+| **RCSLS + CSLS (selected)** | **59.68%** | **75.68%** | **66.70%** |
 
-Examples from the generated prediction file illustrate that the mapping often
-preserves both direct equivalence and nearby semantic structure:
+A separate pseudo-dictionary self-learning experiment did not improve validation
+results. Its first and second iterations reached MRRs of 61.99% and 61.71%,
+below the Procrustes+CSLS starting value of 65.02%. That refinement was not
+selected for the final model.
+
+## 3. Final test comparison
+
+The selected RCSLS setting was retrained on all 6,838 retained training pairs
+before evaluation on the 1,468 official test queries. Every method below ranks
+all 99,982 retained English candidates. P@1 is the percentage of queries with a
+valid translation ranked first; P@5 counts a valid translation within the top
+five; MRR averages the reciprocal rank of the first valid translation.
+
+| Test method | P@1 | P@5 | MRR |
+|---|---:|---:|---:|
+| Procrustes + cosine | 38.15% | 59.95% | 48.26% |
+| Procrustes + CSLS | 41.62% | 63.83% | 52.20% |
+| **RCSLS + CSLS (selected)** | **44.28%** | **64.44%** | **53.59%** |
+
+Relative to Procrustes+CSLS, RCSLS improves P@1 by 2.66 percentage points,
+P@5 by 0.61 points, and MRR by 1.38 points on this test set. Further language
+pairs or repeated data splits would be needed to establish how consistently the
+gains generalize.
+
+RCSLS training neighborhoods use the first 10,000 frequency-ordered vectors
+per language to control training cost. Final CSLS retrieval still ranks every
+retained English candidate. This result does not represent RCSLS training with
+the complete 100,000-vector negative pools.
+
+## 4. Effect of training dictionary size
+
+This separate ablation uses the Procrustes+cosine baseline, not the selected
+RCSLS+CSLS model.
+
+| Training pairs | Precision@1 | Precision@5 | MRR |
+|---:|---:|---:|---:|
+| 1,000 | 24.73% | 43.60% | 33.99% |
+| 3,000 | 34.13% | 56.13% | 44.43% |
+| 5,000 | 36.85% | 58.86% | 46.91% |
+| 6,838 | **38.15%** | **59.95%** | **48.26%** |
+
+Increasing supervision from 1,000 to 6,838 pairs improves P@1 by 13.42
+percentage points, P@5 by 16.35 points, and MRR by 14.26 points. The largest
+gain occurs between 1,000 and 3,000 pairs. The improvement becomes smaller
+after 5,000 pairs: the final 1,838 pairs add 1.29 points in P@1, 1.09 in P@5,
+and 1.34 in MRR.
+
+## 5. Interpretation
+
+For RCSLS+CSLS, P@5 is 20.16 percentage points above P@1. Many valid
+translations are therefore close to the top even when they are not ranked
+first. The aligned space can serve as a translation-candidate generator, while
+a context-aware reranker could improve single-answer selection.
+
+Examples from the generated predictions illustrate both direct equivalence and
+nearby semantic structure:
 
 | Albanian query | First prediction | Other close English candidates | Gold translation |
 |---|---|---|---|
@@ -38,57 +94,40 @@ preserves both direct equivalence and nearby semantic structure:
 | `ardhja` | `arrival` | `impending`, `imminent`, `departure`, `upheaval` | `arrival` |
 | `arritje` | `achievement` | `accomplishment`, `achievements`, `achieving` | `achievement` or `accomplishment` |
 
-## 3. Effect of training dictionary size
+Errors often involve named entities, inflectional variants, polysemy, or broad
+topical association. The static vectors cannot use sentence context to resolve
+these cases. CSLS reduces the effect of frequent hubs, but it does not remove
+morphological or semantic ambiguity.
 
-| Training pairs | Precision@1 | Precision@5 | MRR |
-|---:|---:|---:|---:|
-| 1,000 | 24.73% | 43.60% | 33.99% |
-| 3,000 | 34.13% | 56.13% | 44.43% |
-| 5,000 | 36.85% | 58.86% | 46.91% |
-| 6,838 | **38.15%** | **59.95%** | **48.26%** |
-
-Increasing supervision from 1,000 to 6,838 pairs improves Precision@1 by 13.42
-percentage points, Precision@5 by 16.35 points, and MRR by 14.26 points. The
-largest gain occurs between 1,000 and 3,000 pairs.
-
-The improvement becomes smaller after 5,000 pairs. Adding the remaining 1,838
-pairs improves Precision@1 by 1.29 points, Precision@5 by 1.09 points, and MRR
-by 1.34 points. This indicates diminishing returns, but the full dictionary is
-still the best configuration for all three metrics.
-
-## 4. Interpretation
-
-The monotonic trend supports the expected conclusion that more bilingual anchor
-pairs estimate the cross-lingual rotation more accurately. The 38.15% P@1 score
-also shows that a single global linear map does not solve every translation.
-Polysemy, rare words, named entities, morphological variation, and differences
-between the monolingual Wikipedia spaces remain difficult.
-
-Precision@5 is 21.80 percentage points above Precision@1. Therefore, many valid
-translations are close to the top even when they are not the first result. This
-makes the aligned space potentially useful for candidate generation, while a
-downstream reranker or context-aware model would be needed for more reliable
-single-answer translation.
-
-## 5. Reproducibility
+## 6. Reproducibility
 
 The reviewed machine-readable outputs are:
 
 - `results/data_preparation_summary.json` for coverage and OOV statistics;
 - `results/preprocessing_summary.json` for matrix and split validation;
-- `results/alignment_summary.json` for the full-data baseline;
+- `results/alignment_summary.json` for the Procrustes baseline;
 - `results/training_size_comparison.json` and `.csv` for the controlled
-  supervision experiment.
+  Procrustes+cosine supervision experiment;
+- `results/retrieval_method_comparison.json` for cosine versus CSLS;
+- `results/rcsls_comparison.json` for validation selection and final test metrics;
+- `results/refinement_comparison.json` for the self-learning validation study.
 
-Running `python -m scripts.run_alignment` regenerates the mapping, metrics, and
-per-query predictions. Running `python -m scripts.compare_training_sizes`
-regenerates the comparison with seed 42.
+Running `python -m scripts.procrustes_csls.run_alignment` regenerates the
+Procrustes mapping and cosine baseline. Add `--retrieval-metric csls` to run
+CSLS. Running `python -m scripts.procrustes_csls.compare_training_sizes`
+regenerates the training-size comparison with seed 42.
 
-## 6. Conclusion
+Running `python -m scripts.rcsls.compare_rcsls` reproduces the RCSLS validation
+search and final comparison. Running
+`python -m scripts.muse_self_learning.compare_refinement` reproduces the
+pseudo-dictionary validation experiment.
 
-The project demonstrates that real Albanian and English monolingual fastText
-spaces can be aligned with a small supervised and fully reproducible pipeline.
-The final model retrieves a valid translation first for 38.15% of unseen
-Albanian queries and within five candidates for 59.95%. Controlled experiments
-show that all tested increases in bilingual supervision improve performance,
-with diminishing gains beyond 5,000 pairs.
+## 7. Conclusion
+
+The project aligns real Albanian and English fastText spaces with a reproducible
+supervised pipeline. RCSLS with CSLS is the best tested method: it retrieves a
+valid translation first for 44.28% of unseen Albanian queries and within five
+candidates for 64.44%. The gain over Procrustes+CSLS is modest but positive on
+all three reported test metrics. The self-learning experiment did not improve
+validation results, and RCSLS training with full 100,000-vector negative pools
+remains future work.

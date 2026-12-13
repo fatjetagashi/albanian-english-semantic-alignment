@@ -1,10 +1,9 @@
 # Cross-Lingual Word Embeddings for Albanian-English Semantic Alignment
 
 This repository contains an academic Natural Language Processing project that
-learns a shared semantic alignment between independently trained Albanian and
-English word embeddings. A supervised orthogonal Procrustes mapping projects
-Albanian fastText vectors into the English space, where translations are
-retrieved with cosine similarity.
+aligns independently trained Albanian and English word embeddings. It compares
+a supervised orthogonal Procrustes baseline with a supervised RCSLS mapping and
+uses CSLS to retrieve English translations.
 
 ## Academic context
 
@@ -21,23 +20,25 @@ retrieved with cosine similarity.
 
 ## Main result
 
-The final baseline was trained with 6,838 in-vocabulary Albanian-English pairs
-and evaluated on 1,468 Albanian source words against 99,982 English candidates.
+RCSLS with CSLS retrieval was selected by validation MRR before final test
+evaluation. It was trained with 6,838 in-vocabulary Albanian-English pairs and
+evaluated on 1,468 unseen Albanian queries against all 99,982 retained English
+candidates.
 
-| Metric | Result |
-|---|---:|
-| Precision@1 | 38.15% |
-| Precision@5 | 59.95% |
-| Mean Reciprocal Rank | 48.26% |
+| Test method | Precision@1 | Precision@5 | MRR |
+|---|---:|---:|---:|
+| Procrustes + cosine | 38.15% | 59.95% | 48.26% |
+| Procrustes + CSLS | 41.62% | 63.83% | 52.20% |
+| **RCSLS + CSLS** | **44.28%** | **64.44%** | **53.59%** |
 
-Precision@1 means that the first retrieved English word is a valid translation.
-Precision@5 means that at least one valid translation occurs among the first
-five candidates. Full results and their interpretation are in
+The RCSLS training neighborhoods use the first 10,000 frequency-ordered vectors
+in each language; final retrieval still searches the full retained English
+vocabulary. Full results, validation comparisons, and limitations are in
 [docs/results.md](docs/results.md).
 
 ## Final report
 
-The reviewed submission report is available in both final and editable form:
+The submission report is available in editable and PDF form:
 
 - [IEEE-style report (PDF)](docs/report/Cross_Lingual_Embeddings_Albanian_English_IEEE.pdf)
 - [Editable Word source (DOCX)](docs/report/Cross_Lingual_Embeddings_Albanian_English_IEEE.docx)
@@ -69,9 +70,12 @@ dataset details are recorded in [data/README.md](data/README.md).
 
 ```text
 data/       dataset documentation and a small sample dictionary
-docs/       methodology and result discussion
+docs/       methodology, results, and the final report
 results/    reviewed, versioned experiment summaries
-scripts/    download, preprocessing, training, and evaluation entry points
+scripts/    data preparation and algorithm entry points
+  procrustes_csls/       Procrustes baseline and cosine/CSLS retrieval
+  rcsls/                supervised RCSLS comparison
+  muse_self_learning/    experimental pseudo-dictionary refinement
 src/        reusable loading, alignment, evaluation, and experiment modules
 tests/      automated unit and edge-case tests
 ```
@@ -112,46 +116,57 @@ Run the commands from the repository root.
    python -m scripts.prepare_data
    ```
 
-3. Train the full orthogonal mapping and evaluate exact cosine retrieval:
+3. Reproduce the Procrustes cosine baseline:
 
    ```powershell
-   python -m scripts.run_alignment
+   python -m scripts.procrustes_csls.run_alignment --retrieval-metric cosine
    ```
 
-4. Reproduce the training-size comparison with seed 42:
+4. Compare Procrustes+CSLS with RCSLS+CSLS and select RCSLS settings on
+   validation MRR:
 
    ```powershell
-   python -m scripts.compare_training_sizes
+   python -m scripts.rcsls.compare_rcsls
    ```
 
-5. Run all automated tests:
+5. Reproduce the separate Procrustes+cosine training-size comparison with seed
+   42:
+
+   ```powershell
+   python -m scripts.procrustes_csls.compare_training_sizes
+   ```
+
+6. Run all automated tests:
 
    ```powershell
    python -m pytest -q
    ```
 
 The trained mapping is written to `models/`. Detailed predictions and temporary
-experiment outputs are written to `results/generated/`. Both directories are
+experiment outputs are written to `results/generated/`. Both locations are
 reproducible and intentionally excluded from version control. Reviewed metrics
 are stored in `results/`.
 
 ## Method summary
 
-The pipeline applies Unicode NFC normalization and case folding, removes
-out-of-vocabulary dictionary pairs, L2-normalizes the embeddings, and learns a
-300 by 300 orthogonal matrix with singular value decomposition. Evaluation uses
-batched exact cosine search. It calculates a gold word's exact rank without
-sorting the complete 99,982-word vocabulary, reducing temporary memory use.
+The pipeline applies Unicode NFC normalization and case folding, filters
+out-of-vocabulary dictionary pairs, and L2-normalizes vectors. The Procrustes
+baseline learns an orthogonal map with singular value decomposition. RCSLS
+refines that initialization with a retrieval-based objective; its selected
+training uses a 10,000-vector neighborhood pool per language. Final evaluation
+uses CSLS over all 99,982 retained English words. The training-size study is a
+separate Procrustes+cosine ablation.
 
-The complete mathematical definition, implementation choices, and limitations
-are documented in [docs/methodology.md](docs/methodology.md).
+The mathematical definitions, implementation decisions, and limitations are
+documented in [docs/methodology.md](docs/methodology.md).
 
 ## Testing and verification
 
-The test suite covers vector normalization, orthogonal mapping, dictionary and
-embedding parsing, out-of-vocabulary filtering, multiple valid translations,
-retrieval metrics, invalid inputs, and reproducible nested training subsets.
-The current suite contains 26 passing tests.
+The test suite covers vector normalization, orthogonal mapping, the RCSLS
+objective and gradient, dictionary and embedding parsing, out-of-vocabulary
+filtering, multiple valid translations, retrieval metrics, invalid inputs, and
+reproducible nested training subsets. The current suite contains 44 passing
+tests.
 
 ## References
 
@@ -171,6 +186,11 @@ NAACL-HLT*, pp. 1006-1011, 2015.
 
 [4] Facebook Research, "MUSE: Multilingual Unsupervised or Supervised Word
 Embeddings." [GitHub repository](https://github.com/facebookresearch/MUSE)
+
+[5] A. Joulin, P. Bojanowski, T. Mikolov, H. Jégou, and E. Grave, "Loss in
+Translation: Learning Bilingual Word Mapping with a Retrieval Criterion," in
+*Proceedings of EMNLP*, pp. 2979-2984, 2018.
+[ACL Anthology](https://aclanthology.org/D18-1330/)
 
 ## Submission rule
 

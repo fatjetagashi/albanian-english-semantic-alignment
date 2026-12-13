@@ -1,0 +1,53 @@
+{
+  "method": "supervised orthogonal Procrustes with CSLS self-learning",
+  "selection_metric": "validation mean reciprocal rank",
+  "random_seed": 42,
+  "validation_fraction_by_source": 0.2,
+  "validation_queries": 987,
+  "validation_seed_pairs": 5476,
+  "full_training_pairs": 6838,
+  "test_queries": 1468,
+  "english_candidates": 99982,
+  "excluded_labeled_source_words_from_pseudo_dictionary": 6498,
+  "pseudo_source_vocabulary": 8502,
+  "pseudo_target_vocabulary": 20000,
+  "csls_neighbors": 10,
+  "csls_source_reference_vocabulary": 10000,
+  "validation_history": [
+    {
+      "iteration": 0,
+      "training_pairs": 5476,
+      "pseudo_pairs": 0,
+      "queries": 987,
+      "precision_at_1": 0.5734549138804458,
+      "precision_at_5": 0.7375886524822695,
+      "mean_reciprocal_rank": 0.6501874923070812
+    },
+    {
+      "iteration": 1,
+      "training_pairs": 4277,
+      "pseudo_pairs": 4277,
+      "queries": 987,
+      "precision_at_1": 0.5430597771023303,
+      "precision_at_5": 0.7112462006079028,
+      "mean_reciprocal_rank": 0.6198789973344015
+    },
+    {
+      "iteration": 2,
+      "training_pairs": 4710,
+      "pseudo_pairs": 4710,
+      "queries": 987,
+      "precision_at_1": 0.5420466058763931,
+      "precision_at_5": 0.7082066869300911,
+      "mean_reciprocal_rank": 0.6171122287533626
+    }
+  ],
+  "selected_refinement_iterations": 0,
+  "final_test": {
+    "refinement_iterations": 0,
+    "queries": 1468,
+    "precision_at_1": 0.4162125340599455,
+    "precision_at_5": 0.638283378746594,
+    "mean_reciprocal_rank": 0.5220342095981493
+  }
+}

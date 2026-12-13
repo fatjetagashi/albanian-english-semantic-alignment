@@ -7,6 +7,7 @@ from src.dictionary_loader import (
     dictionary_overlap,
     filter_dictionary,
     load_muse_dictionary,
+    validate_disjoint_splits,
 )
 
 
@@ -53,6 +54,21 @@ def test_detects_exact_train_test_overlap() -> None:
     )
 
     assert overlap == {shared}
+
+
+def test_validates_disjoint_train_and_test_sources() -> None:
+    train = [BilingualPair("shtëpi", "house")]
+    test = [BilingualPair("shtëpi", "home")]
+
+    with pytest.raises(ValueError, match="source overlap"):
+        validate_disjoint_splits(train, test)
+
+
+def test_validates_disjoint_train_and_test_pairs() -> None:
+    shared = BilingualPair("shtëpi", "house")
+
+    with pytest.raises(ValueError, match="exact train/test pair overlap"):
+        validate_disjoint_splits([shared], [shared])
 
 
 def test_rejects_dictionary_rows_with_more_than_two_columns(tmp_path: Path) -> None:

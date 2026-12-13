@@ -7,9 +7,9 @@ import json
 from pathlib import Path
 
 from src.dictionary_loader import (
-    dictionary_overlap,
     filter_dictionary,
     load_muse_dictionary,
+    validate_disjoint_splits,
 )
 from src.embedding_loader import load_fasttext_vectors
 from src.preprocessing import group_gold_translations
@@ -42,9 +42,7 @@ def main() -> None:
 
     train_pairs = load_muse_dictionary(args.data_dir / "sq-en.0-5000.txt")
     test_pairs = load_muse_dictionary(args.data_dir / "sq-en.5000-6500.txt")
-    overlap = dictionary_overlap(train_pairs, test_pairs)
-    if overlap:
-        raise ValueError(f"train/test leakage detected: {len(overlap)} exact pairs")
+    validate_disjoint_splits(train_pairs, test_pairs)
 
     train = filter_dictionary(
         train_pairs,
@@ -86,7 +84,8 @@ def main() -> None:
             "retained_queries": len(retained_test_queries),
             "query_coverage": len(retained_test_queries) / len(original_test_queries),
         },
-        "exact_train_test_overlap": len(overlap),
+        "exact_train_test_overlap": 0,
+        "source_query_overlap": 0,
     }
 
     args.output.parent.mkdir(parents=True, exist_ok=True)

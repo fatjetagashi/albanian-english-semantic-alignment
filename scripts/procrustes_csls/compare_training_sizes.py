@@ -10,13 +10,17 @@ from pathlib import Path
 import numpy as np
 
 from src.alignment import align_vectors, learn_orthogonal_mapping
-from src.dictionary_loader import filter_dictionary, load_muse_dictionary
+from src.dictionary_loader import (
+    filter_dictionary,
+    load_muse_dictionary,
+    validate_disjoint_splits,
+)
 from src.embedding_loader import load_fasttext_vectors
 from src.evaluation import evaluate_translation_retrieval
 from src.experiments import nested_training_subsets
 from src.preprocessing import build_training_matrices, group_gold_translations
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 
 def parse_args() -> argparse.Namespace:
@@ -28,7 +32,9 @@ def parse_args() -> argparse.Namespace:
         default=PROJECT_ROOT / "results" / "generated",
     )
     parser.add_argument("--vocab-size", type=int, default=100_000)
-    parser.add_argument("--train-sizes", type=int, nargs="+", default=[1_000, 3_000, 5_000])
+    parser.add_argument(
+        "--train-sizes", type=int, nargs="+", default=[1_000, 3_000, 5_000]
+    )
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--batch-size", type=int, default=64)
     return parser.parse_args()
@@ -47,13 +53,17 @@ def main() -> None:
     if source_embeddings.dimension != target_embeddings.dimension:
         raise ValueError("Albanian and English embedding dimensions do not match")
 
+    train_pairs = load_muse_dictionary(args.data_dir / "sq-en.0-5000.txt")
+    test_pairs = load_muse_dictionary(args.data_dir / "sq-en.5000-6500.txt")
+    validate_disjoint_splits(train_pairs, test_pairs)
+
     train = filter_dictionary(
-        load_muse_dictionary(args.data_dir / "sq-en.0-5000.txt"),
+        train_pairs,
         source_embeddings.word_to_index,
         target_embeddings.word_to_index,
     )
     test = filter_dictionary(
-        load_muse_dictionary(args.data_dir / "sq-en.5000-6500.txt"),
+        test_pairs,
         source_embeddings.word_to_index,
         target_embeddings.word_to_index,
     )
@@ -65,9 +75,7 @@ def main() -> None:
 
     gold_translations = group_gold_translations(test.pairs)
     query_words = tuple(gold_translations)
-    query_vectors = np.stack(
-        [source_embeddings.vector(word) for word in query_words]
-    )
+    query_vectors = np.stack([source_embeddings.vector(word) for word in query_words])
     results = []
 
     for training_size, training_pairs in subsets.items():

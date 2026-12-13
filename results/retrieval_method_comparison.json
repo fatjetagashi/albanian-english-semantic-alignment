@@ -1,0 +1,46 @@
+{
+  "method": "supervised orthogonal Procrustes",
+  "retrieval_selection_metric": "validation mean reciprocal rank",
+  "random_seed": 42,
+  "validation_fraction_by_source": 0.2,
+  "validation_training_pairs": 5476,
+  "validation_queries": 987,
+  "full_training_pairs": 6838,
+  "final_test_queries": 1468,
+  "english_candidates": 99982,
+  "csls_neighbors": 10,
+  "csls_source_reference_vocabulary": 10000,
+  "csls_source_reference_sampling": "first frequency-ordered Albanian vocabulary entries",
+  "validation": {
+    "cosine": {
+      "queries": 987,
+      "precision_at_1": 0.5339412360688957,
+      "precision_at_5": 0.713272543059777,
+      "mean_reciprocal_rank": 0.6170032893531121
+    },
+    "csls": {
+      "queries": 987,
+      "precision_at_1": 0.5734549138804458,
+      "precision_at_5": 0.7375886524822695,
+      "mean_reciprocal_rank": 0.6501874923070812
+    }
+  },
+  "selected_method": "csls",
+  "final_test": {
+    "metrics_reported_for_both_predefined_methods": {
+      "cosine": {
+        "queries": 1468,
+        "precision_at_1": 0.3814713896457766,
+        "precision_at_5": 0.5994550408719346,
+        "mean_reciprocal_rank": 0.48255727082397076
+      },
+      "csls": {
+        "queries": 1468,
+        "precision_at_1": 0.4162125340599455,
+        "precision_at_5": 0.638283378746594,
+        "mean_reciprocal_rank": 0.5220342095981493
+      }
+    },
+    "method_selected_before_final_test": "csls"
+  }
+}

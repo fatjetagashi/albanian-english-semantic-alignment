@@ -11,9 +11,9 @@ import numpy as np
 
 from src.dictionary_loader import (
     BilingualPair,
-    dictionary_overlap,
     filter_dictionary,
     load_muse_dictionary,
+    validate_disjoint_splits,
 )
 from src.embedding_loader import load_fasttext_vectors
 from src.preprocessing import build_training_matrices, group_gold_translations
@@ -55,14 +55,10 @@ def main() -> None:
 
     original_train = load_muse_dictionary(args.data_dir / "sq-en.0-5000.txt")
     original_test = load_muse_dictionary(args.data_dir / "sq-en.5000-6500.txt")
-    if dictionary_overlap(original_train, original_test):
-        raise ValueError("exact train/test pair overlap detected")
+    validate_disjoint_splits(original_train, original_test)
 
     train_sources = {pair.source for pair in original_train}
     test_sources = {pair.source for pair in original_test}
-    source_overlap = train_sources.intersection(test_sources)
-    if source_overlap:
-        raise ValueError(f"train/test source overlap detected: {len(source_overlap)}")
 
     train = filter_dictionary(
         original_train,

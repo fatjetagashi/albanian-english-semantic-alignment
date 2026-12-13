@@ -101,17 +101,18 @@ def download_fasttext_subset(
                 if written % 10_000 == 0:
                     print(f"  {language}: {written:,}/{requested:,}")
 
-            if written == 0:
-                raise RuntimeError(f"no fastText vectors received for {language}")
+            if written != requested:
+                raise RuntimeError(
+                    f"incomplete fastText download for {language}: "
+                    f"expected {requested} vectors, received {written}"
+                )
 
             compact_header = f"{written} {dimension}".encode("ascii")
             if len(compact_header) >= HEADER_WIDTH:
                 raise RuntimeError("generated fastText header is unexpectedly long")
             output.seek(0)
             output.write(
-                compact_header
-                + b" " * (HEADER_WIDTH - len(compact_header) - 1)
-                + b"\n"
+                compact_header + b" " * (HEADER_WIDTH - len(compact_header) - 1) + b"\n"
             )
     except Exception:
         temporary.unlink(missing_ok=True)

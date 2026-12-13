@@ -23,6 +23,18 @@ def normalize_rows(vectors: np.ndarray) -> np.ndarray:
     return matrix / norms
 
 
+def prepare_vectors(vectors: np.ndarray, *, center: bool = False) -> np.ndarray:
+    """Normalize lengths; optionally subtract the language mean and normalize again.
+
+    Call once on the whole retained vocabulary of each language, before fitting
+    or querying. The mean uses unlabeled vectors, never dictionary answers.
+    """
+    normalized = normalize_rows(vectors)
+    if center:
+        normalized = normalize_rows(normalized - normalized.mean(axis=0))
+    return normalized
+
+
 def learn_orthogonal_mapping(
     source_vectors: np.ndarray,
     target_vectors: np.ndarray,

@@ -1,0 +1,231 @@
+{
+  "selection_metric": "validation mean reciprocal rank",
+  "random_seed": 42,
+  "validation_fraction_by_source": 0.2,
+  "validation_training_pairs": 5476,
+  "validation_queries": 987,
+  "full_training_pairs": 6838,
+  "test_queries": 1468,
+  "original_test_queries": 1500,
+  "english_candidates": 99982,
+  "rcsls_learning_rate": 25,
+  "rcsls_iterations": 10,
+  "rcsls_negative_vocabulary": 10000,
+  "csls_source_reference_vocabulary": 10000,
+  "csls_neighbors": 10,
+  "spelling_bonuses_tested": [
+    0.0,
+    0.1,
+    0.2,
+    0.4
+  ],
+  "validation": [
+    {
+      "center": false,
+      "mapping": "procrustes",
+      "spelling_bonus": 0.0,
+      "queries": 987,
+      "precision_at_1": 0.5734549138804458,
+      "precision_at_5": 0.7375886524822695,
+      "mean_reciprocal_rank": 0.6501874922688267
+    },
+    {
+      "center": false,
+      "mapping": "procrustes",
+      "spelling_bonus": 0.1,
+      "queries": 987,
+      "precision_at_1": 0.6382978723404256,
+      "precision_at_5": 0.7882472137791287,
+      "mean_reciprocal_rank": 0.7074868140129542
+    },
+    {
+      "center": false,
+      "mapping": "procrustes",
+      "spelling_bonus": 0.2,
+      "queries": 987,
+      "precision_at_1": 0.6697061803444783,
+      "precision_at_5": 0.8135764944275583,
+      "mean_reciprocal_rank": 0.735545173358705
+    },
+    {
+      "center": false,
+      "mapping": "procrustes",
+      "spelling_bonus": 0.4,
+      "queries": 987,
+      "precision_at_1": 0.6879432624113475,
+      "precision_at_5": 0.8348530901722391,
+      "mean_reciprocal_rank": 0.7560177272589943
+    },
+    {
+      "center": false,
+      "mapping": "rcsls",
+      "spelling_bonus": 0.0,
+      "queries": 987,
+      "precision_at_1": 0.596757852077001,
+      "precision_at_5": 0.756838905775076,
+      "mean_reciprocal_rank": 0.6670236550442408
+    },
+    {
+      "center": false,
+      "mapping": "rcsls",
+      "spelling_bonus": 0.1,
+      "queries": 987,
+      "precision_at_1": 0.6605876393110436,
+      "precision_at_5": 0.8095238095238095,
+      "mean_reciprocal_rank": 0.7266436208383211
+    },
+    {
+      "center": false,
+      "mapping": "rcsls",
+      "spelling_bonus": 0.2,
+      "queries": 987,
+      "precision_at_1": 0.6970618034447822,
+      "precision_at_5": 0.8308004052684904,
+      "mean_reciprocal_rank": 0.756685785738813
+    },
+    {
+      "center": false,
+      "mapping": "rcsls",
+      "spelling_bonus": 0.4,
+      "queries": 987,
+      "precision_at_1": 0.713272543059777,
+      "precision_at_5": 0.8530901722391084,
+      "mean_reciprocal_rank": 0.7749651711804434
+    },
+    {
+      "center": true,
+      "mapping": "procrustes",
+      "spelling_bonus": 0.0,
+      "queries": 987,
+      "precision_at_1": 0.569402228976697,
+      "precision_at_5": 0.7416413373860182,
+      "mean_reciprocal_rank": 0.6489118164450809
+    },
+    {
+      "center": true,
+      "mapping": "procrustes",
+      "spelling_bonus": 0.1,
+      "queries": 987,
+      "precision_at_1": 0.6271529888551165,
+      "precision_at_5": 0.7862208713272543,
+      "mean_reciprocal_rank": 0.6994280541756203
+    },
+    {
+      "center": true,
+      "mapping": "procrustes",
+      "spelling_bonus": 0.2,
+      "queries": 987,
+      "precision_at_1": 0.6575481256332321,
+      "precision_at_5": 0.8074974670719351,
+      "mean_reciprocal_rank": 0.7261215212165718
+    },
+    {
+      "center": true,
+      "mapping": "procrustes",
+      "spelling_bonus": 0.4,
+      "queries": 987,
+      "precision_at_1": 0.6818642350557245,
+      "precision_at_5": 0.828774062816616,
+      "mean_reciprocal_rank": 0.7488072528329007
+    },
+    {
+      "center": true,
+      "mapping": "rcsls",
+      "spelling_bonus": 0.0,
+      "queries": 987,
+      "precision_at_1": 0.5937183383991894,
+      "precision_at_5": 0.7537993920972644,
+      "mean_reciprocal_rank": 0.666255903856034
+    },
+    {
+      "center": true,
+      "mapping": "rcsls",
+      "spelling_bonus": 0.1,
+      "queries": 987,
+      "precision_at_1": 0.6575481256332321,
+      "precision_at_5": 0.8004052684903749,
+      "mean_reciprocal_rank": 0.7230764421246576
+    },
+    {
+      "center": true,
+      "mapping": "rcsls",
+      "spelling_bonus": 0.2,
+      "queries": 987,
+      "precision_at_1": 0.690982776089159,
+      "precision_at_5": 0.8237082066869301,
+      "mean_reciprocal_rank": 0.7505995005118937
+    },
+    {
+      "center": true,
+      "mapping": "rcsls",
+      "spelling_bonus": 0.4,
+      "queries": 987,
+      "precision_at_1": 0.7092198581560284,
+      "precision_at_5": 0.8480243161094225,
+      "mean_reciprocal_rank": 0.7710507488958465
+    }
+  ],
+  "selected_configuration": {
+    "center": false,
+    "mapping": "rcsls",
+    "spelling_bonus": 0.4
+  },
+  "final_test": {
+    "baseline_rcsls_csls": {
+      "queries": 1468,
+      "precision_at_1": 0.4427792915531335,
+      "precision_at_5": 0.6444141689373297,
+      "mean_reciprocal_rank": 0.5360883198487574
+    },
+    "selected_without_spelling_bonus": {
+      "queries": 1468,
+      "precision_at_1": 0.4427792915531335,
+      "precision_at_5": 0.6444141689373297,
+      "mean_reciprocal_rank": 0.5360883198487574
+    },
+    "selected": {
+      "queries": 1468,
+      "precision_at_1": 0.6267029972752044,
+      "precision_at_5": 0.7942779291553134,
+      "mean_reciprocal_rank": 0.7019193869756363
+    }
+  },
+  "paired_bootstrap": {
+    "unit": "Albanian query",
+    "draws": 10000,
+    "seed": 42,
+    "level": 0.95,
+    "contrast": "validation-selected improvement minus uncentered RCSLS+CSLS",
+    "metrics": {
+      "precision_at_1": {
+        "gain": 0.18392370572207084,
+        "lower": 0.16348773841961853,
+        "upper": 0.2050408719346049
+      },
+      "precision_at_5": {
+        "gain": 0.14986376021798364,
+        "lower": 0.13147138964577657,
+        "upper": 0.16893732970027248
+      },
+      "mean_reciprocal_rank": {
+        "gain": 0.165831067126879,
+        "lower": 0.14739378593967298,
+        "upper": 0.18480637085489826
+      }
+    }
+  },
+  "all_original_queries_counting_exclusions_as_misses": {
+    "precision_at_1": 0.6133333333333333,
+    "precision_at_5": 0.7773333333333333
+  },
+  "limitations": [
+    "Follow-up on a previously inspected benchmark, not a new external test.",
+    "The existing vocabulary cutoff was informed by test coverage.",
+    "Spelling is an auxiliary signal; gains are not purely semantic alignment gains."
+  ],
+  "runtime": {
+    "python": "3.13.3",
+    "numpy": "2.2.5",
+    "wall_seconds": 218.83
+  }
+}

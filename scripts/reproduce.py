@@ -87,6 +87,8 @@ def main() -> None:
     ):
         shutil.copy2(output / name, ROOT / "results" / name)
     run("scripts.analyze_predictions", "--output", str(ROOT / "results/query_analysis.json"))
+    run("scripts.improve_alignment")
+    run("scripts.plot_results")
     print("All experiment outputs are available in results/.", flush=True)
 
 

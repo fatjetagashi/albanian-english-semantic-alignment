@@ -1,116 +1,71 @@
 # Data sources and preparation
 
-The project uses two complementary resources:
+The project uses official fastText Wikipedia word vectors and the official
+MUSE Albanian-English dictionaries. It keeps the original train/test split.
+No queries are removed based on the models' predictions.
 
-1. monolingual fastText Wikipedia vectors for Albanian and English;
-2. the MUSE Albanian-English dictionaries for supervised training and testing.
+| Input | Role | Source |
+|---|---|---|
+| `wiki.sq.100000.vec` | First 100,000 Albanian vector rows | [fastText](https://dl.fbaipublicfiles.com/fasttext/vectors-wiki/wiki.sq.vec) |
+| `wiki.en.100000.vec` | First 100,000 English vector rows | [fastText](https://dl.fbaipublicfiles.com/fasttext/vectors-wiki/wiki.en.vec) |
+| `sq-en.0-5000.txt` | Supervised training dictionary | [MUSE training](https://dl.fbaipublicfiles.com/arrival/dictionaries/sq-en.0-5000.txt) |
+| `sq-en.5000-6500.txt` | Held-out test dictionary | [MUSE test](https://dl.fbaipublicfiles.com/arrival/dictionaries/sq-en.5000-6500.txt) |
 
-## Official sources
+The vector files have one token and 300 coordinates per row. The first line
+contains the row count and dimension. The downloader streams a frequency-ordered
+subset rather than the complete English file of about 6.6 GB. Local vector
+subsets occupy 262,007,573 and 261,485,723 bytes. Dictionary sizes are 106,946
+and 31,420 bytes. Checksums are recorded in `results/data_manifest.json`.
 
-| Resource | Role | Official URL | Remote size |
-|---|---|---|---:|
-| `wiki.sq.vec` | Albanian embeddings | <https://dl.fbaipublicfiles.com/fasttext/vectors-wiki/wiki.sq.vec> | 366,102,468 bytes |
-| `wiki.en.vec` | English embeddings | <https://dl.fbaipublicfiles.com/fasttext/vectors-wiki/wiki.en.vec> | 6,597,238,061 bytes |
-| `sq-en.0-5000.txt` | Training dictionary | <https://dl.fbaipublicfiles.com/arrival/dictionaries/sq-en.0-5000.txt> | 106,946 bytes |
-| `sq-en.5000-6500.txt` | Test dictionary | <https://dl.fbaipublicfiles.com/arrival/dictionaries/sq-en.5000-6500.txt> | 31,420 bytes |
-
-The official fastText vectors are 300-dimensional and frequency ordered. To
-avoid downloading and loading the complete 6.6 GB English file, the preparation
-script streams only the first 100,000 vectors from each language. This keeps the
-most frequent real pretrained vectors and applies the same limit to both
-languages.
-
-The MUSE filenames describe source-vocabulary frequency bands, not literal row
-counts. After UTF-8 parsing and exact-pair deduplication, the current official
-files contain 6,944 unique training pairs and 1,931 unique test pairs. Their
-official `0-5000` / `5000-6500` split is preserved to prevent test leakage.
-
-## Download
-
-Download the small bilingual dictionaries:
-
-```powershell
-python -m scripts.download_data
-```
-
-Download the dictionaries and stream 100,000 vectors per language:
+## Download and preparation
 
 ```powershell
 python -m scripts.download_data --include-embeddings
-```
-
-Downloaded resources are stored under `data/raw/` and are excluded from Git.
-Temporary files use the `.part` suffix and are atomically renamed only after a
-successful download.
-
-## Validation and preprocessing decisions
-
-Run:
-
-```powershell
 python -m scripts.inspect_data
 python -m scripts.prepare_data
 ```
 
-The pipeline applies the following deterministic decisions:
+Inputs go in `data/raw/`; generated matrices and grouped answers go in
+`data/processed/`. Both folders are excluded from Git. Temporary downloads use
+`.part` files and are renamed after successful completion.
 
-- Unicode NFC normalization;
-- Unicode case folding for consistent matching;
-- first occurrence retained for normalized duplicate vocabulary tokens;
-- whitespace-only or whitespace-containing vocabulary tokens skipped because
-  the MUSE dictionaries contain one token per language;
-- float32 embedding storage to reduce memory use;
-- exact train/test overlap detection;
-- source-query train/test overlap detection;
-- explicit OOV counts for source-only, target-only, and both-missing pairs;
-- pair and query coverage reporting;
-- L2 normalization of training vectors before alignment;
-- grouping of all valid English translations for each Albanian test word.
+Tokens use Unicode NFC and case folding. Diacritics remain. Duplicate normalized
+tokens keep the first vector. Entries that cannot represent one dictionary
+token are skipped. Numeric dimensions and finite values are checked. Pairs
+without both vectors are excluded; all surviving answers for one source word
+are grouped for evaluation.
 
-Generated matrices, filtered pairs, grouped test answers, and summaries are
-written to `data/processed/`. This directory remains local because the files are
-deterministically reproducible from the official sources. Reviewed summaries
-are copied into the versioned `results/` directory.
+## Validated counts
 
-## Vocabulary-size decision
+| Measure | Training | Test |
+|---|---:|---:|
+| Original unique pairs | 6,944 | 1,931 |
+| Retained pairs | 6,838 | 1,890 |
+| Pair coverage | 98.47% | 97.88% |
+| Original source queries | 4,998 | 1,500 |
+| Retained source queries | 4,937 | 1,468 |
+| Query coverage | 98.78% | 97.87% |
+| Pairs missing only an English vector | 106 | 41 |
+| Pairs missing an Albanian vector | 0 | 0 |
 
-Both 50,000 and 100,000 rows per language were measured before selecting the
-final default. The 100,000-row configuration improves test-pair coverage from
-93.47% to 97.88% and test-query coverage from 94.73% to 97.87%. Only 32 of the
-1,500 test queries are then out of vocabulary. Downloading the complete English
-file would require about 6.6 GB for at most a further 2.13 percentage-point gain
-in query coverage, so the complete dataset is not justified for this laptop-scale
-experiment.
+After token normalization, 99,863 Albanian and 99,982 English vectors remain.
+Train/test pair overlap and source-query overlap are both zero. The MUSE names
+`0-5000` and `5000-6500` describe source-frequency bands, not literal row counts.
 
-## Validated 100,000-row subset
+The 32 excluded test queries have Albanian vectors, but none of their listed
+English translations survives the target cutoff. Reported retrieval metrics
+use 1,468 evaluable queries; a second result counts exclusions as misses over
+all 1,500 original queries.
 
-The preprocessing pipeline was executed on 8 December 2026 with the default
-100,000-row configuration and produced the following statistics:
+## Vocabulary cutoff and limitations
 
-| Measure | Value |
-|---|---:|
-| Embedding dimension | 300 |
-| Albanian vocabulary after normalization | 99,863 |
-| English vocabulary after normalization | 99,982 |
-| Local Albanian subset size | 262,007,573 bytes |
-| Local English subset size | 261,485,723 bytes |
-| Original unique training pairs | 6,944 |
-| Retained training pairs | 6,838 |
-| Training pair coverage | 98.47% |
-| Retained training queries | 4,937 / 4,998 (98.78%) |
-| Original unique test pairs | 1,931 |
-| Retained test pairs | 1,890 |
-| Test pair coverage | 97.88% |
-| Retained test queries | 1,468 / 1,500 (97.87%) |
-| Exact train/test pair overlap | 0 |
-| Train/test source-query overlap | 0 |
+The earlier comparison measured 50,000 and 100,000 raw rows. Query coverage
+rose from 94.73% to 97.87%. Because this decision consulted official test
+coverage, test information influenced dataset design. The follow-up retains
+the same cutoff and does not claim a fresh external evaluation.
 
-All removed dictionary pairs were caused by English target words falling
-outside the 100,000-row subset. The machine-readable validated summary is stored
-in `results/data_preparation_summary.json`.
+## Licensing
 
-## Licensing and citation
-
-The fastText vectors are distributed under CC BY-SA 3.0. The final IEEE report
-must cite the fastText paper and the MUSE work, and must record the exact
-vocabulary size and retained dictionary coverage used in every experiment.
+fastText vectors are distributed under CC BY-SA 3.0. Cite the fastText paper
+and MUSE when using these resources. See the official [fastText vector page](https://fasttext.cc/docs/en/pretrained-vectors.html)
+and [MUSE repository](https://github.com/facebookresearch/MUSE) for source details.

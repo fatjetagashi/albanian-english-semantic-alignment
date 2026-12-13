@@ -103,14 +103,22 @@ def evaluate_translation_retrieval(
     scoring: str = "cosine",
     source_reference_vectors: np.ndarray | None = None,
     csls_neighbors: int = 10,
+    spelling_bonus: float = 0.0,
+    csls_candidate_density: np.ndarray | None = None,
 ) -> RetrievalEvaluation:
-    """Calculate exact P@1, P@5, and MRR with cosine or CSLS ranking."""
+    """Calculate exact ranks; an optional bonus rewards identical word spelling.
+
+    A precomputed CSLS density can be reused when only the bonus changes.
+    Neither ranking adjustment consults the gold translations.
+    """
     if batch_size < 1:
         raise ValueError("batch_size must be positive")
     if scoring not in {"cosine", "csls"}:
         raise ValueError("scoring must be 'cosine' or 'csls'")
     if csls_neighbors < 1:
         raise ValueError("csls_neighbors must be positive")
+    if not np.isfinite(spelling_bonus) or spelling_bonus < 0:
+        raise ValueError("spelling_bonus must be finite and nonnegative")
     if len(query_words) == 0:
         raise ValueError("at least one query is required")
     if len(set(query_words)) != len(query_words):
@@ -135,12 +143,19 @@ def evaluate_translation_retrieval(
         if references.shape[1] != candidates.shape[1]:
             raise ValueError("source references and candidates must share a dimension")
         effective_neighbors = min(csls_neighbors, len(references), len(candidates))
-        candidate_density = _candidate_neighborhood_density(
-            references,
-            candidates,
-            neighbors=effective_neighbors,
-            batch_size=batch_size,
-        )
+        if csls_candidate_density is None:
+            candidate_density = _candidate_neighborhood_density(
+                references,
+                candidates,
+                neighbors=effective_neighbors,
+                batch_size=batch_size,
+            )
+        else:
+            candidate_density = np.asarray(csls_candidate_density)
+            if candidate_density.shape != (len(candidates),) or not np.all(
+                np.isfinite(candidate_density)
+            ):
+                raise ValueError("CSLS density must have one finite value per candidate")
 
     candidate_index = {word: index for index, word in enumerate(candidate_words)}
     top_count = min(5, len(candidate_words))
@@ -154,6 +169,9 @@ def evaluate_translation_retrieval(
             similarities -= candidate_density
 
         for row_index, source in enumerate(query_words[batch_start:batch_end]):
+            scores = similarities[row_index]
+            if source in candidate_index:
+                scores[candidate_index[source]] += spelling_bonus
             gold = tuple(gold_translations.get(source, ()))
             if not gold:
                 raise ValueError(f"no gold translation for query: {source!r}")
@@ -164,7 +182,6 @@ def evaluate_translation_retrieval(
                     f"gold translation is not in the candidate vocabulary: {error.args[0]!r}"
                 ) from error
 
-            scores = similarities[row_index]
             best_gold = min(gold_indices, key=lambda i: (-scores[i], i))
             best_score = scores[best_gold]
             best_gold_rank = 1 + int(np.count_nonzero(scores > best_score))

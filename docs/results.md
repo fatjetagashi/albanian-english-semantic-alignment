@@ -46,10 +46,10 @@ five; MRR averages the reciprocal rank of the first valid translation.
 |---|---:|---:|---:|
 | Procrustes + cosine | 38.15% | 59.95% | 48.26% |
 | Procrustes + CSLS | 41.62% | 63.83% | 52.20% |
-| **RCSLS + CSLS (selected)** | **44.28%** | **64.44%** | **53.61%** |
+| **RCSLS + CSLS (selected)** | **44.28%** | **64.44%** | **53.58%** |
 
 Relative to Procrustes+CSLS, RCSLS improves P@1 by 2.66 percentage points,
-P@5 by 0.61 points, and MRR by 1.41 points on this test set. Further language
+P@5 by 0.61 points, and MRR by 1.38 points on this test set. Further language
 pairs or repeated data splits would be needed to establish how consistently the
 gains generalize.
 
@@ -61,7 +61,7 @@ the 95% intervals for gains in percentage points are as follows.
 |---|---:|---:|---:|
 | P@1 | 2.66 | 1.02 | 4.22 |
 | P@5 | 0.61 | -0.68 | 1.91 |
-| MRR × 100 | 1.41 | 0.38 | 2.43 |
+| MRR × 100 | 1.38 | 0.35 | 2.40 |
 
 The P@5 interval includes zero. The intervals condition on the fitted models.
 Counting all 32 excluded queries as misses gives 43.33% P@1 and 63.07% P@5 over

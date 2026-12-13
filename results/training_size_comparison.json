@@ -10,25 +10,25 @@
       "training_pairs": 1000,
       "precision_at_1": 0.247275204359673,
       "precision_at_5": 0.4359673024523161,
-      "mean_reciprocal_rank": 0.33994528105160654
+      "mean_reciprocal_rank": 0.3399452810548265
     },
     {
       "training_pairs": 3000,
       "precision_at_1": 0.3412806539509537,
       "precision_at_5": 0.5613079019073569,
-      "mean_reciprocal_rank": 0.4443081293716999
+      "mean_reciprocal_rank": 0.4443081398777437
     },
     {
       "training_pairs": 5000,
       "precision_at_1": 0.3685286103542234,
       "precision_at_5": 0.5885558583106267,
-      "mean_reciprocal_rank": 0.4691263542781383
+      "mean_reciprocal_rank": 0.4691263542717305
     },
     {
       "training_pairs": 6838,
       "precision_at_1": 0.3814713896457766,
       "precision_at_5": 0.5994550408719346,
-      "mean_reciprocal_rank": 0.4825572708049414
+      "mean_reciprocal_rank": 0.4825572708239708
     }
   ]
 }

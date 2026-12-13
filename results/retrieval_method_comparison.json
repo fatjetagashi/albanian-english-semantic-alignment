@@ -16,13 +16,13 @@
       "queries": 987,
       "precision_at_1": 0.5339412360688957,
       "precision_at_5": 0.713272543059777,
-      "mean_reciprocal_rank": 0.6170032893738747
+      "mean_reciprocal_rank": 0.6170032893531119
     },
     "csls": {
       "queries": 987,
       "precision_at_1": 0.5734549138804458,
       "precision_at_5": 0.7375886524822695,
-      "mean_reciprocal_rank": 0.6501874922662743
+      "mean_reciprocal_rank": 0.6501874923070818
     }
   },
   "selected_method": "csls",
@@ -32,13 +32,13 @@
         "queries": 1468,
         "precision_at_1": 0.3814713896457766,
         "precision_at_5": 0.5994550408719346,
-        "mean_reciprocal_rank": 0.4825572708049414
+        "mean_reciprocal_rank": 0.4825572708239708
       },
       "csls": {
         "queries": 1468,
         "precision_at_1": 0.4162125340599455,
         "precision_at_5": 0.638283378746594,
-        "mean_reciprocal_rank": 0.5220342096067849
+        "mean_reciprocal_rank": 0.5220342096055047
       }
     },
     "method_selected_before_final_test": "csls"

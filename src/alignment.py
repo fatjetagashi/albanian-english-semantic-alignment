@@ -58,4 +58,3 @@ def nearest_neighbor(
     similarities = candidates @ query
     best_index = int(np.argmax(similarities))
     return candidate_words[best_index], float(similarities[best_index])
-

@@ -6,7 +6,9 @@ from src.embedding_loader import EmbeddingTable
 from src.preprocessing import build_training_matrices, group_gold_translations
 
 
-def embedding_table(words: tuple[str, ...], vectors: list[list[float]]) -> EmbeddingTable:
+def embedding_table(
+    words: tuple[str, ...], vectors: list[list[float]]
+) -> EmbeddingTable:
     matrix = np.asarray(vectors, dtype=np.float32)
     return EmbeddingTable(
         words=words,

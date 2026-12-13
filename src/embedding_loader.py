@@ -24,7 +24,9 @@ class EmbeddingTable:
         if self.vectors.shape != (len(self.words), self.dimension):
             raise ValueError("vocabulary and vector matrix shapes do not match")
         if len(self.word_to_index) != len(self.words):
-            raise ValueError("word index must contain every vocabulary item exactly once")
+            raise ValueError(
+                "word index must contain every vocabulary item exactly once"
+            )
 
     def __len__(self) -> int:
         return len(self.words)
@@ -38,7 +40,9 @@ class EmbeddingTable:
         try:
             return self.vectors[self.word_to_index[normalized]]
         except KeyError as error:
-            raise KeyError(f"word is not in the embedding vocabulary: {word!r}") from error
+            raise KeyError(
+                f"word is not in the embedding vocabulary: {word!r}"
+            ) from error
 
 
 def load_fasttext_vectors(
@@ -82,10 +86,6 @@ def load_fasttext_vectors(
             fields = line.rstrip().split()
             if not fields:
                 continue
-            # Official fastText files can contain a vocabulary item made only
-            # of Unicode whitespace (for example NBSP). Splitting removes that
-            # token and leaves exactly ``dimension`` numeric fields. It cannot
-            # be queried meaningfully after normalization, so skip it.
             if len(fields) == dimension and line[0].isspace():
                 continue
             if len(fields) < dimension + 1:
@@ -96,8 +96,6 @@ def load_fasttext_vectors(
 
             word_fields = fields[:-dimension]
             if len(word_fields) != 1:
-                # A few official entries contain embedded Unicode whitespace.
-                # They cannot match a one-token bilingual dictionary entry.
                 continue
 
             word = normalize_token(word_fields[0])

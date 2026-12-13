@@ -35,6 +35,5 @@ def group_gold_translations(
     for pair in pairs:
         grouped[pair.source].add(pair.target)
     return {
-        source: tuple(sorted(targets))
-        for source, targets in sorted(grouped.items())
+        source: tuple(sorted(targets)) for source, targets in sorted(grouped.items())
     }

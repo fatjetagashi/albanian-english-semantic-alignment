@@ -27,9 +27,7 @@ def test_normalize_rows_rejects_zero_vector() -> None:
 
 
 def test_mapping_recovers_known_rotation() -> None:
-    source = np.array(
-        [[1.0, 0.0], [0.0, 1.0], [1.0, 1.0], [-1.0, 1.0]]
-    )
+    source = np.array([[1.0, 0.0], [0.0, 1.0], [1.0, 1.0], [-1.0, 1.0]])
     rotation = np.array([[0.0, -1.0], [1.0, 0.0]])
     target = source @ rotation
 

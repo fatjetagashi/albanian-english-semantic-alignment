@@ -70,6 +70,7 @@ def test_skips_unicode_whitespace_only_token(tmp_path: Path) -> None:
 
     assert table.words == ("word",)
 
+
 def test_skips_token_with_embedded_unicode_whitespace(tmp_path: Path) -> None:
     path = tmp_path / "embedded-whitespace.vec"
     write_vectors(path, "2 2\nfirst\u00a0second 0.1 0.2\nword 1.0 0.0\n")
@@ -77,4 +78,3 @@ def test_skips_token_with_embedded_unicode_whitespace(tmp_path: Path) -> None:
     table = load_fasttext_vectors(path)
 
     assert table.words == ("word",)
-

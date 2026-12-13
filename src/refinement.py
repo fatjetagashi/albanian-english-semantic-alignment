@@ -61,9 +61,6 @@ def build_mutual_csls_dictionary(
         batch_end = min(batch_start + batch_size, len(source))
         similarities = source[batch_start:batch_end] @ target.T
 
-        # The source-side density is constant per row and does not affect
-        # source-to-target argmax. The target-side density is constant per
-        # column and does not affect target-to-source argmax.
         source_to_target[batch_start:batch_end] = np.argmax(
             2.0 * similarities - target_density[np.newaxis, :],
             axis=1,

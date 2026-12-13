@@ -21,9 +21,9 @@ uses CSLS to retrieve English translations.
 ## Main result
 
 RCSLS with CSLS retrieval was selected by validation MRR before final test
-evaluation. It was trained with 6,838 in-vocabulary Albanian-English pairs and
-evaluated on 1,468 unseen Albanian queries against all 99,982 retained English
-candidates.
+evaluation (learning rate 25, 10 iterations). It was trained with 6,838
+in-vocabulary Albanian-English pairs and evaluated on 1,468 unseen Albanian
+queries against all 99,982 retained English candidates.
 
 | Test method | Precision@1 | Precision@5 | MRR |
 |---|---:|---:|---:|
@@ -69,7 +69,7 @@ dataset details are recorded in [data/README.md](data/README.md).
 ## Repository structure
 
 ```text
-data/       dataset documentation and a small sample dictionary
+data/       dataset source documentation
 docs/       methodology, results, and the final report
 results/    reviewed, versioned experiment summaries
 scripts/    data preparation and algorithm entry points
@@ -142,10 +142,12 @@ Run the commands from the repository root.
    python -m pytest -q
    ```
 
-The trained mapping is written to `models/`. Detailed predictions and temporary
-experiment outputs are written to `results/generated/`. Both locations are
-reproducible and intentionally excluded from version control. Reviewed metrics
-are stored in `results/`.
+The Procrustes baseline mapping is written to
+`models/orthogonal_mapping.npy`. The RCSLS comparison writes its selected final
+mapping to `models/rcsls_mapping.npy` and per-query test predictions to
+`results/generated/rcsls_predictions.csv`. Model files and generated predictions
+are reproducible and intentionally excluded from Git; reviewed metrics and
+experiment summaries are stored in `results/`.
 
 ## Method summary
 

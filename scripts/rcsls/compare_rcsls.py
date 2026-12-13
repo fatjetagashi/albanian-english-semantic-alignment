@@ -27,6 +27,14 @@ from src.uncertainty import paired_gain_intervals
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 
+def display_path(path: Path) -> str:
+    """Return an artifact path relative to the project when possible."""
+    try:
+        return path.resolve().relative_to(PROJECT_ROOT).as_posix()
+    except ValueError:
+        return str(path)
+
+
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", type=Path, default=PROJECT_ROOT / "data" / "raw")
@@ -37,6 +45,16 @@ def parse_args() -> argparse.Namespace:
         "--output",
         type=Path,
         default=PROJECT_ROOT / "results" / "rcsls_comparison.json",
+    )
+    parser.add_argument(
+        "--model-output",
+        type=Path,
+        default=PROJECT_ROOT / "models" / "rcsls_mapping.npy",
+    )
+    parser.add_argument(
+        "--predictions-output",
+        type=Path,
+        default=PROJECT_ROOT / "results" / "generated" / "rcsls_predictions.csv",
     )
     parser.add_argument("--vocab-size", type=int, default=100_000)
     parser.add_argument("--batch-size", type=int, default=128)
@@ -68,6 +86,23 @@ def metric_summary(result: RetrievalEvaluation) -> dict[str, float | int]:
         "precision_at_5": result.precision_at_5,
         "mean_reciprocal_rank": result.mean_reciprocal_rank,
     }
+
+
+def write_predictions(path: Path, result: RetrievalEvaluation) -> None:
+    """Save the final test predictions in a spreadsheet-friendly format."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8", newline="") as output:
+        writer = csv.writer(output)
+        writer.writerow(["albanian", "gold_english", "top_5", "best_gold_rank"])
+        for prediction in result.predictions:
+            writer.writerow(
+                [
+                    prediction.source,
+                    " | ".join(prediction.gold),
+                    " | ".join(prediction.predicted),
+                    prediction.best_gold_rank,
+                ]
+            )
 
 
 def evaluate_csls(
@@ -286,6 +321,10 @@ def main() -> None:
         csls_neighbors=args.csls_neighbors,
     )
 
+    args.model_output.parent.mkdir(parents=True, exist_ok=True)
+    np.save(args.model_output, final_rcsls_mapping)
+    write_predictions(args.predictions_output, rcsls_test)
+
     test_metrics = {
         "procrustes_csls": metric_summary(baseline_test),
         "rcsls_csls": metric_summary(rcsls_test),
@@ -334,6 +373,10 @@ def main() -> None:
             "method_selected_before_final_test": selected_method,
             "selected_rcsls_training_loss": final_fit.loss_history[-1],
         },
+        "artifacts": {
+            "mapping": display_path(args.model_output),
+            "test_predictions": display_path(args.predictions_output),
+        },
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     trace = args.output.with_name(args.output.stem + "_queries.csv")
@@ -373,6 +416,8 @@ def main() -> None:
         )
     args.output.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     print(f"saved comparison: {args.output}", flush=True)
+    print(f"saved RCSLS mapping: {args.model_output}", flush=True)
+    print(f"saved test predictions: {args.predictions_output}", flush=True)
 
 
 if __name__ == "__main__":

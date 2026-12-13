@@ -163,5 +163,9 @@
     "platform": "Windows-11-10.0.26200-SP0",
     "batch_size": 128,
     "wall_seconds": 349.36
+  },
+  "artifacts": {
+    "mapping": "models/rcsls_mapping.npy",
+    "test_predictions": "results/generated/rcsls_predictions.csv"
   }
 }

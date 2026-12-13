@@ -150,7 +150,6 @@ def evaluate_translation_retrieval(
         batch_end = min(batch_start + batch_size, len(query_words))
         similarities = queries[batch_start:batch_end] @ candidates.T
         if scoring == "csls":
-            # The source query's own density is constant across all candidates.
             similarities *= 2.0
             similarities -= candidate_density
 
@@ -166,7 +165,6 @@ def evaluate_translation_retrieval(
                 ) from error
 
             scores = similarities[row_index]
-            # Vocabulary order breaks exact ties for both ranks and predictions.
             best_gold = min(gold_indices, key=lambda i: (-scores[i], i))
             best_score = scores[best_gold]
             best_gold_rank = 1 + int(np.count_nonzero(scores > best_score))

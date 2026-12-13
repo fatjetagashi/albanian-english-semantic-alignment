@@ -29,10 +29,30 @@ official test split was kept separate. The search selected learning rate 25 and
 | Procrustes + CSLS | 57.35% | 73.76% | 65.02% |
 | **RCSLS + CSLS (selected)** | **59.68%** | **75.68%** | **66.70%** |
 
-A separate pseudo-dictionary self-learning experiment did not improve validation
-results. Its first and second iterations reached MRRs of 61.99% and 61.71%,
-below the Procrustes+CSLS starting value of 65.02%. That refinement was not
-selected for the final model.
+The RCSLS grid tested four learning rates and two iteration checkpoints. The
+setting with the highest validation MRR was selected before final test scoring.
+
+| Learning rate | Iterations | P@1 | P@5 | MRR |
+|---:|---:|---:|---:|---:|
+| 1 | 10 | 57.65% | 74.16% | 65.35% |
+| 1 | 20 | 58.36% | 74.77% | 65.87% |
+| 10 | 10 | 59.17% | 75.68% | 66.56% |
+| 10 | 20 | 59.47% | 75.38% | 66.56% |
+| **25** | **10** | **59.68%** | **75.68%** | **66.70%** |
+| 25 | 20 | 58.87% | 74.37% | 65.98% |
+| 50 | 10 | 58.87% | 74.06% | 65.93% |
+| 50 | 20 | 57.14% | 73.96% | 64.82% |
+
+The pseudo-dictionary self-learning comparison used the same validation queries.
+
+| Iteration | Pseudo pairs | P@1 | P@5 | MRR |
+|---:|---:|---:|---:|---:|
+| 0 (Procrustes+CSLS) | 0 | 57.35% | 73.76% | 65.02% |
+| 1 | 4,277 | 54.31% | 71.12% | 61.99% |
+| 2 | 4,710 | 54.20% | 70.82% | 61.71% |
+
+The zero-iteration Procrustes+CSLS checkpoint remained best, so the
+pseudo-dictionary refinement was not selected for the final model.
 
 ## 3. Final test comparison
 
@@ -83,16 +103,17 @@ translations are therefore close to the top even when they are not ranked
 first. The aligned space can serve as a translation-candidate generator, while
 a context-aware reranker could improve single-answer selection.
 
-Examples from the generated predictions illustrate both direct equivalence and
-nearby semantic structure:
+Examples from the generated RCSLS+CSLS test predictions illustrate direct
+equivalence and nearby semantic structure. The full per-query file is
+`results/generated/rcsls_predictions.csv`:
 
 | Albanian query | First prediction | Other close English candidates | Gold translation |
 |---|---|---|---|
-| `adresë` | `address` | `subnet`, `email`, `requester`, `login` | `address` |
+| `adresë` | `address` | `subnet`, `adress`, `login`, `caller` | `address` |
 | `aeroport` | `airport` | `airliner`, `airliners`, `heathrow`, `airports` | `airport` |
-| `analizë` | `analysis` | `analytical`, `analytically`, `analyses`, `analysing` | `analysis` |
-| `ardhja` | `arrival` | `impending`, `imminent`, `departure`, `upheaval` | `arrival` |
-| `arritje` | `achievement` | `accomplishment`, `achievements`, `achieving` | `achievement` or `accomplishment` |
+| `analizë` | `analysis` | `analytical`, `analytically`, `analyze`, `analysing` | `analysis` |
+| `ardhja` | `arrival` | `impending`, `departure`, `imminent`, `demise` | `arrival` |
+| `arritje` | `achievement` | `accomplishment`, `achievements`, `achiever`, `achieved` | `accomplishment` or `achievement` |
 
 Errors often involve named entities, inflectional variants, polysemy, or broad
 topical association. The static vectors cannot use sentence context to resolve
@@ -110,6 +131,8 @@ The reviewed machine-readable outputs are:
   Procrustes+cosine supervision experiment;
 - `results/retrieval_method_comparison.json` for cosine versus CSLS;
 - `results/rcsls_comparison.json` for validation selection and final test metrics;
+- `results/generated/rcsls_predictions.csv` for per-query final-model results;
+- `models/rcsls_mapping.npy` for the trained RCSLS matrix (kept local);
 - `results/refinement_comparison.json` for the self-learning validation study.
 
 Running `python -m scripts.procrustes_csls.run_alignment` regenerates the
@@ -118,7 +141,8 @@ CSLS. Running `python -m scripts.procrustes_csls.compare_training_sizes`
 regenerates the training-size comparison with seed 42.
 
 Running `python -m scripts.rcsls.compare_rcsls` reproduces the RCSLS validation
-search and final comparison. Running
+search and final comparison; the command also saves the RCSLS mapping and
+per-query test predictions to `models/` and `results/generated/`. Running
 `python -m scripts.muse_self_learning.compare_refinement` reproduces the
 pseudo-dictionary validation experiment.
 

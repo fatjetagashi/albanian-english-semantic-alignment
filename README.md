@@ -21,28 +21,34 @@ uses CSLS to retrieve English translations.
 ## Main result
 
 RCSLS with CSLS retrieval was selected by validation MRR before final test
-evaluation (learning rate 25, 10 iterations). It was trained with 6,838
-in-vocabulary Albanian-English pairs and evaluated on 1,468 unseen Albanian
-queries against all 99,982 retained English candidates.
+evaluation. It was trained with 6,838 in-vocabulary Albanian-English pairs and
+evaluated on 1,468 unseen Albanian queries against all 99,982 retained English
+candidates.
 
 | Test method | Precision@1 | Precision@5 | MRR |
 |---|---:|---:|---:|
 | Procrustes + cosine | 38.15% | 59.95% | 48.26% |
 | Procrustes + CSLS | 41.62% | 63.83% | 52.20% |
-| **RCSLS + CSLS** | **44.28%** | **64.44%** | **53.59%** |
+| **RCSLS + CSLS** | **44.28%** | **64.44%** | **53.61%** |
 
 The RCSLS training neighborhoods use the first 10,000 frequency-ordered vectors
 in each language; final retrieval still searches the full retained English
 vocabulary. Full results, validation comparisons, and limitations are in
 [docs/results.md](docs/results.md).
 
+The paired P@1 gain is 2.66 percentage points, with a 95% query-bootstrap
+interval of 1.02–4.22 points. The P@5 gain interval spans zero. Counting excluded
+queries as misses gives 43.33% P@1 on the original 1,500 test words.
+
 ## Final report
 
-The submission report is available in editable and PDF form:
+The IEEE report is available in editable Word and PDF forms:
 
 - [IEEE-style report (PDF)](docs/report/Cross_Lingual_Embeddings_Albanian_English_IEEE.pdf)
 - [Editable Word source (DOCX)](docs/report/Cross_Lingual_Embeddings_Albanian_English_IEEE.docx)
 
+The A4 report uses a two-column IEEE layout and includes 25 references. The
+Word copy is the editable source; the PDF is the final export.
 ## Dataset
 
 The project uses official frequency-ordered fastText Wikipedia vectors and the
@@ -80,12 +86,13 @@ src/        reusable loading, alignment, evaluation, and experiment modules
 tests/      automated unit and edge-case tests
 ```
 
-Large datasets, generated predictions, and trained model files stay local and
-are excluded from Git through `.gitignore`.
+The raw and processed datasets and the trained model stay in local folders
+excluded by `.gitignore`. The paired query predictions are versioned alongside
+the metrics so that error analysis can be reproduced directly.
 
 ## Installation
 
-Python 3.11 is the tested version. From PowerShell:
+The final experiments use Python 3.13.3 and NumPy 2.2.5. From PowerShell:
 
 ```powershell
 git clone https://github.com/fatjetagashi/albanian-english-semantic-alignment.git
@@ -96,11 +103,26 @@ python -m pip install -r requirements-dev.txt
 ```
 
 The application requires only NumPy. The development requirements also install
-pytest for automated verification.
+pytest for verification and Matplotlib for the scientific figures.
 
 ## Reproduce the project
 
 Run the commands from the repository root.
+
+Reproduce all comparisons, the four-seed supervision study, source checksums and
+paired-query analysis with one command.
+
+```powershell
+python -m scripts.reproduce
+```
+
+With the four source files already present in `data/raw/`, use
+`python -m scripts.reproduce --skip-download`.
+The command writes the reviewed CSV and JSON outputs into `results/`.
+It also saves the selected mapping and its retrieval settings in
+`models/selected_model.npz`.
+
+The individual steps are also available.
 
 1. Download the MUSE dictionaries and stream the first 100,000 fastText vectors
    for each language:
@@ -142,12 +164,18 @@ Run the commands from the repository root.
    python -m pytest -q
    ```
 
-The Procrustes baseline mapping is written to
-`models/orthogonal_mapping.npy`. The RCSLS comparison writes its selected final
-mapping to `models/rcsls_mapping.npy` and per-query test predictions to
-`results/generated/rcsls_predictions.csv`. Model files and generated predictions
-are reproducible and intentionally excluded from Git; reviewed metrics and
-experiment summaries are stored in `results/`.
+Use the fitted model to retrieve real English candidates.
+
+```powershell
+python -m scripts.translate aeroport acidi mishi
+```
+
+The lookup accepts words with Unicode normalization and case folding. It
+reports a missing Albanian vector explicitly. Its top-five suggestions use the
+same candidate vocabulary, tie order and CSLS settings as the saved model.
+
+Regenerate the two report figures from the reviewed results with
+`python -m scripts.plot_results`.
 
 ## Method summary
 
@@ -167,8 +195,9 @@ documented in [docs/methodology.md](docs/methodology.md).
 The test suite covers vector normalization, orthogonal mapping, the RCSLS
 objective and gradient, dictionary and embedding parsing, out-of-vocabulary
 filtering, multiple valid translations, retrieval metrics, invalid inputs, and
-reproducible nested training subsets. The current suite contains 44 passing
-tests.
+reproducible nested training subsets. Additional regressions cover tied scores,
+truncated vector files and paired bootstrap intervals. The current suite has 49
+tests. Run `python -m pytest -q` from the repository root to verify it.
 
 ## References
 

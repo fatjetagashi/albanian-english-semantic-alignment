@@ -33,7 +33,7 @@ fastText sq/en vectors + MUSE dictionaries
 The official MUSE `0-5000` and `5000-6500` files remain the training and test
 splits. The pipeline verifies zero exact-pair overlap and zero Albanian
 source-query overlap after normalization. The RCSLS comparison further splits
-training source words into a 80% fitting portion and a 20% validation portion.
+training source words into an 80% fitting portion and a 20% validation portion.
 
 ## 3. Data preparation
 
@@ -45,6 +45,12 @@ the first 100,000 rows for each language. This was selected empirically:
 97.87%. The latter leaves only 32 of 1,500 original test queries without any
 in-vocabulary gold translation and avoids downloading the approximately 6.6 GB
 complete English text file.
+
+The cutoff decision consulted test vocabulary coverage. It therefore uses
+information about the test dictionary at the data-design stage. Hyperparameters
+and mapping selection use the source-disjoint validation set after this cutoff
+is fixed. An external replication can fix its cutoff in advance and evaluate a
+separate dictionary.
 
 ### 3.2 Token normalization
 
@@ -93,14 +99,16 @@ vectors:
 
 ```text
 L(W) = mean_i[
-    -2 cosine(x_i W, y_i)
-    + mean_top_k_target cosine(x_i W, y')
-    + mean_top_k_source cosine(x' W, y_i)
+    -2 dot(x_i W, y_i)
+    + mean_top_k_target dot(x_i W, y')
+    + mean_top_k_source dot(x' W, y_i)
 ]
 ```
 
 The mapping is unconstrained during this refinement, so it need not remain
-orthogonal after initialization. Training neighborhoods use `k = 10` and the
+orthogonal after initialization. The dot products operate on input rows that
+were normalized before mapping. Mapped rows are normalized again for cosine
+retrieval. Training neighborhoods use `k = 10` and the
 first 10,000 frequency-ordered Albanian and English vectors. This
 compute-conscious choice means the RCSLS loss does not use the full 100,000-row
 frequency-limited vocabularies as negative pools.
@@ -109,7 +117,8 @@ Hyperparameters were selected using mean reciprocal rank on the source-disjoint
 validation split: learning rates 1, 10, 25, and 50 were compared at iterations
 10 and 20. The selected setting was learning rate 25 at iteration 10. RCSLS
 was then retrained on all 6,838 retained training pairs. The official test set
-was reserved for final evaluation.
+was used for final retrieval evaluation after model selection. Its earlier
+coverage use is described in Section 3.1.
 
 ## 5. Retrieval and evaluation
 
@@ -133,9 +142,17 @@ valid translation is used.
 - Precision@5 is the fraction with a gold translation within ranks 1 through 5.
 - Mean Reciprocal Rank is the mean of `1 / first_gold_rank` across queries.
 
-The evaluator computes the exact gold rank by counting candidates whose score
-exceeds the best gold score, so a full sort of nearly 100,000 values is
-unnecessary. Query batches and partial sorting are used to bound memory use.
+The evaluator counts candidates above the best gold score and earlier candidates
+with an equal score. Vocabulary order resolves exact ties for both displayed
+suggestions and metrics. Query batches and partial sorting bound memory use.
+CSLS candidate density is computed in target blocks over the source references.
+The query's own density is constant across its candidates and can be omitted
+when calculating ranks.
+
+Paired percentile bootstrap intervals resample the same query indices for both
+systems. Each of 10,000 draws recomputes the mean gain in P@1, P@5 and reciprocal
+rank. The seed is 42 and the interval level is 95%. These intervals condition
+on the fitted models and retained dictionary.
 
 ## 6. Training-size experiment
 
@@ -143,6 +160,10 @@ The supervision-size experiment uses the Procrustes+cosine baseline with 1,000,
 3,000, 5,000, and all 6,838 retained bilingual pairs. The smaller sets are
 nested random subsets created with NumPy seed 42; each smaller set is contained
 in larger sets. The complete set preserves canonical dataset order.
+
+The subset sampling is repeated with seeds 7, 101 and 2026. All sixteen
+measurements are recorded in `results/training_size_seeds.csv`. This study varies
+pair selection while holding the official test set fixed.
 
 All configurations use the same embeddings, 1,468 test queries, 99,982 English
 candidates, preprocessing, and retrieval method. Training size is therefore
@@ -162,6 +183,10 @@ not be interpreted as a training-size study of RCSLS.
 | `src/refinement.py` | mutual-CSLS pseudo-dictionary refinement experiment |
 | `src/evaluation.py` | batched exact retrieval and P@1/P@5/MRR |
 | `src/experiments.py` | deterministic nested training subsets and validation split |
+| `src/uncertainty.py` | paired query bootstrap intervals |
+| `scripts/reproduce.py` | complete experiments and input checksum manifest |
+| `scripts/translate.py` | inference with the selected model and saved settings |
+| `scripts/analyze_predictions.py` | query-level consistency and subgroup analysis |
 | `scripts/procrustes_csls/` | Procrustes alignment, cosine/CSLS retrieval, and size ablation |
 | `scripts/rcsls/` | validation-selected RCSLS and Procrustes comparison |
 | `scripts/muse_self_learning/` | experimental pseudo-dictionary refinement |
@@ -184,8 +209,9 @@ pipeline, with automated tests for normal and edge cases.
 - RCSLS training neighborhoods and CSLS source references use only the first
   10,000 frequency-ordered vectors; full-vocabulary RCSLS training remains
   untested.
-- The RCSLS setting was selected on one validation split. Repeated seeds would
-  better measure the stability of the gain.
+- The RCSLS setting was selected on one validation split. The four-seed
+  experiment repeats supervision sampling for Procrustes. Repeated RCSLS
+  selection splits remain a separate question.
 - The self-learning experiment reduced validation performance and was not used
   in the final model.
 - The training-size ablation was run for Procrustes+cosine, not RCSLS.

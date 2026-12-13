@@ -37,6 +37,13 @@ def test_respects_max_vocab(tmp_path: Path) -> None:
     assert table.vectors.shape == (2, 2)
 
 
+def test_full_load_rejects_file_shorter_than_header(tmp_path: Path) -> None:
+    path = tmp_path / "partial.vec"
+    write_vectors(path, "2 2\na 1 0\n")
+    with pytest.raises(ValueError, match="declares 2 rows, read 1"):
+        load_fasttext_vectors(path)
+
+
 def test_rejects_wrong_vector_dimension(tmp_path: Path) -> None:
     path = tmp_path / "invalid.vec"
     write_vectors(path, "1 3\nword 1 2\n")

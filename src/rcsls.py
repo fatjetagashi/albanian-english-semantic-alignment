@@ -62,15 +62,15 @@ def _rcsls_loss_and_gradient(
     for start in range(0, pair_count, batch_size):
         end = min(start + batch_size, pair_count)
         target_batch = target_pairs[start:end]
-        scores = mapped_source_candidates @ target_batch.T
+        scores = target_batch @ mapped_source_candidates.T
         top_indices = np.argpartition(
             scores,
-            kth=scores.shape[0] - neighbors,
-            axis=0,
-        )[-neighbors:, :]
-        top_scores = np.take_along_axis(scores, top_indices, axis=0)
+            kth=scores.shape[1] - neighbors,
+            axis=1,
+        )[:, -neighbors:]
+        top_scores = np.take_along_axis(scores, top_indices, axis=1)
         source_neighbor_total += float(np.sum(top_scores))
-        selected_source_sum = source_candidates[top_indices].sum(axis=0)
+        selected_source_sum = source_candidates[top_indices].sum(axis=1)
         gradient += selected_source_sum.T @ target_batch / neighbors
 
     loss += (target_neighbor_total + source_neighbor_total) / neighbors
@@ -114,7 +114,7 @@ def fit_rcsls(
         raise ValueError("batch_size must be positive")
     if iterations < 1:
         raise ValueError("iterations must be positive")
-    if learning_rate <= 0:
+    if not np.isfinite(learning_rate) or learning_rate <= 0:
         raise ValueError("learning_rate must be positive")
 
     requested_checkpoints = tuple(sorted(set(checkpoint_iterations)))

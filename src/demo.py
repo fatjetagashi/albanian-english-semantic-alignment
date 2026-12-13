@@ -62,7 +62,7 @@ def main() -> None:
 
     precision_at_one = correct_predictions / len(test_indices)
     print(f"\nToy Precision@1: {precision_at_one:.0%}")
-    print("Note: this demo uses synthetic vectors; real fastText data comes next.")
+    print("For the trained fastText model, run python -m scripts.translate aeroport")
 
 
 if __name__ == "__main__":

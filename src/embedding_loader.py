@@ -73,10 +73,12 @@ def load_fasttext_vectors(
         if declared_vocabulary_size < 1 or dimension < 1:
             raise ValueError("fastText header values must be positive")
 
+        raw_rows = 0
         for line_number, line in enumerate(vector_file, start=2):
             if max_vocab is not None and len(words) >= max_vocab:
                 break
 
+            raw_rows += 1
             fields = line.rstrip().split()
             if not fields:
                 continue
@@ -115,6 +117,10 @@ def load_fasttext_vectors(
             words.append(word)
             vectors.append(vector)
 
+    if max_vocab is None and raw_rows != declared_vocabulary_size:
+        raise ValueError(
+            f"fastText header declares {declared_vocabulary_size} rows, read {raw_rows}"
+        )
     if not vectors:
         raise ValueError(f"no embeddings were loaded from {vector_path}")
 

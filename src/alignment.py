@@ -15,6 +15,8 @@ def normalize_rows(vectors: np.ndarray) -> np.ndarray:
         raise ValueError("vectors must be a non-empty two-dimensional matrix")
 
     norms = np.linalg.norm(matrix, axis=1, keepdims=True)
+    if not np.all(np.isfinite(norms)):
+        raise ValueError("embedding norms must be finite")
     if np.any(norms == 0):
         raise ValueError("embedding vectors must not contain zero vectors")
 

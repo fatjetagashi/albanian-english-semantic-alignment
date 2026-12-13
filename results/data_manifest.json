@@ -1,0 +1,26 @@
+[
+  {
+    "file": "data/raw/sq-en.0-5000.txt",
+    "source_url": "https://dl.fbaipublicfiles.com/arrival/dictionaries/sq-en.0-5000.txt",
+    "bytes": 106946,
+    "sha256": "7ecb90f6b2f7f5c0e4db0b587228addada29bce6c6b665ca846f9bab287a27f7"
+  },
+  {
+    "file": "data/raw/sq-en.5000-6500.txt",
+    "source_url": "https://dl.fbaipublicfiles.com/arrival/dictionaries/sq-en.5000-6500.txt",
+    "bytes": 31420,
+    "sha256": "a2681bde1c8efff3b11b08259d57f6dbe79c6cf462dc266aa74817fc7fe878fc"
+  },
+  {
+    "file": "data/raw/wiki.sq.100000.vec",
+    "source_url": "https://dl.fbaipublicfiles.com/fasttext/vectors-wiki/wiki.sq.vec",
+    "bytes": 262007573,
+    "sha256": "ca8f91e56991694a62b2ee1678979363023f3aeef40409d01dcb908f34d5b52b"
+  },
+  {
+    "file": "data/raw/wiki.en.100000.vec",
+    "source_url": "https://dl.fbaipublicfiles.com/fasttext/vectors-wiki/wiki.en.vec",
+    "bytes": 261485723,
+    "sha256": "abfac2985346892d63377edc135dcc84b6ab3027554b60c6d973e1af6dfdf647"
+  }
+]

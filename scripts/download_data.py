@@ -41,15 +41,21 @@ def download_file(
     expected_bytes: int | None = None,
     force: bool = False,
 ) -> None:
-    if destination.exists() and not force:
+    if destination.exists() and not force and (
+        expected_bytes is None or destination.stat().st_size == expected_bytes
+    ):
         print(f"skip existing: {destination}")
         return
 
     destination.parent.mkdir(parents=True, exist_ok=True)
     temporary = destination.with_suffix(destination.suffix + ".part")
     print(f"download: {url}")
-    with open_url(url) as response, temporary.open("wb") as output:
-        shutil.copyfileobj(response, output, length=1024 * 1024)
+    try:
+        with open_url(url) as response, temporary.open("wb") as output:
+            shutil.copyfileobj(response, output, length=1024 * 1024)
+    except Exception:
+        temporary.unlink(missing_ok=True)
+        raise
 
     actual_bytes = temporary.stat().st_size
     if expected_bytes is not None and actual_bytes != expected_bytes:

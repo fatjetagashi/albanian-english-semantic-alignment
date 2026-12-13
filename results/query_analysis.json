@@ -1,0 +1,69 @@
+{
+  "all": {
+    "queries": 1468,
+    "procrustes": {
+      "hits_1": 611,
+      "hits_5": 937,
+      "mrr": 0.5220342096065609
+    },
+    "rcsls": {
+      "hits_1": 650,
+      "hits_5": 946,
+      "mrr": 0.5360883198487574
+    }
+  },
+  "identical_source_is_gold": {
+    "queries": 361,
+    "procrustes": {
+      "hits_1": 73,
+      "hits_5": 144,
+      "mrr": 0.30339275668397503
+    },
+    "rcsls": {
+      "hits_1": 74,
+      "hits_5": 139,
+      "mrr": 0.29747129276580075
+    }
+  },
+  "no_identical_gold": {
+    "queries": 1107,
+    "procrustes": {
+      "hits_1": 538,
+      "hits_5": 793,
+      "mrr": 0.5933346292136553
+    },
+    "rcsls": {
+      "hits_1": 576,
+      "hits_5": 807,
+      "mrr": 0.6139029059164605
+    }
+  },
+  "one_gold": {
+    "queries": 1135,
+    "procrustes": {
+      "hits_1": 449,
+      "hits_5": 692,
+      "mrr": 0.5004627350462336
+    },
+    "rcsls": {
+      "hits_1": 472,
+      "hits_5": 695,
+      "mrr": 0.5085216657444636
+    }
+  },
+  "multiple_gold": {
+    "queries": 333,
+    "procrustes": {
+      "hits_1": 162,
+      "hits_5": 245,
+      "mrr": 0.5955586048797484
+    },
+    "rcsls": {
+      "hits_1": 178,
+      "hits_5": 251,
+      "mrr": 0.6300467354895182
+    }
+  },
+  "new_top_one_hits": 91,
+  "lost_top_one_hits": 52
+}

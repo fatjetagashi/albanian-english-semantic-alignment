@@ -3,8 +3,11 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import json
+import platform
 from pathlib import Path
+from time import perf_counter
 
 import numpy as np
 
@@ -19,6 +22,7 @@ from src.evaluation import RetrievalEvaluation, evaluate_translation_retrieval
 from src.experiments import split_pairs_by_source
 from src.preprocessing import build_training_matrices, group_gold_translations
 from src.rcsls import fit_rcsls
+from src.uncertainty import paired_gain_intervals
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
@@ -26,6 +30,9 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", type=Path, default=PROJECT_ROOT / "data" / "raw")
+    parser.add_argument(
+        "--model", type=Path, default=PROJECT_ROOT / "models" / "selected_model.npz"
+    )
     parser.add_argument(
         "--output",
         type=Path,
@@ -91,6 +98,7 @@ def evaluate_csls(
 
 
 def main() -> None:
+    started = perf_counter()
     args = parse_args()
     if args.csls_neighbors < 1:
         raise ValueError("csls-neighbors must be positive")
@@ -98,7 +106,7 @@ def main() -> None:
         raise ValueError("CSLS reference size must be at least csls-neighbors")
     if args.rcsls_neighbors < 1:
         raise ValueError("rcsls-neighbors must be positive")
-    if any(rate <= 0 for rate in args.learning_rates):
+    if any(not np.isfinite(rate) or rate <= 0 for rate in args.learning_rates):
         raise ValueError("learning rates must be positive")
     if any(count < 1 for count in args.iterations):
         raise ValueError("iteration counts must be positive")
@@ -328,6 +336,41 @@ def main() -> None:
         },
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
+    trace = args.output.with_name(args.output.stem + "_queries.csv")
+    with trace.open("w", encoding="utf-8", newline="") as stream:
+        writer = csv.writer(stream)
+        writer.writerow([
+            "source", "gold", "procrustes_rank", "rcsls_rank",
+            "procrustes_top5", "rcsls_top5",
+        ])
+        paired_predictions = zip(
+            baseline_test.predictions, rcsls_test.predictions, strict=True
+        )
+        for left, right in paired_predictions:
+            writer.writerow([
+                left.source, " | ".join(left.gold),
+                left.best_gold_rank, right.best_gold_rank,
+                " | ".join(left.predicted), " | ".join(right.predicted),
+            ])
+    summary["final_test"]["paired_bootstrap"] = paired_gain_intervals(
+        baseline_test, rcsls_test, seed=args.seed
+    )
+    summary["final_test"]["accepted_rcsls_iterations"] = final_fit.accepted_iterations
+    summary["runtime"] = {
+        "python": platform.python_version(),
+        "numpy": np.__version__,
+        "platform": platform.platform(),
+        "batch_size": args.batch_size,
+        "wall_seconds": round(perf_counter() - started, 2),
+    }
+    chosen = final_rcsls_mapping if selected_method == "rcsls" else full_baseline_mapping
+    args.model.parent.mkdir(parents=True, exist_ok=True)
+    with args.model.open("wb") as stream:
+        np.savez(
+            stream, mapping=chosen, method=selected_method,
+            vocab_size=args.vocab_size, reference_size=source_reference_size,
+            neighbors=args.csls_neighbors,
+        )
     args.output.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     print(f"saved comparison: {args.output}", flush=True)
 

@@ -40,25 +40,14 @@ def _candidate_neighborhood_density(
     batch_size: int,
 ) -> np.ndarray:
     """Compute each target's mean similarity to its nearest source references."""
-    best_scores = np.empty((0, len(candidate_vectors)), dtype=np.float32)
-
-    for batch_start in range(0, len(source_reference_vectors), batch_size):
-        batch_end = min(batch_start + batch_size, len(source_reference_vectors))
-        similarities = (
-            source_reference_vectors[batch_start:batch_end] @ candidate_vectors.T
-        )
-        combined = np.concatenate((best_scores, similarities), axis=0)
-        if len(combined) > neighbors:
-            first_top_index = len(combined) - neighbors
-            best_scores = np.partition(
-                combined,
-                first_top_index,
-                axis=0,
-            )[first_top_index:]
-        else:
-            best_scores = combined
-
-    return best_scores.mean(axis=0)
+    density = np.empty(len(candidate_vectors), dtype=np.float32)
+    first_neighbor = len(source_reference_vectors) - neighbors
+    for start in range(0, len(candidate_vectors), batch_size):
+        block = candidate_vectors[start:start + batch_size]
+        scores = block @ source_reference_vectors.T
+        scores.partition(first_neighbor, axis=1)
+        density[start:start + len(block)] = scores[:, first_neighbor:].mean(axis=1)
+    return density
 
 
 def compute_csls_candidate_density(
@@ -92,6 +81,17 @@ def compute_csls_candidate_density(
     )
 
 
+def top_candidate_indices(scores: np.ndarray, count: int = 5) -> np.ndarray:
+    """Highest scores in descending order, resolving ties by vocabulary order."""
+    count = min(count, len(scores))
+    if count < 1:
+        raise ValueError("a positive count and non-empty scores are required")
+    threshold = np.partition(scores, -count)[-count]
+    above = np.flatnonzero(scores > threshold)
+    ties = np.flatnonzero(scores == threshold)[:count - len(above)]
+    return np.concatenate((above[np.argsort(-scores[above], kind="stable")], ties))
+
+
 def evaluate_translation_retrieval(
     query_words: Sequence[str],
     aligned_query_vectors: np.ndarray,
@@ -113,6 +113,8 @@ def evaluate_translation_retrieval(
         raise ValueError("csls_neighbors must be positive")
     if len(query_words) == 0:
         raise ValueError("at least one query is required")
+    if len(set(query_words)) != len(query_words):
+        raise ValueError("query words must be unique")
     if len(query_words) != len(aligned_query_vectors):
         raise ValueError("query words and vectors must have equal lengths")
     if len(candidate_words) != len(candidate_vectors):
@@ -123,7 +125,6 @@ def evaluate_translation_retrieval(
     queries = normalize_rows(aligned_query_vectors).astype(np.float32, copy=False)
     candidates = normalize_rows(candidate_vectors).astype(np.float32, copy=False)
     candidate_density = None
-    effective_neighbors = min(csls_neighbors, len(queries), len(candidates))
     if scoring == "csls":
         if source_reference_vectors is None:
             raise ValueError("CSLS scoring requires source_reference_vectors")
@@ -149,16 +150,9 @@ def evaluate_translation_retrieval(
         batch_end = min(batch_start + batch_size, len(query_words))
         similarities = queries[batch_start:batch_end] @ candidates.T
         if scoring == "csls":
-            query_density = np.partition(
-                similarities,
-                similarities.shape[1] - effective_neighbors,
-                axis=1,
-            )[:, -effective_neighbors:].mean(axis=1)
-            similarities = (
-                2.0 * similarities
-                - query_density[:, np.newaxis]
-                - candidate_density[np.newaxis, :]
-            )
+            # The source query's own density is constant across all candidates.
+            similarities *= 2.0
+            similarities -= candidate_density
 
         for row_index, source in enumerate(query_words[batch_start:batch_end]):
             gold = tuple(gold_translations.get(source, ()))
@@ -172,11 +166,13 @@ def evaluate_translation_retrieval(
                 ) from error
 
             scores = similarities[row_index]
-            best_gold_score = float(np.max(scores[gold_indices]))
-            best_gold_rank = int(np.count_nonzero(scores > best_gold_score)) + 1
+            # Vocabulary order breaks exact ties for both ranks and predictions.
+            best_gold = min(gold_indices, key=lambda i: (-scores[i], i))
+            best_score = scores[best_gold]
+            best_gold_rank = 1 + int(np.count_nonzero(scores > best_score))
+            best_gold_rank += int(np.count_nonzero(scores[:best_gold] == best_score))
 
-            top_indices = np.argpartition(-scores, top_count - 1)[:top_count]
-            top_indices = top_indices[np.argsort(-scores[top_indices])]
+            top_indices = top_candidate_indices(scores, top_count)
             predicted = tuple(candidate_words[index] for index in top_indices)
             predictions.append(
                 RetrievalPrediction(source, gold, predicted, best_gold_rank)
